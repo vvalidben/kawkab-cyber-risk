@@ -1,0 +1,672 @@
+{
+  "id": "PRA-R02",
+  "version": "1.0-sprint6",
+  "date": "2026-12-18",
+  "scenario_id": "R02",
+  "related_risk_ids": [
+    "R12",
+    "R04",
+    "R11",
+    "R01",
+    "R03",
+    "R05",
+    "R06",
+    "R07",
+    "R08",
+    "R09"
+  ],
+  "scope": "Chiffrement du cœur àCasablanca et risque de compromission des copies/identités ; Rabat n’est pas réputé propre.",
+  "status": "Plan conçu, non testé/non exécuté ; préparation opérationnelle non démontrée",
+  "ready_for_safe_execution": false,
+  "capabilities": [
+    {
+      "id": "CP01",
+      "capability": "Casablanca et secoursRabat, réplication30 min",
+      "status": "Existant déclaré",
+      "source": "P11",
+      "asset_ids": [
+        "T09",
+        "T10",
+        "T11"
+      ],
+      "linked_selected_measures": [],
+      "safe_recovery_verified": false,
+      "limitation": "Disponibilité géographique ne garantit pas isolation ou absence de corruption propagée.",
+      "owner": "DSI/RSSI et propriétaire métier ; fournisseur concerné àidentifier",
+      "funding_note": "Lot proposé chiffré n’est pas financement approuvé ni capacité disponible ; tout supplément de périmètre/capacité reste àchiffrer."
+    },
+    {
+      "id": "CP02",
+      "capability": "Bascule progiciel12 h, perte1 h en mars2026",
+      "status": "Résultat de test ordinaire",
+      "source": "P13",
+      "asset_ids": [
+        "T01",
+        "T02",
+        "T10"
+      ],
+      "linked_selected_measures": [],
+      "safe_recovery_verified": false,
+      "limitation": "Rapport technique détaillé absent, pas test de restauration saine ni reprise mobile.",
+      "owner": "DSI/RSSI et propriétaire métier ; fournisseur concerné àidentifier",
+      "funding_note": "Lot proposé chiffré n’est pas financement approuvé ni capacité disponible ; tout supplément de périmètre/capacité reste àchiffrer."
+    },
+    {
+      "id": "CP03",
+      "capability": "SOC24/7, EDR partiel, MFA VPN",
+      "status": "Existant partiel",
+      "source": "P01/P02/P09",
+      "asset_ids": [
+        "T18",
+        "T21",
+        "T07"
+      ],
+      "linked_selected_measures": [],
+      "safe_recovery_verified": false,
+      "limitation": "Journaux cloud/portail absents duSOC ;4 h de qualification moyenne ne vaut ni maximum ni confinement.",
+      "owner": "DSI/RSSI et propriétaire métier ; fournisseur concerné àidentifier",
+      "funding_note": "Lot proposé chiffré n’est pas financement approuvé ni capacité disponible ; tout supplément de périmètre/capacité reste àchiffrer."
+    },
+    {
+      "id": "CP04",
+      "capability": "Identités de reprise indépendantes, PAM et secrets de secours",
+      "status": "Lot chiffré, non approuvé/non déployé",
+      "source": "M02/P12",
+      "asset_ids": [
+        "T07",
+        "T13",
+        "T14"
+      ],
+      "linked_selected_measures": [
+        "M02"
+      ],
+      "safe_recovery_verified": false,
+      "limitation": "Rôles séparés, clés récupérables horsAD et procédure de secours restent àprouver.",
+      "owner": "DSI/RSSI et propriétaire métier ; fournisseur concerné àidentifier",
+      "funding_note": "Lot proposé chiffré n’est pas financement approuvé ni capacité disponible ; tout supplément de périmètre/capacité reste àchiffrer."
+    },
+    {
+      "id": "CP05",
+      "capability": "Copies immuables et restauration intègre",
+      "status": "Lot chiffré, non approuvé/non déployé",
+      "source": "M09/P11/P12",
+      "asset_ids": [
+        "T12",
+        "T13"
+      ],
+      "linked_selected_measures": [
+        "M09"
+      ],
+      "safe_recovery_verified": false,
+      "limitation": "Immutabilité, anti-suppression et restauration sont non démontrées ; rétention et volumes àcontractualiser.",
+      "owner": "DSI/RSSI et propriétaire métier ; fournisseur concerné àidentifier",
+      "funding_note": "Lot proposé chiffré n’est pas financement approuvé ni capacité disponible ; tout supplément de périmètre/capacité reste àchiffrer."
+    },
+    {
+      "id": "CP06",
+      "capability": "Images corrigées et autorisations des points d’entrée",
+      "status": "Lots chiffrés, non déployés",
+      "source": "M04/M05/M07",
+      "asset_ids": [
+        "T01",
+        "T02",
+        "T05",
+        "T06"
+      ],
+      "linked_selected_measures": [
+        "M04",
+        "M05",
+        "M07"
+      ],
+      "safe_recovery_verified": false,
+      "limitation": "Ni correction de cause ni configuration sûre ne sont déjà attestées.",
+      "owner": "DSI/RSSI et propriétaire métier ; fournisseur concerné àidentifier",
+      "funding_note": "Lot proposé chiffré n’est pas financement approuvé ni capacité disponible ; tout supplément de périmètre/capacité reste àchiffrer."
+    },
+    {
+      "id": "CP07",
+      "capability": "Environnement propre isolé, capacité de calcul/stockage et réseau",
+      "status": "Capacité requise non prouvée, coût non chiffré",
+      "source": "P11/P12",
+      "asset_ids": [
+        "T08",
+        "T09",
+        "T10",
+        "T12"
+      ],
+      "linked_selected_measures": [
+        "M09"
+      ],
+      "safe_recovery_verified": false,
+      "limitation": "Le prix du test de copie ne prouve pas financement d’un cleanroom complet ni capacité de retour à6 h.",
+      "owner": "DSI/RSSI et propriétaire métier ; fournisseur concerné àidentifier",
+      "funding_note": "Lot proposé chiffré n’est pas financement approuvé ni capacité disponible ; tout supplément de périmètre/capacité reste àchiffrer."
+    },
+    {
+      "id": "CP08",
+      "capability": "GED cloud, contrats et rapport de test hébergeur",
+      "status": "Test déclaré, détails non joints",
+      "source": "P11/P13",
+      "asset_ids": [
+        "T06"
+      ],
+      "linked_selected_measures": [
+        "M09",
+        "M12"
+      ],
+      "safe_recovery_verified": false,
+      "limitation": "P13 mentionne un rapport fourni dans le cas, mais rapport détaillé non annexé ; délais/RPO/non-compromission inconnus.",
+      "owner": "DSI/RSSI et propriétaire métier ; fournisseur concerné àidentifier",
+      "funding_note": "Lot proposé chiffré n’est pas financement approuvé ni capacité disponible ; tout supplément de périmètre/capacité reste àchiffrer."
+    },
+    {
+      "id": "CP09",
+      "capability": "Reprise mobile et dépendances fournisseurs",
+      "status": "Non testée dans le PV source",
+      "source": "P13",
+      "asset_ids": [
+        "T03",
+        "T08",
+        "T19"
+      ],
+      "linked_selected_measures": [
+        "M12"
+      ],
+      "safe_recovery_verified": false,
+      "limitation": "Aucune bascule mobile achetée implicitement ; qualifierDNS, OTP si requis, clés et hébergement avant ouverture.",
+      "owner": "DSI/RSSI et propriétaire métier ; fournisseur concerné àidentifier",
+      "funding_note": "Lot proposé chiffré n’est pas financement approuvé ni capacité disponible ; tout supplément de périmètre/capacité reste àchiffrer."
+    },
+    {
+      "id": "CP10",
+      "capability": "Exercice de crise complet et télémétrie étendue",
+      "status": "Lots exclus du portefeuille retenu",
+      "source": "M10/M01",
+      "asset_ids": [
+        "T18",
+        "T20"
+      ],
+      "linked_selected_measures": [],
+      "safe_recovery_verified": false,
+      "limitation": "M10=150 etM01=380 non financés dansPA ; journalisation minimale fiable et coordination restent des lacunes.",
+      "owner": "DSI/RSSI et propriétaire métier ; fournisseur concerné àidentifier",
+      "funding_note": "Lot proposé chiffré n’est pas financement approuvé ni capacité disponible ; tout supplément de périmètre/capacité reste àchiffrer."
+    },
+    {
+      "id": "CP11",
+      "capability": "Rejeu transactionnel pourRPO15 min et rapprochement indépendant",
+      "status": "Requis, non démontré et non chiffré",
+      "source": "P11/P13/P14",
+      "asset_ids": [
+        "T01",
+        "T02"
+      ],
+      "linked_selected_measures": [],
+      "safe_recovery_verified": false,
+      "limitation": "Cadence30 min et perte1 h ne prouvent pas15 min ; source de transactions et cohérence àétablir.",
+      "owner": "DSI/RSSI et propriétaire métier ; fournisseur concerné àidentifier",
+      "funding_note": "Lot proposé chiffré n’est pas financement approuvé ni capacité disponible ; tout supplément de périmètre/capacité reste àchiffrer."
+    },
+    {
+      "id": "CP12",
+      "capability": "Cellule/procédure de crise et moyens dégradés",
+      "status": "Cellule existante, dispositif incomplet",
+      "source": "P15",
+      "asset_ids": [
+        "T20"
+      ],
+      "linked_selected_measures": [],
+      "safe_recovery_verified": false,
+      "limitation": "Dernier exercice2023 ; contacts hors SI, délégations et capacité de saisie alternative non fournis.",
+      "owner": "DSI/RSSI et propriétaire métier ; fournisseur concerné àidentifier",
+      "funding_note": "Lot proposé chiffré n’est pas financement approuvé ni capacité disponible ; tout supplément de périmètre/capacité reste àchiffrer."
+    },
+    {
+      "id": "CP13",
+      "capability": "Séparation des validations et contrôle du bénéficiaire lors du retour des paiements",
+      "status": "Lot chiffré, non approuvé/non déployé",
+      "source": "M03/P03/I02",
+      "asset_ids": [
+        "T01",
+        "T03",
+        "T17"
+      ],
+      "linked_selected_measures": [
+        "M03"
+      ],
+      "safe_recovery_verified": false,
+      "limitation": "P03 autorise une personne jusqu’à50 kMAD ; ce seuil ne borne pas toutes les pertes. Workflow sûr et rapprochement de toutes les voies non prouvés.",
+      "owner": "DSI/RSSI et propriétaire métier ; fournisseur concerné àidentifier",
+      "funding_note": "Lot proposé chiffré n’est pas financement approuvé ni capacité disponible ; tout supplément de périmètre/capacité reste àchiffrer."
+    }
+  ],
+  "gaps": [
+    {
+      "id": "GR01",
+      "capability_id": "CP07",
+      "gap": "Environnement propre indépendant et capacité pour6 h",
+      "owner": "DSI/Finance",
+      "closure_evidence": "Devis/capacité, isolement et images signées prouvés",
+      "known_catalogue_cost_kmad": null,
+      "status": "Ouvert ; pas clôturé par rédaction du plan",
+      "additional_price_if_unknown": null
+    },
+    {
+      "id": "GR02",
+      "capability_id": "CP04",
+      "gap": "Accès de secours, annuaire sain et clés récupérables sansAD compromis",
+      "owner": "DSI/RSSI",
+      "closure_evidence": "Tests de bootstrap, rotation et garde des clés, séparation des opérateurs",
+      "known_catalogue_cost_kmad": null,
+      "status": "Ouvert ; pas clôturé par rédaction du plan",
+      "additional_price_if_unknown": null
+    },
+    {
+      "id": "GR03",
+      "capability_id": "CP05",
+      "gap": "Immutabilité et point propre de profondeur suffisante",
+      "owner": "DSI/hébergeur",
+      "closure_evidence": "Tentatives de suppression sans détruire une copie utile, rétention et restauration testées",
+      "known_catalogue_cost_kmad": null,
+      "status": "Ouvert ; pas clôturé par rédaction du plan",
+      "additional_price_if_unknown": null
+    },
+    {
+      "id": "GR04",
+      "capability_id": "CP11",
+      "gap": "RPO déclaration15 min, cohérence et rejeu fiable",
+      "owner": "Sinistres/DSI",
+      "closure_evidence": "Point transactionnel indépendant, déduplication et mesure de perte démontrés",
+      "known_catalogue_cost_kmad": null,
+      "status": "Ouvert ; pas clôturé par rédaction du plan",
+      "additional_price_if_unknown": null
+    },
+    {
+      "id": "GR05",
+      "capability_id": "CP08",
+      "gap": "RapportGED et capacité de reprise dans dépendances métier",
+      "owner": "Sinistres/DSI/hébergeur",
+      "closure_evidence": "Rapport complet, temps/RPO, données et liens documents vérifiés",
+      "known_catalogue_cost_kmad": null,
+      "status": "Ouvert ; pas clôturé par rédaction du plan",
+      "additional_price_if_unknown": null
+    },
+    {
+      "id": "GR06",
+      "capability_id": "CP09",
+      "gap": "Reprise mobile hors test et dépendancesDNS/OTP",
+      "owner": "Distribution/DSI/prestataires",
+      "closure_evidence": "Tests bout en bout, comptes, certificats, régions et services tiers qualifiés",
+      "known_catalogue_cost_kmad": null,
+      "status": "Ouvert ; pas clôturé par rédaction du plan",
+      "additional_price_if_unknown": null
+    },
+    {
+      "id": "GR07",
+      "capability_id": "CP10",
+      "gap": "Exercice cyber et crise complet M10",
+      "owner": "DG/Finance/RSSI",
+      "closure_evidence": "Financement et organisation explicites, puis exercice intégré",
+      "known_catalogue_cost_kmad": 150,
+      "status": "Ouvert ; pas clôturé par rédaction du plan",
+      "additional_price_if_unknown": null
+    },
+    {
+      "id": "GR08",
+      "capability_id": "CP03",
+      "gap": "Collecte fiable des journaux cloud/portail et confinement",
+      "owner": "RSSI/SOC",
+      "closure_evidence": "Sources disponibles et accès hors SI, ou périmètreM01 financé ;4 h ne vaut pas capacité maximale",
+      "known_catalogue_cost_kmad": null,
+      "status": "Ouvert ; pas clôturé par rédaction du plan",
+      "additional_price_if_unknown": null
+    },
+    {
+      "id": "GR09",
+      "capability_id": "CP12",
+      "gap": "Contacts, délégations, moyens de communication et mode alternatif",
+      "owner": "DG/métiers/conformité",
+      "closure_evidence": "Annuaire nominatif, canal hors domaine, capacité et protection des saisies alternatives prouvés",
+      "known_catalogue_cost_kmad": null,
+      "status": "Ouvert ; pas clôturé par rédaction du plan",
+      "additional_price_if_unknown": null
+    },
+    {
+      "id": "GR10",
+      "capability_id": "CP13",
+      "gap": "Paiements repris sans doublon et bénéficiaire fiable",
+      "owner": "Sinistres/Finance/DSI",
+      "closure_evidence": "T-M03 et relevés indépendants, blocage des ordres/RIB suspects, toutes voies rapprochées ; lot160 déjà dansPA mais pas disponible prouvé",
+      "known_catalogue_cost_kmad": null,
+      "status": "Ouvert ; pas clôturé par rédaction du plan",
+      "additional_price_if_unknown": null
+    }
+  ],
+  "roles": [
+    {
+      "role": "Directeur de crise",
+      "function": "DG ou délégataire formel",
+      "responsibility": "Activer/créer cellule, arbitrer services, ressources, communication et reprise sous critères sûrs ; suppléant àdésigner."
+    },
+    {
+      "role": "Responsable sécurité",
+      "function": "RSSI",
+      "responsibility": "Qualifier, piloter confinement, preuve de confiance des identités/copies et contrôler les conditions de reconnexion ; alerter tout écart bloquant."
+    },
+    {
+      "role": "Responsable restauration",
+      "function": "DSI/exploitation",
+      "responsibility": "Exécuter séquence et journal technique avec éditeur/hébergeur ; fournir temps et preuves, sans accepter le risque métier."
+    },
+    {
+      "role": "Détection et investigation",
+      "function": "SOC et intervenants habilités",
+      "responsibility": "Signaler et préserver traces ; périmètres cloud/portail non intégrés àcompenser par collecte autorisée, outils/capacité non présumés."
+    },
+    {
+      "role": "Propriétaire déclarations/paiements",
+      "function": "Direction Sinistres avec Finance",
+      "responsibility": "Fixer minimum de service, rapprocher dossiers/RIB/paiements et signer validation métier ; aucun paiement réel de test sans mandat."
+    },
+    {
+      "role": "Propriétaire émission/canaux",
+      "function": "Direction Distribution",
+      "responsibility": "Valider contrats, intermédiaires et canaux ; mobile isolé tant que tests manquants."
+    },
+    {
+      "role": "Conformité et notifications",
+      "function": "Conformité/juridique",
+      "responsibility": "Qualifier champ, faits, obligations et destinataires ; mandat de notification et suppléant àprévoir pour ne pas attendre le comité."
+    },
+    {
+      "role": "Porte-parole",
+      "function": "Communication sousDG",
+      "responsibility": "Messages factuels cohérents, versionnés et accessibles aux assurés/intermédiaires ; pas confirmation de vol sans preuve."
+    },
+    {
+      "role": "Autorité stratégique",
+      "function": "Conseil et comité des risques",
+      "responsibility": "Conseil examine exposition exceptionnelle et financement ; comité recommande, pas pouvoir de signature présumé."
+    },
+    {
+      "role": "Prestataires et tiers",
+      "function": "ÉditeurPR02, cloudPR03, SOCPR05, DNSPR09, banques exécutantesPR11",
+      "responsibility": "Contacts/SLA àvérifier viaM12 ; PR11 n’est pas présumé identique aux3 banques API PR06."
+    }
+  ],
+  "steps": [
+    {
+      "id": "RC00",
+      "phase": "Détection, qualification et activation",
+      "depends_on": [],
+      "owner": "SOC/RSSI puisDG ou délégataire",
+      "actions": [
+        "Horodater premier signal, connaissance, perte du service et décisions séparément ; ne pas attendre8 h ni le délai moyenSOC4 h.",
+        "Activer si chiffrement du cœur confirmé, compromission privilégiée menaçant copies/confiance, ou prévision de dépassementRTO. Ouvrir cellule et journal hors domaine compromis."
+      ],
+      "exit_gate": "Responsable/suppléant identifié et incident qualifié ; si contact indisponible, escalade immédiate, pas attente administrative.",
+      "evidence_to_keep": "Journal d’incident, périmètre, faits/hypothèses et noms/mandats réellement mobilisés",
+      "required_capability_ids": [
+        "CP03",
+        "CP12"
+      ],
+      "execution_status": "Plan, non exécuté"
+    },
+    {
+      "id": "RC01",
+      "phase": "Confinement et préservation",
+      "depends_on": [
+        "RC00"
+      ],
+      "owner": "RSSI/DSI avecSOC",
+      "actions": [
+        "Isoler les hôtes et accès suspects selon périmètre, révoquer sessions suspectes, suspendre réplication qui propagerait corruption et protéger copies contre suppression.",
+        "Préserver traces, copies et chaîne de possession avec horodatage ; ne pas effacer/réinstaller avant collecte autorisée. Ne pas faire une bascule aveugle versRabat."
+      ],
+      "exit_gate": "Propagation contenue selon preuves disponibles ; points de reprise protégés et cause àinvestiguer. Absence d’alerte ne prouve pas absence de compromission.",
+      "evidence_to_keep": "Décisions d’isolement, captures et empreintes, journaux, restrictions de réplication/droits",
+      "required_capability_ids": [
+        "CP01",
+        "CP03",
+        "CP05"
+      ],
+      "execution_status": "Plan, non exécuté"
+    },
+    {
+      "id": "RC02",
+      "phase": "Bootstrap et communications hors SI",
+      "depends_on": [
+        "RC01"
+      ],
+      "owner": "DSI/RSSI etDG",
+      "actions": [
+        "Mobiliser postes d’administration réputés sains, canal de crise indépendant, comptes locaux/de secours et clés sous double garde.",
+        "Valider habilitations sans dépendre de l’annuaire compromis ; si ces moyens manquent, arrêter la remise en ligne et demander moyens spécialisés."
+      ],
+      "exit_gate": "Identités et moyen d’administration indépendants de la compromission établis ; jamais reconstruire la confiance avec le seulAD suspect.",
+      "evidence_to_keep": "Visa des habilitations, garde des secrets, canal et postes utilisés, sans stocker les secrets dans ce dossier",
+      "required_capability_ids": [
+        "CP04",
+        "CP07",
+        "CP12"
+      ],
+      "execution_status": "Plan, non exécuté"
+    },
+    {
+      "id": "RC03",
+      "phase": "Environnement propre isolé",
+      "depends_on": [
+        "RC02"
+      ],
+      "owner": "DSI avec fournisseurs qualifiés selon champ",
+      "actions": [
+        "Préparer réseau/stockage/calcul isolés, images d’installation fiables corrigées, services de temps etDNS de reprise contrôlés ; pas de confiance automatique du siteRabat.",
+        "Vérifier capacité et outils de sécurité/journaux de l’environnement. Ne pas présumer un cleanroom financé par le seul achat de copies.",
+        "Ne pas improviser un transfert vers un nouveau pays/tenant/prestataire : avis conformité sur données, champ05-20 éventuel, clauses et formalités CNDP avant ce changement."
+      ],
+      "exit_gate": "Environnement et administration protégés, capacité attestée ; aucun raccordement aux flux de production infectés.",
+      "evidence_to_keep": "Versions/images, règles réseau, capacité, validation d’isolement et collecte minimale de traces",
+      "required_capability_ids": [
+        "CP06",
+        "CP07",
+        "CP10"
+      ],
+      "execution_status": "Plan, non exécuté"
+    },
+    {
+      "id": "RC04",
+      "phase": "Identités, privilèges et secrets",
+      "depends_on": [
+        "RC03"
+      ],
+      "owner": "DSI/IAM etRSSI",
+      "actions": [
+        "Reconstruire ou restaurer annuaire selon procédure éditeur vérifiée ; vérifier persistance et privilèges, supprimer accès partagés suspects.",
+        "Renouveler secrets de services, certificats/jetons et clésAPI en coordination avec partenaires ; tester MFA/PAM et secours sans réactiver anciennes fédérations non fiables."
+      ],
+      "exit_gate": "Chaîne de confiance administrateur/annuaire/services requalifiée ; rôle et compte distincts pour sauvegardes et restauration.",
+      "evidence_to_keep": "Tests de connexion/révocation, habilitations, rotations attestées et dépendances de clés récupérables",
+      "required_capability_ids": [
+        "CP04",
+        "CP07"
+      ],
+      "execution_status": "Plan, non exécuté"
+    },
+    {
+      "id": "RC05",
+      "phase": "Choisir une copie propre et un point cohérent",
+      "depends_on": [
+        "RC04"
+      ],
+      "owner": "DSI/sauvegardes, RSSI et propriétaire données",
+      "actions": [
+        "Vérifier provenance, rétention, isolement d’identité, droits de suppression et récupérabilité des clés ; tester la suppression sur objet d’exercice, jamais la dernière copie utile.",
+        "Comparer empreintes et cohérence, rechercher contamination/persistance avec outils appropriés. Une empreinte correcte prouve des bits, pas une absence de malware.",
+        "Choisir un point sain cohérent entre bases, files et pièces. S’il est antérieur àla tolérance, le signaler ; aucun point propre prouvé implique blocage de reconnexion."
+      ],
+      "exit_gate": "Copie lisible et confiance suffisante documentée ; âge du point propre/RPO mesuré, incertitudes et dépassements escaladés.",
+      "evidence_to_keep": "Catalogue, tests d’immutabilité, analyse de contamination, clé récupérée, point transactionnel choisi et écartsP14",
+      "required_capability_ids": [
+        "CP05",
+        "CP11"
+      ],
+      "execution_status": "Plan, non exécuté"
+    },
+    {
+      "id": "RC06",
+      "phase": "Restaurer socle et cœur en zone isolée",
+      "depends_on": [
+        "RC05"
+      ],
+      "owner": "DSI et éditeurPR02",
+      "actions": [
+        "Installer versions corrigées, restaurer données du cœur de manière cohérente, rejouer uniquement les transactions vérifiables et documenter tout rejet.",
+        "Vérifier configuration, droits, tâches planifiées et intégrité ; garder endpoints et intégrations externes bloqués. Ne pas ramener le défaut dans une image ancienne."
+      ],
+      "exit_gate": "Socle technique stable, transactions cohérentes et tests de sécurité satisfaisants ; démarrage deDB seul ne clôt pas leRTO.",
+      "evidence_to_keep": "Temps de restauration technique, versions, test de données et liste de transactions rejouées/rejetées",
+      "required_capability_ids": [
+        "CP05",
+        "CP06",
+        "CP07",
+        "CP11"
+      ],
+      "execution_status": "Plan, non exécuté"
+    },
+    {
+      "id": "RC07",
+      "phase": "Vérifier fournisseurs et canaux séparément",
+      "depends_on": [
+        "RC04",
+        "RC05"
+      ],
+      "owner": "DSI, métiers et propriétaires de contrats",
+      "actions": [
+        "Obtenir preuve de confiance des servicesGED/mobile, comptes cloud, clés, DNS et éventuelSMSOTP ; qualifier leur dépendance réelle. Pas de duréeGED/mobile déduite des12 h du cœur.",
+        "Coordonner relevés et contrôles avec banques exécutant les paiementsPR11 ; API de bancassurancePR06 soumise auretest d’autorisationM05, périmètre distinct.",
+        "Une dépendance non critique peut rester isolée ; un service qui requiert uneGED ou un canal indisponible ne peut être déclaré repris. Mobile reste fermé tant que ses essais ne sont pas satisfaisants."
+      ],
+      "exit_gate": "Dépendances nécessaires àchaque service minimum identifiées et vérifiées ; autres canaux explicitement fermés, pas ouverture par héritage.",
+      "evidence_to_keep": "Rapport hébergeur complet, SLA/contacts, essaisGED/mobile, preuves partenaires et périmètres ouverts/fermés",
+      "required_capability_ids": [
+        "CP08",
+        "CP09",
+        "CP10"
+      ],
+      "execution_status": "Plan, non exécuté"
+    },
+    {
+      "id": "RC08",
+      "phase": "Rapprochement métier avant reconnexion",
+      "depends_on": [
+        "RC06",
+        "RC07"
+      ],
+      "owner": "Sinistres/Finance etDistribution",
+      "actions": [
+        "Déclaration : rapprocher identifiants, pièces et reçus sûrs ; traiter doublons et files. Aucune saisie alternative efficace n’est présumée sans capacité/protection démontrées.",
+        "Paiements : rapprocher ordres et relevés bancaires indépendants, vérifierRIB et bénéficiaires avec deux personnes distinctes ; bloquer incertitudes et doublons, ne pas réémettre un lot sans contrôle.",
+        "Émission : contrôler droits/garanties, avenants et pièces ; réconcilier le même point partagé. Mesurer la perte avant puis après toute reconstruction prouvée, sans transformer l’espoir de rejeu en perte nulle."
+      ],
+      "exit_gate": "Visa métier par fonction sur service minimum et données fiables ; écarts/ordres suspects isolés, perte résiduelle explicitée.",
+      "evidence_to_keep": "Listes de rapprochement, écarts, visas métier, preuve de non-duplication et dernière transaction vérifiée",
+      "required_capability_ids": [
+        "CP11",
+        "CP08",
+        "CP13"
+      ],
+      "execution_status": "Plan, non exécuté"
+    },
+    {
+      "id": "RC09",
+      "phase": "Autorisation technique/métier de reconnexion",
+      "depends_on": [
+        "RC08"
+      ],
+      "owner": "DG/directeur de crise avecRSSI,DSI et métiers",
+      "actions": [
+        "Vérifier cause neutralisée dans le périmètre, identités/points propres, contrôles de sécurité, traces, dépendances et capacité de retour arrière vers un état sûr.",
+        "Recueillir visas techniques/métier et avis conformité. Un délai métier dépassé ne justifie pas la reconnexion àun système réputé compromis ; une exception de risque ne rend pas licite un acte interdit.",
+        "Vérifier toute décision de continuité sous le circuit de risque : un visa techniqueDG ne remplace pas leConseil pour une exceptionCritique. La procédure de décision urgente/suppléance manque encore au titreGR09."
+      ],
+      "exit_gate": "Aucun écart bloquant de confiance ; décision nominative, périmètre et conditions horodatés. Si confiance ou propreté de la copie non établie : STOP et alternatives/escalade.",
+      "evidence_to_keep": "Check-list de go/no-go, objections, délégations et décision réelle, pas signature présumée par les consultants",
+      "required_capability_ids": [
+        "CP04",
+        "CP05",
+        "CP07",
+        "CP10"
+      ],
+      "execution_status": "Plan, non exécuté"
+    },
+    {
+      "id": "RC10",
+      "phase": "Retour contrôlé par service",
+      "depends_on": [
+        "RC09"
+      ],
+      "owner": "DSI avecSinistres/Finance/Distribution",
+      "actions": [
+        "Ouvrir aux utilisateurs pilotes et aux fonctions validées : déclaration prioritaire, puis règlements et émission selon dépendances ; droits minimaux, pas réactivation globale des intégrations.",
+        "Tester la fonction minimum réelle avant arrêt de son chronomètre. Un canal mobile non vérifié demeure fermé même si le cœur fonctionne ; toute transaction financière réelle nécessite autorisation métier.",
+        "Surveiller et ré-isoler immédiatement en cas de signal de persistance ou d’intégrité ; pas retour arrière vers la production infectée."
+      ],
+      "exit_gate": "Chaque propriétaire constate son service minimum utilisable ; temps de reprise et données réellement récupérées consignés, sans arrêter les autres horloges.",
+      "evidence_to_keep": "Horodatages par service, pilote, résultats et décision d’élargissement ou de repli",
+      "required_capability_ids": [
+        "CP03",
+        "CP08",
+        "CP09",
+        "CP12"
+      ],
+      "execution_status": "Plan, non exécuté"
+    },
+    {
+      "id": "RC11",
+      "phase": "Stabilisation, bilan et révision",
+      "depends_on": [
+        "RC10"
+      ],
+      "owner": "DG/RSSI/DSI etRisques",
+      "actions": [
+        "Observation renforcée proposée24 h après chaque ouverture, sans la confondre avec un délai légal de notification ; continuer les informations requises en parallèle.",
+        "Rapprocher backlog et incidents résiduels, mener retour d’expérience, corrigerPRA/KRI/contrats et recoter avant toute clôture ou crédit cible."
+      ],
+      "exit_gate": "Clôture explicite après preuves et traitement des écarts, pas retour àla normale du seul fait d’un serveur accessible.",
+      "evidence_to_keep": "Bilan, chronologie, pertes et écarts, actions avec responsables/échéances, communications et mise àjour du registre",
+      "required_capability_ids": [
+        "CP03",
+        "CP12"
+      ],
+      "execution_status": "Plan, non exécuté"
+    }
+  ],
+  "service_objectives_file": "data/recovery_service_objectives.json",
+  "source_evidence": [
+    "P01",
+    "P02",
+    "P05",
+    "P09",
+    "P11",
+    "P12",
+    "P13",
+    "P14",
+    "P15"
+  ],
+  "incident_history_limit": "I01 est un agent arrêté3 jours, pas incident historique du cœur.",
+  "clocks": {
+    "RTO": "t_service_minimum_validé − t_interruption_service ; détection/décision/reconstruction/rapprochement inclus",
+    "RPO": "t_interruption − t_dernière_transaction_propre_cohérente_récupérable ; avant/après rejeu prouvé enregistrés séparément",
+    "timestamps": "ISO8601 avec fuseau, chronologieUTC et affichageAfrica/Casablanca ; détection, connaissance, activation, restauration technique et validation métier distinctes",
+    "missing_timestamps": "Non mesuré, pas0 ; intervalle/bornes conservés si début exact inconnu."
+  },
+  "go_no_go_rule": "Sans environnement/identité/copie propres prouvés, pas de reconnexion. Escalader et qualifier alternatives sûres ; aucune acceptation de risque ne prouve la propreté.",
+  "cost_rule": "BudgetPA2120 et marge80 inchangés ; lots chiffrés proposés non déployés. Cleanroom/rejeu/capacité et coûts hors périmètre restent inconnus.",
+  "planned_outages": "Tout exercice ou changement susceptible d’interrompre la production doit rester hors ouverture des agences ET centre d’appels ; horaires àobtenir, aucune exception par ce dossier.",
+  "actual_execution": {
+    "activation": false,
+    "restoration": false,
+    "reconnection": false,
+    "exercise": false
+  }
+}

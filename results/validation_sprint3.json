@@ -1,0 +1,354 @@
+{
+  "date": "2026-12-18",
+  "case_cutoff": "2026-11-30",
+  "scope": "Vérification documentaire, liens et calculs Sprint3 ; aucune validation empirique des probabilités, acceptation métier ou certification juridique.",
+  "checks_passed": 68,
+  "checks_total": 68,
+  "checks": [
+    {
+      "check": "PowerPoint inchangé",
+      "passed": true,
+      "evidence": "SHA-256 source connu depuis Sprint1"
+    },
+    {
+      "check": "Paquet OOXML intact",
+      "passed": true,
+      "evidence": "CRC du paquet original"
+    },
+    {
+      "check": "21 slides préservées",
+      "passed": true,
+      "evidence": "Aucune slide source omise ou renumérotée"
+    },
+    {
+      "check": "15 P exacts conservés",
+      "passed": true,
+      "evidence": "Comparaison verbatim à extraction source"
+    },
+    {
+      "check": "5 I exacts conservés",
+      "passed": true,
+      "evidence": "Comparaison des conséquences au slide8"
+    },
+    {
+      "check": "Historique Sprint2 préservé",
+      "passed": true,
+      "evidence": "Copie avant modification du suivi"
+    },
+    {
+      "check": "Critères v1 inchangés",
+      "passed": true,
+      "evidence": "Identité binaire avec copie Sprint2 ; aucune adaptation aux scores"
+    },
+    {
+      "check": "Entrées Sprint3 non modifiées",
+      "passed": true,
+      "evidence": "13 empreintes, incluant méthode, droit, actifs, P/I et finances"
+    },
+    {
+      "check": "Fonctions de critères conservées",
+      "passed": true,
+      "evidence": "Empreinte du module Sprint2 lu avant génération"
+    },
+    {
+      "check": "Dates cohérentes",
+      "passed": true,
+      "evidence": "Douze mois prospectifs, aucun fait futur prétendu"
+    },
+    {
+      "check": "12 identifiants uniques",
+      "passed": true,
+      "evidence": "R01–R12, sans identifiant dupliqué"
+    },
+    {
+      "check": "Chaînes et champs complets",
+      "passed": true,
+      "evidence": "Processus, cause, événement, chemin, conséquence, frontières et validations"
+    },
+    {
+      "check": "12 frontières explicites et distinctes",
+      "passed": true,
+      "evidence": "Revue humaine complémentaire : pas douze reformulations d’un même événement"
+    },
+    {
+      "check": "Liens valides : services",
+      "passed": true,
+      "evidence": "Références à l’inventaire Sprint2, aucune CMDB vérifiée prétendue"
+    },
+    {
+      "check": "Liens valides : actifs métier",
+      "passed": true,
+      "evidence": "Références à l’inventaire Sprint2, aucune CMDB vérifiée prétendue"
+    },
+    {
+      "check": "Liens valides : supports",
+      "passed": true,
+      "evidence": "Références à l’inventaire Sprint2, aucune CMDB vérifiée prétendue"
+    },
+    {
+      "check": "Liens valides : dépendances",
+      "passed": true,
+      "evidence": "Références à l’inventaire Sprint2, aucune CMDB vérifiée prétendue"
+    },
+    {
+      "check": "Six services couverts",
+      "passed": true,
+      "evidence": "Couverture déclaration, paiement, contrats, digital, GED et antifraude"
+    },
+    {
+      "check": "Propriétaires métier proposés",
+      "passed": true,
+      "evidence": "Pas DSI seul, pas désignation ou signature fictive"
+    },
+    {
+      "check": "Références de preuves valides",
+      "passed": true,
+      "evidence": "Les observations et les incidents sont séparés"
+    },
+    {
+      "check": "Slides reliées aux preuves",
+      "passed": true,
+      "evidence": "Numéros originaux conservés"
+    },
+    {
+      "check": "15 P tous mappés",
+      "passed": true,
+      "evidence": "Pas de constat ignoré ; P14 traité comme besoin"
+    },
+    {
+      "check": "5 I tous mappés",
+      "passed": true,
+      "evidence": "Rôles directs et analogie limitée I01 explicites"
+    },
+    {
+      "check": "Traçabilité inverse exacte",
+      "passed": true,
+      "evidence": "Deux sens, sans lien orphelin"
+    },
+    {
+      "check": "12 thèmes demandés couverts",
+      "passed": true,
+      "evidence": "Identité, rançongiciel, privilèges, patchs, RIB, API, cloud, étrangers, disponibilité, images, détection, reprise"
+    },
+    {
+      "check": "I02 une seule population",
+      "passed": true,
+      "evidence": "14 paiements, pas calibration de fraude image ou preuve de fuite au centre"
+    },
+    {
+      "check": "I03 uniquement saturation",
+      "passed": true,
+      "evidence": "45 kMAD pour3 h maintenus, aucune panne cloud historique inventée"
+    },
+    {
+      "check": "I05 contrats non personnes",
+      "passed": true,
+      "evidence": "La conversion en personnes est AR01 explicite, pas un fait"
+    },
+    {
+      "check": "17 contrôles/activités décrits",
+      "passed": true,
+      "evidence": "Existence n’est pas efficacité ; diagnostics et besoins distingués"
+    },
+    {
+      "check": "Preuves et limites des contrôles",
+      "passed": true,
+      "evidence": "Portée, opération, effet démontré, limites, écarts, incertitude et source"
+    },
+    {
+      "check": "Liens contrôles bidirectionnels",
+      "passed": true,
+      "evidence": "Mêmes liens dans registre risques et registre contrôles"
+    },
+    {
+      "check": "Catalogue non crédité",
+      "passed": true,
+      "evidence": "Aucune mesure candidate utilisée comme contrôle réalisé"
+    },
+    {
+      "check": "12 candidats et total préservés",
+      "passed": true,
+      "evidence": "3 670 kMAD ; aucune sélection budgétaire"
+    },
+    {
+      "check": "Unités financières source intactes",
+      "passed": true,
+      "evidence": "Pas MAD→kMAD tacite, ni tarif dossier appliqué aux documents"
+    },
+    {
+      "check": "24 états séparés",
+      "passed": true,
+      "evidence": "Définitions distinctes et justification V propre à chaque état"
+    },
+    {
+      "check": "V justifiées séparément",
+      "passed": true,
+      "evidence": "Probabilité d’au moins un épisode métier annuel, jamais nombre d’alertes"
+    },
+    {
+      "check": "Six impacts justifiés par état",
+      "passed": true,
+      "evidence": "Opérationnel, financier, confidentialité, intégrité, droit, réputation"
+    },
+    {
+      "check": "Hypothèses prospectives explicites",
+      "passed": true,
+      "evidence": "Plages de travail, pas taux observés ou IC"
+    },
+    {
+      "check": "Probabilités/classes et V×I recomputés",
+      "passed": true,
+      "evidence": "72 calculs (24 états×3 bornes), recomposition indépendante des bandes et planchers"
+    },
+    {
+      "check": "Plages monotones et bornées",
+      "passed": true,
+      "evidence": "V et chacune des six dimensions : bas<=central<=haut"
+    },
+    {
+      "check": "Confiance séparée des points",
+      "passed": true,
+      "evidence": "Agrégation de qualité V/I, pas ajout ou multiplicateur dans V×I"
+    },
+    {
+      "check": "Repères cœur correctement classés",
+      "passed": true,
+      "evidence": "Unités kMAD/h × heures, par épisode ; pas modèle annuel"
+    },
+    {
+      "check": "Ratios et replis cohérents",
+      "passed": true,
+      "evidence": "Tolérances P14 appliquées seulement aux services indiqués, fallback pour canaux/GED"
+    },
+    {
+      "check": "Exemples personnes correctement classés",
+      "passed": true,
+      "evidence": "Personnes distinctes, catégories de gravité clairement hypothétiques"
+    },
+    {
+      "check": "Écarts tous documentés",
+      "passed": true,
+      "evidence": "Deux crédits de jugementC ; les dix écarts nuls sont aussi expliqués"
+    },
+    {
+      "check": "Deltas numériques exacts",
+      "passed": true,
+      "evidence": "Ni baisse silencieuse d’impact ni remise par confiance"
+    },
+    {
+      "check": "Deux matrices de25 cellules",
+      "passed": true,
+      "evidence": "Échelle commune1–5"
+    },
+    {
+      "check": "12 placements uniques par matrice",
+      "passed": true,
+      "evidence": "Aucun risque omis ou répété dans une matrice"
+    },
+    {
+      "check": "Placements conformes aux cotations",
+      "passed": true,
+      "evidence": "Coordonnées issues des points centraux ; bornes non cachées"
+    },
+    {
+      "check": "Classement reproductible",
+      "passed": true,
+      "evidence": "Bande, S, urgence documentaire juridique, dépendance, ID ; aucune pondération MAD"
+    },
+    {
+      "check": "Synthèse des niveaux actuelle",
+      "passed": true,
+      "evidence": "QuatreCritiques R02/R04/R06/R12, huitÉlevés"
+    },
+    {
+      "check": "Borne haute commande le circuit",
+      "passed": true,
+      "evidence": "Dix circuitsCritiques, R05/R10Élevés, sans remplacement du score central"
+    },
+    {
+      "check": "ConfianceC bloque acceptation",
+      "passed": true,
+      "evidence": "OnzeC ; seulR05B, pas d’acceptation signée"
+    },
+    {
+      "check": "Liens juridiques précis conservés",
+      "passed": true,
+      "evidence": "Sources/articles officiels restent dans registre Sprint2 non modifié"
+    },
+    {
+      "check": "Applicabilité conditionnelle maintenue",
+      "passed": true,
+      "evidence": "Ni désignationIIV ni absence d’autorisation présumées"
+    },
+    {
+      "check": "Aucun manquement confirmé inventé",
+      "passed": true,
+      "evidence": "Le score ne dispense pas du droit ; pratiques dépendantes suspendues à preuve juridique"
+    },
+    {
+      "check": "Cibles réellement vides",
+      "passed": true,
+      "evidence": "Pas de résultats de traitement anticipés"
+    },
+    {
+      "check": "Règles anti-double-compte",
+      "passed": true,
+      "evidence": "Pas de somme des indices, des heures partagées ou de R12 autonome"
+    },
+    {
+      "check": "Deux risques sélectionnés et motivés",
+      "passed": true,
+      "evidence": "Matérialité et données, pas score seul ; modèles non commencés"
+    },
+    {
+      "check": "Pas de modèle financier exécuté",
+      "passed": true,
+      "evidence": "Dossier modèles sans calculs ; repères de gravité dans le registre uniquement"
+    },
+    {
+      "check": "12 hypothèses AR structurées",
+      "passed": true,
+      "evidence": "Liens des plages vers questions et fonctions responsables"
+    },
+    {
+      "check": "Registre lisible complet",
+      "passed": true,
+      "evidence": "12 fiches,24 cotations, classements et liens"
+    },
+    {
+      "check": "Artefacts attendus présents",
+      "passed": true,
+      "evidence": "Livrables consultables et modifiables, pas un simple plan"
+    },
+    {
+      "check": "Deux PNG réellement revus, empreintes valides",
+      "passed": true,
+      "evidence": "Inspection consignée après affichage, indépendante du rendu"
+    },
+    {
+      "check": "47 exigences suivies",
+      "passed": true,
+      "evidence": "Finances, cible, traitement et présentation restent partiels/non commencés"
+    },
+    {
+      "check": "Preuves de suivi résolues",
+      "passed": true,
+      "evidence": "Les liens de preuve Sprint3 sont des fichiers réels"
+    },
+    {
+      "check": "Anciennes hypothèses et décisions préservées",
+      "passed": true,
+      "evidence": "Ajout H26–H31, AR01–AR12, D28–D35 sans réécriture de l’historique"
+    },
+    {
+      "check": "État courant et prochaine limite explicites",
+      "passed": true,
+      "evidence": "Sprint4 proposé, pas démarré ; aucune acceptation ou validation organisationnelle revendiquée"
+    }
+  ],
+  "material_limits": [
+    "Probabilités/gravités AR non calibrées et deux crédits de jugementC à confirmer",
+    "Rapports techniques/contrats absents, revue métier non réalisée",
+    "Critères et délégations proposés, droit conditionnel maintenu ; aucun score cible"
+  ]
+}

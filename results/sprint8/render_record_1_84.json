@@ -1,0 +1,597 @@
+﻿{
+    "application":  "Microsoft PowerPoint",
+    "version":  "16.0",
+    "opened_saved_file":  "C:\\projet magement des risques\\kawkab-cyber-risk\\deliverables\\soumission_finale\\Kawkab_Assurances_Soumission_Final.pptx",
+    "slide_count":  84,
+    "source_sha256":  "70d17f2941c7afcaa57e0cbf2503b1cc8c485f37f68fd379ddb5670ea412532d",
+    "renders":  [
+                    {
+                        "slide":  1,
+                        "file":  "C:\\projet magement des risques\\kawkab-cyber-risk\\slides\\build\\sprint8\\rendered\\slide_01.png",
+                        "tables":  0,
+                        "charts":  0,
+                        "notes_characters":  603
+                    },
+                    {
+                        "slide":  2,
+                        "file":  "C:\\projet magement des risques\\kawkab-cyber-risk\\slides\\build\\sprint8\\rendered\\slide_02.png",
+                        "tables":  0,
+                        "charts":  0,
+                        "notes_characters":  753
+                    },
+                    {
+                        "slide":  3,
+                        "file":  "C:\\projet magement des risques\\kawkab-cyber-risk\\slides\\build\\sprint8\\rendered\\slide_03.png",
+                        "tables":  0,
+                        "charts":  0,
+                        "notes_characters":  674
+                    },
+                    {
+                        "slide":  4,
+                        "file":  "C:\\projet magement des risques\\kawkab-cyber-risk\\slides\\build\\sprint8\\rendered\\slide_04.png",
+                        "tables":  1,
+                        "charts":  0,
+                        "notes_characters":  2791
+                    },
+                    {
+                        "slide":  5,
+                        "file":  "C:\\projet magement des risques\\kawkab-cyber-risk\\slides\\build\\sprint8\\rendered\\slide_05.png",
+                        "tables":  1,
+                        "charts":  0,
+                        "notes_characters":  1024
+                    },
+                    {
+                        "slide":  6,
+                        "file":  "C:\\projet magement des risques\\kawkab-cyber-risk\\slides\\build\\sprint8\\rendered\\slide_06.png",
+                        "tables":  1,
+                        "charts":  0,
+                        "notes_characters":  738
+                    },
+                    {
+                        "slide":  7,
+                        "file":  "C:\\projet magement des risques\\kawkab-cyber-risk\\slides\\build\\sprint8\\rendered\\slide_07.png",
+                        "tables":  1,
+                        "charts":  0,
+                        "notes_characters":  871
+                    },
+                    {
+                        "slide":  8,
+                        "file":  "C:\\projet magement des risques\\kawkab-cyber-risk\\slides\\build\\sprint8\\rendered\\slide_08.png",
+                        "tables":  0,
+                        "charts":  0,
+                        "notes_characters":  982
+                    },
+                    {
+                        "slide":  9,
+                        "file":  "C:\\projet magement des risques\\kawkab-cyber-risk\\slides\\build\\sprint8\\rendered\\slide_09.png",
+                        "tables":  1,
+                        "charts":  0,
+                        "notes_characters":  660
+                    },
+                    {
+                        "slide":  10,
+                        "file":  "C:\\projet magement des risques\\kawkab-cyber-risk\\slides\\build\\sprint8\\rendered\\slide_10.png",
+                        "tables":  1,
+                        "charts":  0,
+                        "notes_characters":  1046
+                    },
+                    {
+                        "slide":  11,
+                        "file":  "C:\\projet magement des risques\\kawkab-cyber-risk\\slides\\build\\sprint8\\rendered\\slide_11.png",
+                        "tables":  1,
+                        "charts":  1,
+                        "notes_characters":  909
+                    },
+                    {
+                        "slide":  12,
+                        "file":  "C:\\projet magement des risques\\kawkab-cyber-risk\\slides\\build\\sprint8\\rendered\\slide_12.png",
+                        "tables":  1,
+                        "charts":  1,
+                        "notes_characters":  967
+                    },
+                    {
+                        "slide":  13,
+                        "file":  "C:\\projet magement des risques\\kawkab-cyber-risk\\slides\\build\\sprint8\\rendered\\slide_13.png",
+                        "tables":  0,
+                        "charts":  0,
+                        "notes_characters":  613
+                    },
+                    {
+                        "slide":  14,
+                        "file":  "C:\\projet magement des risques\\kawkab-cyber-risk\\slides\\build\\sprint8\\rendered\\slide_14.png",
+                        "tables":  0,
+                        "charts":  0,
+                        "notes_characters":  742
+                    },
+                    {
+                        "slide":  15,
+                        "file":  "C:\\projet magement des risques\\kawkab-cyber-risk\\slides\\build\\sprint8\\rendered\\slide_15.png",
+                        "tables":  1,
+                        "charts":  0,
+                        "notes_characters":  960
+                    },
+                    {
+                        "slide":  16,
+                        "file":  "C:\\projet magement des risques\\kawkab-cyber-risk\\slides\\build\\sprint8\\rendered\\slide_16.png",
+                        "tables":  0,
+                        "charts":  0,
+                        "notes_characters":  973
+                    },
+                    {
+                        "slide":  17,
+                        "file":  "C:\\projet magement des risques\\kawkab-cyber-risk\\slides\\build\\sprint8\\rendered\\slide_17.png",
+                        "tables":  1,
+                        "charts":  0,
+                        "notes_characters":  1048
+                    },
+                    {
+                        "slide":  18,
+                        "file":  "C:\\projet magement des risques\\kawkab-cyber-risk\\slides\\build\\sprint8\\rendered\\slide_18.png",
+                        "tables":  1,
+                        "charts":  0,
+                        "notes_characters":  930
+                    },
+                    {
+                        "slide":  19,
+                        "file":  "C:\\projet magement des risques\\kawkab-cyber-risk\\slides\\build\\sprint8\\rendered\\slide_19.png",
+                        "tables":  1,
+                        "charts":  0,
+                        "notes_characters":  848
+                    },
+                    {
+                        "slide":  20,
+                        "file":  "C:\\projet magement des risques\\kawkab-cyber-risk\\slides\\build\\sprint8\\rendered\\slide_20.png",
+                        "tables":  0,
+                        "charts":  0,
+                        "notes_characters":  1313
+                    },
+                    {
+                        "slide":  21,
+                        "file":  "C:\\projet magement des risques\\kawkab-cyber-risk\\slides\\build\\sprint8\\rendered\\slide_21.png",
+                        "tables":  1,
+                        "charts":  0,
+                        "notes_characters":  954
+                    },
+                    {
+                        "slide":  22,
+                        "file":  "C:\\projet magement des risques\\kawkab-cyber-risk\\slides\\build\\sprint8\\rendered\\slide_22.png",
+                        "tables":  0,
+                        "charts":  0,
+                        "notes_characters":  1040
+                    },
+                    {
+                        "slide":  23,
+                        "file":  "C:\\projet magement des risques\\kawkab-cyber-risk\\slides\\build\\sprint8\\rendered\\slide_23.png",
+                        "tables":  1,
+                        "charts":  0,
+                        "notes_characters":  2510
+                    },
+                    {
+                        "slide":  24,
+                        "file":  "C:\\projet magement des risques\\kawkab-cyber-risk\\slides\\build\\sprint8\\rendered\\slide_24.png",
+                        "tables":  1,
+                        "charts":  0,
+                        "notes_characters":  454
+                    },
+                    {
+                        "slide":  25,
+                        "file":  "C:\\projet magement des risques\\kawkab-cyber-risk\\slides\\build\\sprint8\\rendered\\slide_25.png",
+                        "tables":  1,
+                        "charts":  0,
+                        "notes_characters":  435
+                    },
+                    {
+                        "slide":  26,
+                        "file":  "C:\\projet magement des risques\\kawkab-cyber-risk\\slides\\build\\sprint8\\rendered\\slide_26.png",
+                        "tables":  1,
+                        "charts":  0,
+                        "notes_characters":  15204
+                    },
+                    {
+                        "slide":  27,
+                        "file":  "C:\\projet magement des risques\\kawkab-cyber-risk\\slides\\build\\sprint8\\rendered\\slide_27.png",
+                        "tables":  1,
+                        "charts":  0,
+                        "notes_characters":  8037
+                    },
+                    {
+                        "slide":  28,
+                        "file":  "C:\\projet magement des risques\\kawkab-cyber-risk\\slides\\build\\sprint8\\rendered\\slide_28.png",
+                        "tables":  1,
+                        "charts":  0,
+                        "notes_characters":  10520
+                    },
+                    {
+                        "slide":  29,
+                        "file":  "C:\\projet magement des risques\\kawkab-cyber-risk\\slides\\build\\sprint8\\rendered\\slide_29.png",
+                        "tables":  1,
+                        "charts":  0,
+                        "notes_characters":  8974
+                    },
+                    {
+                        "slide":  30,
+                        "file":  "C:\\projet magement des risques\\kawkab-cyber-risk\\slides\\build\\sprint8\\rendered\\slide_30.png",
+                        "tables":  1,
+                        "charts":  0,
+                        "notes_characters":  9597
+                    },
+                    {
+                        "slide":  31,
+                        "file":  "C:\\projet magement des risques\\kawkab-cyber-risk\\slides\\build\\sprint8\\rendered\\slide_31.png",
+                        "tables":  1,
+                        "charts":  0,
+                        "notes_characters":  8561
+                    },
+                    {
+                        "slide":  32,
+                        "file":  "C:\\projet magement des risques\\kawkab-cyber-risk\\slides\\build\\sprint8\\rendered\\slide_32.png",
+                        "tables":  1,
+                        "charts":  0,
+                        "notes_characters":  7734
+                    },
+                    {
+                        "slide":  33,
+                        "file":  "C:\\projet magement des risques\\kawkab-cyber-risk\\slides\\build\\sprint8\\rendered\\slide_33.png",
+                        "tables":  1,
+                        "charts":  0,
+                        "notes_characters":  9431
+                    },
+                    {
+                        "slide":  34,
+                        "file":  "C:\\projet magement des risques\\kawkab-cyber-risk\\slides\\build\\sprint8\\rendered\\slide_34.png",
+                        "tables":  1,
+                        "charts":  0,
+                        "notes_characters":  8880
+                    },
+                    {
+                        "slide":  35,
+                        "file":  "C:\\projet magement des risques\\kawkab-cyber-risk\\slides\\build\\sprint8\\rendered\\slide_35.png",
+                        "tables":  1,
+                        "charts":  0,
+                        "notes_characters":  7608
+                    },
+                    {
+                        "slide":  36,
+                        "file":  "C:\\projet magement des risques\\kawkab-cyber-risk\\slides\\build\\sprint8\\rendered\\slide_36.png",
+                        "tables":  1,
+                        "charts":  0,
+                        "notes_characters":  7678
+                    },
+                    {
+                        "slide":  37,
+                        "file":  "C:\\projet magement des risques\\kawkab-cyber-risk\\slides\\build\\sprint8\\rendered\\slide_37.png",
+                        "tables":  1,
+                        "charts":  0,
+                        "notes_characters":  8431
+                    },
+                    {
+                        "slide":  38,
+                        "file":  "C:\\projet magement des risques\\kawkab-cyber-risk\\slides\\build\\sprint8\\rendered\\slide_38.png",
+                        "tables":  1,
+                        "charts":  0,
+                        "notes_characters":  10436
+                    },
+                    {
+                        "slide":  39,
+                        "file":  "C:\\projet magement des risques\\kawkab-cyber-risk\\slides\\build\\sprint8\\rendered\\slide_39.png",
+                        "tables":  1,
+                        "charts":  0,
+                        "notes_characters":  1714
+                    },
+                    {
+                        "slide":  40,
+                        "file":  "C:\\projet magement des risques\\kawkab-cyber-risk\\slides\\build\\sprint8\\rendered\\slide_40.png",
+                        "tables":  1,
+                        "charts":  0,
+                        "notes_characters":  1660
+                    },
+                    {
+                        "slide":  41,
+                        "file":  "C:\\projet magement des risques\\kawkab-cyber-risk\\slides\\build\\sprint8\\rendered\\slide_41.png",
+                        "tables":  1,
+                        "charts":  0,
+                        "notes_characters":  1667
+                    },
+                    {
+                        "slide":  42,
+                        "file":  "C:\\projet magement des risques\\kawkab-cyber-risk\\slides\\build\\sprint8\\rendered\\slide_42.png",
+                        "tables":  1,
+                        "charts":  0,
+                        "notes_characters":  1679
+                    },
+                    {
+                        "slide":  43,
+                        "file":  "C:\\projet magement des risques\\kawkab-cyber-risk\\slides\\build\\sprint8\\rendered\\slide_43.png",
+                        "tables":  1,
+                        "charts":  0,
+                        "notes_characters":  1727
+                    },
+                    {
+                        "slide":  44,
+                        "file":  "C:\\projet magement des risques\\kawkab-cyber-risk\\slides\\build\\sprint8\\rendered\\slide_44.png",
+                        "tables":  1,
+                        "charts":  0,
+                        "notes_characters":  1246
+                    },
+                    {
+                        "slide":  45,
+                        "file":  "C:\\projet magement des risques\\kawkab-cyber-risk\\slides\\build\\sprint8\\rendered\\slide_45.png",
+                        "tables":  1,
+                        "charts":  0,
+                        "notes_characters":  848
+                    },
+                    {
+                        "slide":  46,
+                        "file":  "C:\\projet magement des risques\\kawkab-cyber-risk\\slides\\build\\sprint8\\rendered\\slide_46.png",
+                        "tables":  1,
+                        "charts":  0,
+                        "notes_characters":  699
+                    },
+                    {
+                        "slide":  47,
+                        "file":  "C:\\projet magement des risques\\kawkab-cyber-risk\\slides\\build\\sprint8\\rendered\\slide_47.png",
+                        "tables":  1,
+                        "charts":  0,
+                        "notes_characters":  1955
+                    },
+                    {
+                        "slide":  48,
+                        "file":  "C:\\projet magement des risques\\kawkab-cyber-risk\\slides\\build\\sprint8\\rendered\\slide_48.png",
+                        "tables":  1,
+                        "charts":  0,
+                        "notes_characters":  2241
+                    },
+                    {
+                        "slide":  49,
+                        "file":  "C:\\projet magement des risques\\kawkab-cyber-risk\\slides\\build\\sprint8\\rendered\\slide_49.png",
+                        "tables":  1,
+                        "charts":  0,
+                        "notes_characters":  2434
+                    },
+                    {
+                        "slide":  50,
+                        "file":  "C:\\projet magement des risques\\kawkab-cyber-risk\\slides\\build\\sprint8\\rendered\\slide_50.png",
+                        "tables":  1,
+                        "charts":  0,
+                        "notes_characters":  2051
+                    },
+                    {
+                        "slide":  51,
+                        "file":  "C:\\projet magement des risques\\kawkab-cyber-risk\\slides\\build\\sprint8\\rendered\\slide_51.png",
+                        "tables":  1,
+                        "charts":  0,
+                        "notes_characters":  2138
+                    },
+                    {
+                        "slide":  52,
+                        "file":  "C:\\projet magement des risques\\kawkab-cyber-risk\\slides\\build\\sprint8\\rendered\\slide_52.png",
+                        "tables":  1,
+                        "charts":  0,
+                        "notes_characters":  2217
+                    },
+                    {
+                        "slide":  53,
+                        "file":  "C:\\projet magement des risques\\kawkab-cyber-risk\\slides\\build\\sprint8\\rendered\\slide_53.png",
+                        "tables":  0,
+                        "charts":  0,
+                        "notes_characters":  1696
+                    },
+                    {
+                        "slide":  54,
+                        "file":  "C:\\projet magement des risques\\kawkab-cyber-risk\\slides\\build\\sprint8\\rendered\\slide_54.png",
+                        "tables":  0,
+                        "charts":  0,
+                        "notes_characters":  1180
+                    },
+                    {
+                        "slide":  55,
+                        "file":  "C:\\projet magement des risques\\kawkab-cyber-risk\\slides\\build\\sprint8\\rendered\\slide_55.png",
+                        "tables":  0,
+                        "charts":  0,
+                        "notes_characters":  2625
+                    },
+                    {
+                        "slide":  56,
+                        "file":  "C:\\projet magement des risques\\kawkab-cyber-risk\\slides\\build\\sprint8\\rendered\\slide_56.png",
+                        "tables":  0,
+                        "charts":  0,
+                        "notes_characters":  1009
+                    },
+                    {
+                        "slide":  57,
+                        "file":  "C:\\projet magement des risques\\kawkab-cyber-risk\\slides\\build\\sprint8\\rendered\\slide_57.png",
+                        "tables":  1,
+                        "charts":  0,
+                        "notes_characters":  2600
+                    },
+                    {
+                        "slide":  58,
+                        "file":  "C:\\projet magement des risques\\kawkab-cyber-risk\\slides\\build\\sprint8\\rendered\\slide_58.png",
+                        "tables":  1,
+                        "charts":  0,
+                        "notes_characters":  2714
+                    },
+                    {
+                        "slide":  59,
+                        "file":  "C:\\projet magement des risques\\kawkab-cyber-risk\\slides\\build\\sprint8\\rendered\\slide_59.png",
+                        "tables":  1,
+                        "charts":  0,
+                        "notes_characters":  483
+                    },
+                    {
+                        "slide":  60,
+                        "file":  "C:\\projet magement des risques\\kawkab-cyber-risk\\slides\\build\\sprint8\\rendered\\slide_60.png",
+                        "tables":  1,
+                        "charts":  0,
+                        "notes_characters":  948
+                    },
+                    {
+                        "slide":  61,
+                        "file":  "C:\\projet magement des risques\\kawkab-cyber-risk\\slides\\build\\sprint8\\rendered\\slide_61.png",
+                        "tables":  1,
+                        "charts":  0,
+                        "notes_characters":  1125
+                    },
+                    {
+                        "slide":  62,
+                        "file":  "C:\\projet magement des risques\\kawkab-cyber-risk\\slides\\build\\sprint8\\rendered\\slide_62.png",
+                        "tables":  1,
+                        "charts":  0,
+                        "notes_characters":  982
+                    },
+                    {
+                        "slide":  63,
+                        "file":  "C:\\projet magement des risques\\kawkab-cyber-risk\\slides\\build\\sprint8\\rendered\\slide_63.png",
+                        "tables":  0,
+                        "charts":  1,
+                        "notes_characters":  699
+                    },
+                    {
+                        "slide":  64,
+                        "file":  "C:\\projet magement des risques\\kawkab-cyber-risk\\slides\\build\\sprint8\\rendered\\slide_64.png",
+                        "tables":  0,
+                        "charts":  1,
+                        "notes_characters":  699
+                    },
+                    {
+                        "slide":  65,
+                        "file":  "C:\\projet magement des risques\\kawkab-cyber-risk\\slides\\build\\sprint8\\rendered\\slide_65.png",
+                        "tables":  1,
+                        "charts":  0,
+                        "notes_characters":  783
+                    },
+                    {
+                        "slide":  66,
+                        "file":  "C:\\projet magement des risques\\kawkab-cyber-risk\\slides\\build\\sprint8\\rendered\\slide_66.png",
+                        "tables":  1,
+                        "charts":  0,
+                        "notes_characters":  11165
+                    },
+                    {
+                        "slide":  67,
+                        "file":  "C:\\projet magement des risques\\kawkab-cyber-risk\\slides\\build\\sprint8\\rendered\\slide_67.png",
+                        "tables":  1,
+                        "charts":  0,
+                        "notes_characters":  7946
+                    },
+                    {
+                        "slide":  68,
+                        "file":  "C:\\projet magement des risques\\kawkab-cyber-risk\\slides\\build\\sprint8\\rendered\\slide_68.png",
+                        "tables":  1,
+                        "charts":  0,
+                        "notes_characters":  7695
+                    },
+                    {
+                        "slide":  69,
+                        "file":  "C:\\projet magement des risques\\kawkab-cyber-risk\\slides\\build\\sprint8\\rendered\\slide_69.png",
+                        "tables":  1,
+                        "charts":  0,
+                        "notes_characters":  5840
+                    },
+                    {
+                        "slide":  70,
+                        "file":  "C:\\projet magement des risques\\kawkab-cyber-risk\\slides\\build\\sprint8\\rendered\\slide_70.png",
+                        "tables":  1,
+                        "charts":  0,
+                        "notes_characters":  1369
+                    },
+                    {
+                        "slide":  71,
+                        "file":  "C:\\projet magement des risques\\kawkab-cyber-risk\\slides\\build\\sprint8\\rendered\\slide_71.png",
+                        "tables":  1,
+                        "charts":  0,
+                        "notes_characters":  4844
+                    },
+                    {
+                        "slide":  72,
+                        "file":  "C:\\projet magement des risques\\kawkab-cyber-risk\\slides\\build\\sprint8\\rendered\\slide_72.png",
+                        "tables":  1,
+                        "charts":  0,
+                        "notes_characters":  5697
+                    },
+                    {
+                        "slide":  73,
+                        "file":  "C:\\projet magement des risques\\kawkab-cyber-risk\\slides\\build\\sprint8\\rendered\\slide_73.png",
+                        "tables":  1,
+                        "charts":  0,
+                        "notes_characters":  4401
+                    },
+                    {
+                        "slide":  74,
+                        "file":  "C:\\projet magement des risques\\kawkab-cyber-risk\\slides\\build\\sprint8\\rendered\\slide_74.png",
+                        "tables":  1,
+                        "charts":  0,
+                        "notes_characters":  3928
+                    },
+                    {
+                        "slide":  75,
+                        "file":  "C:\\projet magement des risques\\kawkab-cyber-risk\\slides\\build\\sprint8\\rendered\\slide_75.png",
+                        "tables":  1,
+                        "charts":  0,
+                        "notes_characters":  10572
+                    },
+                    {
+                        "slide":  76,
+                        "file":  "C:\\projet magement des risques\\kawkab-cyber-risk\\slides\\build\\sprint8\\rendered\\slide_76.png",
+                        "tables":  1,
+                        "charts":  0,
+                        "notes_characters":  10707
+                    },
+                    {
+                        "slide":  77,
+                        "file":  "C:\\projet magement des risques\\kawkab-cyber-risk\\slides\\build\\sprint8\\rendered\\slide_77.png",
+                        "tables":  1,
+                        "charts":  0,
+                        "notes_characters":  7397
+                    },
+                    {
+                        "slide":  78,
+                        "file":  "C:\\projet magement des risques\\kawkab-cyber-risk\\slides\\build\\sprint8\\rendered\\slide_78.png",
+                        "tables":  1,
+                        "charts":  0,
+                        "notes_characters":  7967
+                    },
+                    {
+                        "slide":  79,
+                        "file":  "C:\\projet magement des risques\\kawkab-cyber-risk\\slides\\build\\sprint8\\rendered\\slide_79.png",
+                        "tables":  1,
+                        "charts":  0,
+                        "notes_characters":  5159
+                    },
+                    {
+                        "slide":  80,
+                        "file":  "C:\\projet magement des risques\\kawkab-cyber-risk\\slides\\build\\sprint8\\rendered\\slide_80.png",
+                        "tables":  0,
+                        "charts":  0,
+                        "notes_characters":  15398
+                    },
+                    {
+                        "slide":  81,
+                        "file":  "C:\\projet magement des risques\\kawkab-cyber-risk\\slides\\build\\sprint8\\rendered\\slide_81.png",
+                        "tables":  0,
+                        "charts":  0,
+                        "notes_characters":  9913
+                    },
+                    {
+                        "slide":  82,
+                        "file":  "C:\\projet magement des risques\\kawkab-cyber-risk\\slides\\build\\sprint8\\rendered\\slide_82.png",
+                        "tables":  1,
+                        "charts":  0,
+                        "notes_characters":  2932
+                    },
+                    {
+                        "slide":  83,
+                        "file":  "C:\\projet magement des risques\\kawkab-cyber-risk\\slides\\build\\sprint8\\rendered\\slide_83.png",
+                        "tables":  1,
+                        "charts":  0,
+                        "notes_characters":  1980
+                    },
+                    {
+                        "slide":  84,
+                        "file":  "C:\\projet magement des risques\\kawkab-cyber-risk\\slides\\build\\sprint8\\rendered\\slide_84.png",
+                        "tables":  0,
+                        "charts":  0,
+                        "notes_characters":  6870
+                    }
+                ]
+}

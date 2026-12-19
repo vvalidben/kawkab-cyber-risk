@@ -1,0 +1,1152 @@
+{
+  "version": "1.0",
+  "date": "2026-12-18",
+  "case_cutoff": "2026-11-30",
+  "status": "Besoins, regroupements et propriétaires proposés par les analystes, à valider ; pas de cotation de scénario.",
+  "business_assets": [
+    {
+      "id": "B01",
+      "name": "Identité et coordonnées des assurés",
+      "business_owner": "Distribution",
+      "cia_needs": {
+        "C": 2,
+        "I": 3,
+        "D": 3
+      },
+      "rationale": "Coordonnées privées, identification et continuité des prestations.",
+      "source": "03 ; P08 ; I02"
+    },
+    {
+      "id": "B02",
+      "name": "Contrats, garanties et droits associés",
+      "business_owner": "Distribution",
+      "cia_needs": {
+        "C": 2,
+        "I": 3,
+        "D": 2
+      },
+      "rationale": "Exactitude des droits ; consultation interbanque et contrats consultés.",
+      "source": "02–04 ; P06 ; I05"
+    },
+    {
+      "id": "B03",
+      "name": "Dossiers sinistres et pièces, dont contenu santé à confirmer",
+      "business_owner": "Sinistres",
+      "cia_needs": {
+        "C": 3,
+        "I": 3,
+        "D": 3
+      },
+      "rationale": "Urgence des prestations ; confidentialité accrue si les pièces contiennent des informations médicales.",
+      "source": "03 ; P14"
+    },
+    {
+      "id": "B04",
+      "name": "Bénéficiaires, RIB et instructions de règlement",
+      "business_owner": "Sinistres",
+      "cia_needs": {
+        "C": 2,
+        "I": 3,
+        "D": 3
+      },
+      "rationale": "Détournements avérés ; intégrité déterminante du bénéficiaire.",
+      "source": "P03 ; P08 ; I02"
+    },
+    {
+      "id": "B05",
+      "name": "Déclarations, photos et résultats des contrôles antifraude",
+      "business_owner": "Antifraude",
+      "cia_needs": {
+        "C": 3,
+        "I": 3,
+        "D": 2
+      },
+      "rationale": "Préserver les pièces et éviter les conclusions erronées ; sensibilité de certaines pièces à confirmer.",
+      "source": "P07 ; I02"
+    },
+    {
+      "id": "B06",
+      "name": "Corpus documentaire GED : pièces contrats et sinistres",
+      "business_owner": "Sinistres, Distribution pour contrats",
+      "cia_needs": {
+        "C": 3,
+        "I": 3,
+        "D": 3
+      },
+      "rationale": "Documents exposés ; disponibilité héritée des services utilisateurs à valider.",
+      "source": "P04 ; P11–P13 ; I04"
+    }
+  ],
+  "support_assets": [
+    {
+      "id": "T01",
+      "name": "Progiciel contrats/sinistres",
+      "type": "logiciel",
+      "technical_or_support_owner": "DSI",
+      "cia_needs": {
+        "C": 3,
+        "I": 3,
+        "D": 3
+      },
+      "source": "02–04 ; P05 ; P11–P14",
+      "basis": "Besoin proposé par héritage maximal et sensibilité du support ; ne décrit pas un contrôle déjà efficace."
+    },
+    {
+      "id": "T02",
+      "name": "Bases assurés et données opérationnelles",
+      "type": "stockage technique",
+      "technical_or_support_owner": "DSI",
+      "cia_needs": {
+        "C": 3,
+        "I": 3,
+        "D": 3
+      },
+      "source": "04 ; P06",
+      "basis": "Besoin proposé par héritage maximal et sensibilité du support ; ne décrit pas un contrôle déjà efficace."
+    },
+    {
+      "id": "T03",
+      "name": "Application mobile hébergée dans le cloud",
+      "type": "canal technique",
+      "technical_or_support_owner": "DSI",
+      "cia_needs": {
+        "C": 3,
+        "I": 3,
+        "D": 3
+      },
+      "source": "03 ; P13 ; I02–I03",
+      "basis": "Besoin proposé par héritage maximal et sensibilité du support ; ne décrit pas un contrôle déjà efficace."
+    },
+    {
+      "id": "T04",
+      "name": "Portail intermédiaires",
+      "type": "canal technique",
+      "technical_or_support_owner": "DSI",
+      "cia_needs": {
+        "C": 3,
+        "I": 3,
+        "D": 2
+      },
+      "source": "P02 ; P09 ; I05",
+      "basis": "Besoin proposé par héritage maximal et sensibilité du support ; ne décrit pas un contrôle déjà efficace. C3 prudent sur le périmètre informationnel candidat ; affiner si la vue limitée sans contenu sensible est prouvée."
+    },
+    {
+      "id": "T05",
+      "name": "API bancassurance, passerelle et WAF",
+      "type": "interfaces techniques",
+      "technical_or_support_owner": "DSI",
+      "cia_needs": {
+        "C": 3,
+        "I": 3,
+        "D": 2
+      },
+      "source": "04 ; P06",
+      "basis": "Besoin proposé par héritage maximal et sensibilité du support ; ne décrit pas un contrôle déjà efficace. C3 prudent sur le périmètre informationnel candidat ; affiner si la vue limitée sans contenu sensible est prouvée."
+    },
+    {
+      "id": "T06",
+      "name": "Plateforme GED cloud",
+      "type": "service cloud",
+      "technical_or_support_owner": "DSI",
+      "cia_needs": {
+        "C": 3,
+        "I": 3,
+        "D": 3
+      },
+      "source": "03–04 ; P04 ; P11–P13",
+      "basis": "Besoin proposé par héritage maximal et sensibilité du support ; ne décrit pas un contrôle déjà efficace."
+    },
+    {
+      "id": "T07",
+      "name": "IAM, annuaire et authentification",
+      "type": "identité technique",
+      "technical_or_support_owner": "DSI",
+      "cia_needs": {
+        "C": 3,
+        "I": 3,
+        "D": 3
+      },
+      "source": "04 ; P02 ; P12",
+      "basis": "Besoin proposé par héritage maximal et sensibilité du support ; ne décrit pas un contrôle déjà efficace."
+    },
+    {
+      "id": "T08",
+      "name": "DNS, réseau et interconnexion des sites/services",
+      "type": "infrastructure",
+      "technical_or_support_owner": "DSI",
+      "cia_needs": {
+        "C": 2,
+        "I": 3,
+        "D": 3
+      },
+      "source": "04",
+      "basis": "Besoin proposé par héritage maximal et sensibilité du support ; ne décrit pas un contrôle déjà efficace."
+    },
+    {
+      "id": "T09",
+      "name": "Site de production de Casablanca",
+      "type": "site",
+      "technical_or_support_owner": "DSI",
+      "cia_needs": {
+        "C": 3,
+        "I": 3,
+        "D": 3
+      },
+      "source": "03",
+      "basis": "Besoin proposé par héritage maximal et sensibilité du support ; ne décrit pas un contrôle déjà efficace."
+    },
+    {
+      "id": "T10",
+      "name": "Site de secours de Rabat",
+      "type": "site",
+      "technical_or_support_owner": "DSI",
+      "cia_needs": {
+        "C": 3,
+        "I": 3,
+        "D": 3
+      },
+      "source": "03 ; P11 ; P13",
+      "basis": "Besoin proposé par héritage maximal et sensibilité du support ; ne décrit pas un contrôle déjà efficace."
+    },
+    {
+      "id": "T11",
+      "name": "Chaîne de réplication du progiciel",
+      "type": "mécanisme de support",
+      "technical_or_support_owner": "DSI",
+      "cia_needs": {
+        "C": 3,
+        "I": 3,
+        "D": 3
+      },
+      "source": "P11",
+      "basis": "Besoin proposé par héritage maximal et sensibilité du support ; ne décrit pas un contrôle déjà efficace."
+    },
+    {
+      "id": "T12",
+      "name": "Copies et outils de sauvegarde/restauration",
+      "type": "mécanisme de support",
+      "technical_or_support_owner": "DSI",
+      "cia_needs": {
+        "C": 3,
+        "I": 3,
+        "D": 3
+      },
+      "source": "P11–P13",
+      "basis": "Besoin proposé par héritage maximal et sensibilité du support ; ne décrit pas un contrôle déjà efficace."
+    },
+    {
+      "id": "T13",
+      "name": "Administration cloud et privilèges",
+      "type": "accès privilégiés",
+      "technical_or_support_owner": "DSI",
+      "cia_needs": {
+        "C": 3,
+        "I": 3,
+        "D": 3
+      },
+      "source": "P12",
+      "basis": "Besoin proposé par héritage maximal et sensibilité du support ; ne décrit pas un contrôle déjà efficace."
+    },
+    {
+      "id": "T14",
+      "name": "Accès éditeur et prestataires",
+      "type": "accès distant",
+      "technical_or_support_owner": "DSI",
+      "cia_needs": {
+        "C": 3,
+        "I": 3,
+        "D": 3
+      },
+      "source": "04 ; P05",
+      "basis": "Besoin proposé par héritage maximal et sensibilité du support ; ne décrit pas un contrôle déjà efficace."
+    },
+    {
+      "id": "T15",
+      "name": "Postes compagnie et serveurs",
+      "type": "parc technique",
+      "technical_or_support_owner": "DSI",
+      "cia_needs": {
+        "C": 3,
+        "I": 3,
+        "D": 3
+      },
+      "source": "P01 ; P05",
+      "basis": "Besoin proposé par héritage maximal et sensibilité du support ; ne décrit pas un contrôle déjà efficace."
+    },
+    {
+      "id": "T16",
+      "name": "Postes agents hors domaine",
+      "type": "parc externe",
+      "technical_or_support_owner": "Distribution, agent pour exploitation",
+      "cia_needs": {
+        "C": 3,
+        "I": 3,
+        "D": 2
+      },
+      "source": "P01–P02 ; I01",
+      "basis": "Besoin proposé par héritage maximal et sensibilité du support ; ne décrit pas un contrôle déjà efficace. C3 prudent sur le périmètre informationnel candidat ; affiner si la vue limitée sans contenu sensible est prouvée."
+    },
+    {
+      "id": "T17",
+      "name": "Outils et accès du centre d’appels",
+      "type": "support externalisé",
+      "technical_or_support_owner": "DSI, Distribution pour contrat",
+      "cia_needs": {
+        "C": 3,
+        "I": 3,
+        "D": 3
+      },
+      "source": "P08 ; I02",
+      "basis": "Besoin proposé par héritage maximal et sensibilité du support ; ne décrit pas un contrôle déjà efficace. C3 prudent sur le périmètre informationnel candidat ; affiner si la vue limitée sans contenu sensible est prouvée."
+    },
+    {
+      "id": "T18",
+      "name": "SOC, journaux et traces de sécurité",
+      "type": "supervision",
+      "technical_or_support_owner": "RSSI",
+      "cia_needs": {
+        "C": 2,
+        "I": 3,
+        "D": 3
+      },
+      "source": "04 ; P09",
+      "basis": "Besoin proposé par héritage maximal et sensibilité du support ; ne décrit pas un contrôle déjà efficace."
+    },
+    {
+      "id": "T19",
+      "name": "Service SMS OTP",
+      "type": "dépendance d’authentification",
+      "technical_or_support_owner": "DSI",
+      "cia_needs": {
+        "C": 3,
+        "I": 3,
+        "D": 3
+      },
+      "source": "04",
+      "basis": "Besoin proposé par héritage maximal et sensibilité du support ; ne décrit pas un contrôle déjà efficace."
+    },
+    {
+      "id": "T20",
+      "name": "Procédures de crise et de reprise, contacts",
+      "type": "support organisationnel",
+      "technical_or_support_owner": "Risques, DSI et RSSI",
+      "cia_needs": {
+        "C": 2,
+        "I": 3,
+        "D": 3
+      },
+      "source": "P15",
+      "basis": "Besoin proposé par héritage maximal et sensibilité du support ; ne décrit pas un contrôle déjà efficace."
+    },
+    {
+      "id": "T21",
+      "name": "EDR et moyens de gestion des correctifs",
+      "type": "contrôles techniques",
+      "technical_or_support_owner": "RSSI, DSI pour exploitation",
+      "cia_needs": {
+        "C": 2,
+        "I": 3,
+        "D": 3
+      },
+      "source": "P01 ; P05",
+      "basis": "Besoin proposé par héritage maximal et sensibilité du support ; ne décrit pas un contrôle déjà efficace."
+    }
+  ],
+  "providers": [
+    {
+      "id": "PR01",
+      "name": "DSI/exploitation compagnie",
+      "type": "interne",
+      "status": "Établi, périmètre à détailler",
+      "source": "03"
+    },
+    {
+      "id": "PR02",
+      "name": "Éditeur du progiciel",
+      "type": "externe",
+      "status": "Établi, identité/contrat non fournis",
+      "source": "03 ; P05"
+    },
+    {
+      "id": "PR03",
+      "name": "Hébergeur cloud en Europe",
+      "type": "externe",
+      "status": "Établi ; pays, sous-traitants et localisation des copies inconnus",
+      "source": "03 ; P04 ; P11–P13"
+    },
+    {
+      "id": "PR04",
+      "name": "Centre d’appels à l’étranger",
+      "type": "externe",
+      "status": "Établi ; pays et sous-traitants inconnus",
+      "source": "P08 ; P10"
+    },
+    {
+      "id": "PR05",
+      "name": "SOC externalisé",
+      "type": "externe",
+      "status": "Établi ; journaux cloud/portail hors intégration",
+      "source": "03 ; P09"
+    },
+    {
+      "id": "PR06",
+      "name": "Trois banques partenaires",
+      "type": "partenaires",
+      "status": "Établi ; noms et contrats inconnus",
+      "source": "03 ; P06"
+    },
+    {
+      "id": "PR07",
+      "name": "Agents et courtiers",
+      "type": "partenaires",
+      "status": "420 intermédiaires ; postes non gérés par la compagnie",
+      "source": "03 ; P01–P02"
+    },
+    {
+      "id": "PR08",
+      "name": "Experts",
+      "type": "externe",
+      "status": "Bloc du schéma ; responsabilités et flux non détaillés",
+      "source": "04"
+    },
+    {
+      "id": "PR09",
+      "name": "Fournisseurs de connectivité/DNS",
+      "type": "dépendance à identifier",
+      "status": "Dépendance réseau/DNS citée ; prestataires exacts non fournis",
+      "source": "04"
+    },
+    {
+      "id": "PR10",
+      "name": "Fournisseur SMS OTP",
+      "type": "dépendance à identifier",
+      "status": "Service cité ; fournisseur et périmètre inconnus",
+      "source": "04"
+    },
+    {
+      "id": "PR11",
+      "name": "Banques exécutant les virements",
+      "type": "dépendance à identifier",
+      "status": "Règlements par virement établis ; établissements exécutants inconnus, pas présumés identiques aux trois partenaires bancassurance",
+      "source": "03 ; I02"
+    }
+  ],
+  "services": [
+    {
+      "id": "SV01",
+      "name": "Déclarer et instruire les sinistres",
+      "owner": "Direction sinistres",
+      "business_assets": [
+        "B01",
+        "B02",
+        "B03",
+        "B06"
+      ],
+      "support_assets": [
+        "T01",
+        "T02",
+        "T03",
+        "T06",
+        "T07",
+        "T08",
+        "T09",
+        "T10",
+        "T11",
+        "T12",
+        "T15",
+        "T17",
+        "T18",
+        "T20",
+        "T21"
+      ],
+      "providers": [
+        "PR01",
+        "PR02",
+        "PR03",
+        "PR04",
+        "PR05",
+        "PR07",
+        "PR08",
+        "PR09"
+      ],
+      "cia": [
+        3,
+        3,
+        3
+      ],
+      "maximum_interruption_hours": 8,
+      "tolerated_data_loss_minutes": 30,
+      "tolerance_status": "P14 couvre la déclaration ; instruction à confirmer, validation formelle non fournie",
+      "source": "03 ; P11–P15",
+      "rationale": "Prestations urgentes et pièces ; niveau C3 conditionné notamment au contenu santé. Les canaux exacts de déclaration et modes dégradés restent à confirmer.",
+      "support_links": [
+        {
+          "asset_id": "T01",
+          "evidence_status": "documenté fonctionnellement",
+          "basis": "03 ; P11–P15",
+          "critical_path_validated": false
+        },
+        {
+          "asset_id": "T02",
+          "evidence_status": "inférence fonctionnelle à confirmer",
+          "basis": "03 ; P11–P15",
+          "critical_path_validated": false
+        },
+        {
+          "asset_id": "T03",
+          "evidence_status": "inférence fonctionnelle à confirmer",
+          "basis": "03 ; P11–P15",
+          "critical_path_validated": false
+        },
+        {
+          "asset_id": "T06",
+          "evidence_status": "inférence fonctionnelle à confirmer",
+          "basis": "03 ; P11–P15",
+          "critical_path_validated": false
+        },
+        {
+          "asset_id": "T07",
+          "evidence_status": "inférence fonctionnelle à confirmer",
+          "basis": "03 ; P11–P15",
+          "critical_path_validated": false
+        },
+        {
+          "asset_id": "T08",
+          "evidence_status": "inférence fonctionnelle à confirmer",
+          "basis": "03 ; P11–P15",
+          "critical_path_validated": false
+        },
+        {
+          "asset_id": "T09",
+          "evidence_status": "inférence fonctionnelle à confirmer",
+          "basis": "03 ; P11–P15",
+          "critical_path_validated": false
+        },
+        {
+          "asset_id": "T10",
+          "evidence_status": "inférence fonctionnelle à confirmer",
+          "basis": "03 ; P11–P15",
+          "critical_path_validated": false
+        },
+        {
+          "asset_id": "T11",
+          "evidence_status": "inférence fonctionnelle à confirmer",
+          "basis": "03 ; P11–P15",
+          "critical_path_validated": false
+        },
+        {
+          "asset_id": "T12",
+          "evidence_status": "inférence fonctionnelle à confirmer",
+          "basis": "03 ; P11–P15",
+          "critical_path_validated": false
+        },
+        {
+          "asset_id": "T15",
+          "evidence_status": "inférence fonctionnelle à confirmer",
+          "basis": "03 ; P11–P15",
+          "critical_path_validated": false
+        },
+        {
+          "asset_id": "T17",
+          "evidence_status": "inférence fonctionnelle à confirmer",
+          "basis": "03 ; P11–P15",
+          "critical_path_validated": false
+        },
+        {
+          "asset_id": "T18",
+          "evidence_status": "inférence fonctionnelle à confirmer",
+          "basis": "03 ; P11–P15",
+          "critical_path_validated": false
+        },
+        {
+          "asset_id": "T20",
+          "evidence_status": "inférence fonctionnelle à confirmer",
+          "basis": "03 ; P11–P15",
+          "critical_path_validated": false
+        },
+        {
+          "asset_id": "T21",
+          "evidence_status": "inférence fonctionnelle à confirmer",
+          "basis": "03 ; P11–P15",
+          "critical_path_validated": false
+        }
+      ],
+      "cia_status": "Besoin proposé, pas capacité technique mesurée ni score de risque"
+    },
+    {
+      "id": "SV02",
+      "name": "Modifier les coordonnées de paiement et régler les sinistres",
+      "owner": "Direction sinistres",
+      "business_assets": [
+        "B01",
+        "B03",
+        "B04"
+      ],
+      "support_assets": [
+        "T01",
+        "T02",
+        "T03",
+        "T07",
+        "T08",
+        "T09",
+        "T10",
+        "T11",
+        "T12",
+        "T13",
+        "T15",
+        "T17",
+        "T18",
+        "T19",
+        "T20",
+        "T21"
+      ],
+      "providers": [
+        "PR01",
+        "PR02",
+        "PR03",
+        "PR04",
+        "PR05",
+        "PR09",
+        "PR10",
+        "PR11"
+      ],
+      "cia": [
+        3,
+        3,
+        3
+      ],
+      "maximum_interruption_hours": 24,
+      "tolerated_data_loss_minutes": 60,
+      "tolerance_status": "P14 couvre les règlements ; délai propre aux modifications RIB à confirmer",
+      "source": "P03 ; P08 ; P14 ; I02",
+      "rationale": "Perte nette et détournements avérés ; intégrité du RIB et du bénéficiaire déterminante. L’intervention précise des banques et de SMS OTP dans ce processus n’est pas établie ; dépendance à confirmer, sans crédit de contrôle. C3 proposé par prudence pour les pièces/corpus associés ; C2 ne serait retenu pour une vue limitée qu’après confirmation de la séparation et du contenu effectivement accessible.",
+      "support_links": [
+        {
+          "asset_id": "T01",
+          "evidence_status": "documenté fonctionnellement",
+          "basis": "P03 ; P08 ; P14 ; I02",
+          "critical_path_validated": false
+        },
+        {
+          "asset_id": "T02",
+          "evidence_status": "inférence fonctionnelle à confirmer",
+          "basis": "P03 ; P08 ; P14 ; I02",
+          "critical_path_validated": false
+        },
+        {
+          "asset_id": "T03",
+          "evidence_status": "documenté fonctionnellement",
+          "basis": "P03 ; P08 ; P14 ; I02",
+          "critical_path_validated": false
+        },
+        {
+          "asset_id": "T07",
+          "evidence_status": "inférence fonctionnelle à confirmer",
+          "basis": "P03 ; P08 ; P14 ; I02",
+          "critical_path_validated": false
+        },
+        {
+          "asset_id": "T08",
+          "evidence_status": "inférence fonctionnelle à confirmer",
+          "basis": "P03 ; P08 ; P14 ; I02",
+          "critical_path_validated": false
+        },
+        {
+          "asset_id": "T09",
+          "evidence_status": "inférence fonctionnelle à confirmer",
+          "basis": "P03 ; P08 ; P14 ; I02",
+          "critical_path_validated": false
+        },
+        {
+          "asset_id": "T10",
+          "evidence_status": "inférence fonctionnelle à confirmer",
+          "basis": "P03 ; P08 ; P14 ; I02",
+          "critical_path_validated": false
+        },
+        {
+          "asset_id": "T11",
+          "evidence_status": "inférence fonctionnelle à confirmer",
+          "basis": "P03 ; P08 ; P14 ; I02",
+          "critical_path_validated": false
+        },
+        {
+          "asset_id": "T12",
+          "evidence_status": "inférence fonctionnelle à confirmer",
+          "basis": "P03 ; P08 ; P14 ; I02",
+          "critical_path_validated": false
+        },
+        {
+          "asset_id": "T13",
+          "evidence_status": "inférence fonctionnelle à confirmer",
+          "basis": "P03 ; P08 ; P14 ; I02",
+          "critical_path_validated": false
+        },
+        {
+          "asset_id": "T15",
+          "evidence_status": "inférence fonctionnelle à confirmer",
+          "basis": "P03 ; P08 ; P14 ; I02",
+          "critical_path_validated": false
+        },
+        {
+          "asset_id": "T17",
+          "evidence_status": "documenté fonctionnellement",
+          "basis": "P03 ; P08 ; P14 ; I02",
+          "critical_path_validated": false
+        },
+        {
+          "asset_id": "T18",
+          "evidence_status": "inférence fonctionnelle à confirmer",
+          "basis": "P03 ; P08 ; P14 ; I02",
+          "critical_path_validated": false
+        },
+        {
+          "asset_id": "T19",
+          "evidence_status": "inférence fonctionnelle à confirmer",
+          "basis": "P03 ; P08 ; P14 ; I02",
+          "critical_path_validated": false
+        },
+        {
+          "asset_id": "T20",
+          "evidence_status": "inférence fonctionnelle à confirmer",
+          "basis": "P03 ; P08 ; P14 ; I02",
+          "critical_path_validated": false
+        },
+        {
+          "asset_id": "T21",
+          "evidence_status": "inférence fonctionnelle à confirmer",
+          "basis": "P03 ; P08 ; P14 ; I02",
+          "critical_path_validated": false
+        }
+      ],
+      "cia_status": "Besoin proposé, pas capacité technique mesurée ni score de risque"
+    },
+    {
+      "id": "SV03",
+      "name": "Émettre, gérer et consulter les contrats",
+      "owner": "Direction distribution",
+      "business_assets": [
+        "B01",
+        "B02",
+        "B06"
+      ],
+      "support_assets": [
+        "T01",
+        "T02",
+        "T03",
+        "T04",
+        "T05",
+        "T06",
+        "T07",
+        "T08",
+        "T09",
+        "T10",
+        "T11",
+        "T12",
+        "T14",
+        "T15",
+        "T16",
+        "T18",
+        "T21"
+      ],
+      "providers": [
+        "PR01",
+        "PR02",
+        "PR03",
+        "PR05",
+        "PR06",
+        "PR07",
+        "PR09"
+      ],
+      "cia": [
+        3,
+        3,
+        2
+      ],
+      "maximum_interruption_hours": 48,
+      "tolerated_data_loss_minutes": 240,
+      "tolerance_status": "P14 couvre émission ; tolérances gestion/consultation à confirmer",
+      "source": "02–04 ; P02 ; P06 ; P14 ; I05",
+      "rationale": "Exactitude des droits et cloisonnement des partenaires. La borne de 48 h n’est pas étendue comme fait à chaque fonction du canal. C3 proposé par prudence pour les pièces/corpus associés ; C2 ne serait retenu pour une vue limitée qu’après confirmation de la séparation et du contenu effectivement accessible.",
+      "support_links": [
+        {
+          "asset_id": "T01",
+          "evidence_status": "documenté fonctionnellement",
+          "basis": "02–04 ; P02 ; P06 ; P14 ; I05",
+          "critical_path_validated": false
+        },
+        {
+          "asset_id": "T02",
+          "evidence_status": "inférence fonctionnelle à confirmer",
+          "basis": "02–04 ; P02 ; P06 ; P14 ; I05",
+          "critical_path_validated": false
+        },
+        {
+          "asset_id": "T03",
+          "evidence_status": "inférence fonctionnelle à confirmer",
+          "basis": "02–04 ; P02 ; P06 ; P14 ; I05",
+          "critical_path_validated": false
+        },
+        {
+          "asset_id": "T04",
+          "evidence_status": "documenté fonctionnellement",
+          "basis": "02–04 ; P02 ; P06 ; P14 ; I05",
+          "critical_path_validated": false
+        },
+        {
+          "asset_id": "T05",
+          "evidence_status": "documenté fonctionnellement",
+          "basis": "02–04 ; P02 ; P06 ; P14 ; I05",
+          "critical_path_validated": false
+        },
+        {
+          "asset_id": "T06",
+          "evidence_status": "inférence fonctionnelle à confirmer",
+          "basis": "02–04 ; P02 ; P06 ; P14 ; I05",
+          "critical_path_validated": false
+        },
+        {
+          "asset_id": "T07",
+          "evidence_status": "inférence fonctionnelle à confirmer",
+          "basis": "02–04 ; P02 ; P06 ; P14 ; I05",
+          "critical_path_validated": false
+        },
+        {
+          "asset_id": "T08",
+          "evidence_status": "inférence fonctionnelle à confirmer",
+          "basis": "02–04 ; P02 ; P06 ; P14 ; I05",
+          "critical_path_validated": false
+        },
+        {
+          "asset_id": "T09",
+          "evidence_status": "inférence fonctionnelle à confirmer",
+          "basis": "02–04 ; P02 ; P06 ; P14 ; I05",
+          "critical_path_validated": false
+        },
+        {
+          "asset_id": "T10",
+          "evidence_status": "inférence fonctionnelle à confirmer",
+          "basis": "02–04 ; P02 ; P06 ; P14 ; I05",
+          "critical_path_validated": false
+        },
+        {
+          "asset_id": "T11",
+          "evidence_status": "inférence fonctionnelle à confirmer",
+          "basis": "02–04 ; P02 ; P06 ; P14 ; I05",
+          "critical_path_validated": false
+        },
+        {
+          "asset_id": "T12",
+          "evidence_status": "inférence fonctionnelle à confirmer",
+          "basis": "02–04 ; P02 ; P06 ; P14 ; I05",
+          "critical_path_validated": false
+        },
+        {
+          "asset_id": "T14",
+          "evidence_status": "inférence fonctionnelle à confirmer",
+          "basis": "02–04 ; P02 ; P06 ; P14 ; I05",
+          "critical_path_validated": false
+        },
+        {
+          "asset_id": "T15",
+          "evidence_status": "inférence fonctionnelle à confirmer",
+          "basis": "02–04 ; P02 ; P06 ; P14 ; I05",
+          "critical_path_validated": false
+        },
+        {
+          "asset_id": "T16",
+          "evidence_status": "inférence fonctionnelle à confirmer",
+          "basis": "02–04 ; P02 ; P06 ; P14 ; I05",
+          "critical_path_validated": false
+        },
+        {
+          "asset_id": "T18",
+          "evidence_status": "inférence fonctionnelle à confirmer",
+          "basis": "02–04 ; P02 ; P06 ; P14 ; I05",
+          "critical_path_validated": false
+        },
+        {
+          "asset_id": "T21",
+          "evidence_status": "inférence fonctionnelle à confirmer",
+          "basis": "02–04 ; P02 ; P06 ; P14 ; I05",
+          "critical_path_validated": false
+        }
+      ],
+      "cia_status": "Besoin proposé, pas capacité technique mesurée ni score de risque"
+    },
+    {
+      "id": "SV04",
+      "name": "Servir la relation assurés et intermédiaires par les canaux",
+      "owner": "Direction distribution",
+      "business_assets": [
+        "B01",
+        "B02",
+        "B03",
+        "B04"
+      ],
+      "support_assets": [
+        "T03",
+        "T04",
+        "T05",
+        "T07",
+        "T08",
+        "T16",
+        "T17",
+        "T18",
+        "T19",
+        "T20"
+      ],
+      "providers": [
+        "PR03",
+        "PR04",
+        "PR05",
+        "PR06",
+        "PR07",
+        "PR08",
+        "PR09",
+        "PR10"
+      ],
+      "cia": [
+        3,
+        3,
+        3
+      ],
+      "maximum_interruption_hours": null,
+      "tolerated_data_loss_minutes": null,
+      "tolerance_status": "Aucune tolérance spécifique ; besoin D3 proposé par dépendance aux services urgents",
+      "source": "03–04 ; P08 ; P09 ; I02–I03",
+      "rationale": "Point d’entrée et mises à jour ; criticité variable par fonction. Les modifications RIB restent rattachées à SV02 pour éviter de compter deux dommages.",
+      "support_links": [
+        {
+          "asset_id": "T03",
+          "evidence_status": "inférence fonctionnelle à confirmer",
+          "basis": "03–04 ; P08 ; P09 ; I02–I03",
+          "critical_path_validated": false
+        },
+        {
+          "asset_id": "T04",
+          "evidence_status": "inférence fonctionnelle à confirmer",
+          "basis": "03–04 ; P08 ; P09 ; I02–I03",
+          "critical_path_validated": false
+        },
+        {
+          "asset_id": "T05",
+          "evidence_status": "inférence fonctionnelle à confirmer",
+          "basis": "03–04 ; P08 ; P09 ; I02–I03",
+          "critical_path_validated": false
+        },
+        {
+          "asset_id": "T07",
+          "evidence_status": "inférence fonctionnelle à confirmer",
+          "basis": "03–04 ; P08 ; P09 ; I02–I03",
+          "critical_path_validated": false
+        },
+        {
+          "asset_id": "T08",
+          "evidence_status": "inférence fonctionnelle à confirmer",
+          "basis": "03–04 ; P08 ; P09 ; I02–I03",
+          "critical_path_validated": false
+        },
+        {
+          "asset_id": "T16",
+          "evidence_status": "inférence fonctionnelle à confirmer",
+          "basis": "03–04 ; P08 ; P09 ; I02–I03",
+          "critical_path_validated": false
+        },
+        {
+          "asset_id": "T17",
+          "evidence_status": "inférence fonctionnelle à confirmer",
+          "basis": "03–04 ; P08 ; P09 ; I02–I03",
+          "critical_path_validated": false
+        },
+        {
+          "asset_id": "T18",
+          "evidence_status": "inférence fonctionnelle à confirmer",
+          "basis": "03–04 ; P08 ; P09 ; I02–I03",
+          "critical_path_validated": false
+        },
+        {
+          "asset_id": "T19",
+          "evidence_status": "inférence fonctionnelle à confirmer",
+          "basis": "03–04 ; P08 ; P09 ; I02–I03",
+          "critical_path_validated": false
+        },
+        {
+          "asset_id": "T20",
+          "evidence_status": "inférence fonctionnelle à confirmer",
+          "basis": "03–04 ; P08 ; P09 ; I02–I03",
+          "critical_path_validated": false
+        }
+      ],
+      "cia_status": "Besoin proposé, pas capacité technique mesurée ni score de risque"
+    },
+    {
+      "id": "SV05",
+      "name": "Mettre à disposition les pièces des dossiers et contrats",
+      "owner": "Direction sinistres ; distribution pour les pièces contractuelles",
+      "business_assets": [
+        "B03",
+        "B06"
+      ],
+      "support_assets": [
+        "T02",
+        "T06",
+        "T07",
+        "T08",
+        "T12",
+        "T13",
+        "T18",
+        "T20"
+      ],
+      "providers": [
+        "PR01",
+        "PR03",
+        "PR05",
+        "PR09"
+      ],
+      "cia": [
+        3,
+        3,
+        3
+      ],
+      "maximum_interruption_hours": null,
+      "tolerated_data_loss_minutes": null,
+      "tolerance_status": "Héritage des besoins des services utilisateurs à valider, pas de nouveau RTO/RPO factuel",
+      "source": "P04 ; P11–P13 ; I04",
+      "rationale": "Pièces probantes et exposition de documents ; dépendance exacte des chaînes de règlement à confirmer.",
+      "support_links": [
+        {
+          "asset_id": "T02",
+          "evidence_status": "inférence fonctionnelle à confirmer",
+          "basis": "P04 ; P11–P13 ; I04",
+          "critical_path_validated": false
+        },
+        {
+          "asset_id": "T06",
+          "evidence_status": "documenté fonctionnellement",
+          "basis": "P04 ; P11–P13 ; I04",
+          "critical_path_validated": false
+        },
+        {
+          "asset_id": "T07",
+          "evidence_status": "inférence fonctionnelle à confirmer",
+          "basis": "P04 ; P11–P13 ; I04",
+          "critical_path_validated": false
+        },
+        {
+          "asset_id": "T08",
+          "evidence_status": "inférence fonctionnelle à confirmer",
+          "basis": "P04 ; P11–P13 ; I04",
+          "critical_path_validated": false
+        },
+        {
+          "asset_id": "T12",
+          "evidence_status": "inférence fonctionnelle à confirmer",
+          "basis": "P04 ; P11–P13 ; I04",
+          "critical_path_validated": false
+        },
+        {
+          "asset_id": "T13",
+          "evidence_status": "inférence fonctionnelle à confirmer",
+          "basis": "P04 ; P11–P13 ; I04",
+          "critical_path_validated": false
+        },
+        {
+          "asset_id": "T18",
+          "evidence_status": "inférence fonctionnelle à confirmer",
+          "basis": "P04 ; P11–P13 ; I04",
+          "critical_path_validated": false
+        },
+        {
+          "asset_id": "T20",
+          "evidence_status": "inférence fonctionnelle à confirmer",
+          "basis": "P04 ; P11–P13 ; I04",
+          "critical_path_validated": false
+        }
+      ],
+      "cia_status": "Besoin proposé, pas capacité technique mesurée ni score de risque"
+    },
+    {
+      "id": "SV06",
+      "name": "Contrôler et investiguer la fraude exploitant le SI",
+      "owner": "Direction antifraude",
+      "business_assets": [
+        "B03",
+        "B04",
+        "B05"
+      ],
+      "support_assets": [
+        "T01",
+        "T02",
+        "T06",
+        "T07",
+        "T15",
+        "T18",
+        "T20"
+      ],
+      "providers": [
+        "PR01",
+        "PR02",
+        "PR03",
+        "PR05",
+        "PR07",
+        "PR08"
+      ],
+      "cia": [
+        3,
+        3,
+        2
+      ],
+      "maximum_interruption_hours": null,
+      "tolerated_data_loss_minutes": null,
+      "tolerance_status": "Non chiffrée ; délai du contrôle avant paiement à faire préciser",
+      "source": "P03 ; P07 ; I02",
+      "rationale": "Fiabilité du contrôle et des pièces ; données potentiellement sensibles, confirmations de fraude séparées des soupçons.",
+      "support_links": [
+        {
+          "asset_id": "T01",
+          "evidence_status": "inférence fonctionnelle à confirmer",
+          "basis": "P03 ; P07 ; I02",
+          "critical_path_validated": false
+        },
+        {
+          "asset_id": "T02",
+          "evidence_status": "inférence fonctionnelle à confirmer",
+          "basis": "P03 ; P07 ; I02",
+          "critical_path_validated": false
+        },
+        {
+          "asset_id": "T06",
+          "evidence_status": "inférence fonctionnelle à confirmer",
+          "basis": "P03 ; P07 ; I02",
+          "critical_path_validated": false
+        },
+        {
+          "asset_id": "T07",
+          "evidence_status": "inférence fonctionnelle à confirmer",
+          "basis": "P03 ; P07 ; I02",
+          "critical_path_validated": false
+        },
+        {
+          "asset_id": "T15",
+          "evidence_status": "inférence fonctionnelle à confirmer",
+          "basis": "P03 ; P07 ; I02",
+          "critical_path_validated": false
+        },
+        {
+          "asset_id": "T18",
+          "evidence_status": "inférence fonctionnelle à confirmer",
+          "basis": "P03 ; P07 ; I02",
+          "critical_path_validated": false
+        },
+        {
+          "asset_id": "T20",
+          "evidence_status": "inférence fonctionnelle à confirmer",
+          "basis": "P03 ; P07 ; I02",
+          "critical_path_validated": false
+        }
+      ],
+      "cia_status": "Besoin proposé, pas capacité technique mesurée ni score de risque"
+    }
+  ],
+  "mapping_limit": "Cartographie fonctionnelle H22, pas inventaire de configuration ni preuve de chaque flux. Les supports listés sont des dépendances établies ou à confirmer selon la justification ; aucune liaison fine n’est déclarée auditée."
+}

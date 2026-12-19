@@ -1,0 +1,92 @@
+[
+  {
+    "id": "I01",
+    "source_slide": 8,
+    "observation_verbatim": "1 attaque par rançongiciel chez un agent général (poste hors domaine)",
+    "consequence_verbatim": "Portail non atteint ; agence arrêtée 3 jours ; impact compagnie non chiffré.",
+    "interpretation_limit": "Incident chez un agent ; pas de compromission du portail démontrée ; perte compagnie inconnue.",
+    "source": "Historique pédagogique des incidents et signaux de l’énoncé",
+    "source_date": "Non indiquée pour chaque événement",
+    "source_date_precision": "inconnue",
+    "period_verbatim": "sur les 12 derniers mois",
+    "period_interpretation": "Période relative à l’arrêté du cas ; dates exactes non fournies, ne pas assimiler automatiquement à l’année civile 2026.",
+    "case_cutoff": "2026-11-30",
+    "supports": "Rançongiciel chez un agent hors domaine et interruption locale de trois jours.",
+    "does_not_establish": "Incident chez un agent ; pas de compromission du portail démontrée ; perte compagnie inconnue.",
+    "open_questions": [
+      "Date exacte ? Mécanisme initial ? Pertes locales et compagnie ? Éléments techniques justifiant le portail non atteint ?"
+    ]
+  },
+  {
+    "id": "I02",
+    "source_slide": 8,
+    "observation_verbatim": "14 règlements de sinistres détournés (changement frauduleux de RIB)",
+    "consequence_verbatim": "520 kMAD nets ; 6 cas via le centre d’appels, 5 via l’appli, 3 non déterminés.",
+    "interpretation_limit": "14 détournements avérés ; 6 + 5 + 3 = 14 ; ne pas compter trois fois les canaux.",
+    "source": "Historique pédagogique des incidents et signaux de l’énoncé",
+    "source_date": "Non indiquée pour chaque événement",
+    "source_date_precision": "inconnue",
+    "period_verbatim": "sur les 12 derniers mois",
+    "period_interpretation": "Période relative à l’arrêté du cas ; dates exactes non fournies, ne pas assimiler automatiquement à l’année civile 2026.",
+    "case_cutoff": "2026-11-30",
+    "supports": "14 détournements de règlements et 520 kMAD nets, avec répartition de canaux renseignée.",
+    "does_not_establish": "14 détournements avérés ; 6 + 5 + 3 = 14 ; ne pas compter trois fois les canaux.",
+    "open_questions": [
+      "Dates et montants individuels ? Recouvrements inclus dans le net ? Étapes de changement RIB et validation ? Cause des trois cas indéterminés ?"
+    ]
+  },
+  {
+    "id": "I03",
+    "source_slide": 8,
+    "observation_verbatim": "1 saturation malveillante de l’application mobile",
+    "consequence_verbatim": "3 h d’indisponibilité ; 45 kMAD de coûts.",
+    "interpretation_limit": "45 kMAD observés pour cet incident ; le taux indicatif de 30 kMAD/h ne remplace pas cette perte.",
+    "source": "Historique pédagogique des incidents et signaux de l’énoncé",
+    "source_date": "Non indiquée pour chaque événement",
+    "source_date_precision": "inconnue",
+    "period_verbatim": "sur les 12 derniers mois",
+    "period_interpretation": "Période relative à l’arrêté du cas ; dates exactes non fournies, ne pas assimiler automatiquement à l’année civile 2026.",
+    "case_cutoff": "2026-11-30",
+    "supports": "Une saturation malveillante de l’application, trois heures indisponibles et coût historique de 45 kMAD.",
+    "does_not_establish": "45 kMAD observés pour cet incident ; le taux indicatif de 30 kMAD/h ne remplace pas cette perte.",
+    "open_questions": [
+      "Date, débit et mécanisme ? Coûts effectivement inclus ? Pourquoi ce coût diffère du taux indicatif prospectif ? Autres services affectés ?"
+    ]
+  },
+  {
+    "id": "I04",
+    "source_slide": 8,
+    "observation_verbatim": "1 espace de stockage de la GED exposé publiquement",
+    "consequence_verbatim": "8 200 documents (≈ 2 500 assurés) exposés pendant 19 jours ; consultation non établie.",
+    "interpretation_limit": "8 200 documents et environ 2 500 assurés sont deux dénominateurs ; consultation non établie.",
+    "source": "Historique pédagogique des incidents et signaux de l’énoncé",
+    "source_date": "Non indiquée pour chaque événement",
+    "source_date_precision": "inconnue",
+    "period_verbatim": "sur les 12 derniers mois",
+    "period_interpretation": "Période relative à l’arrêté du cas ; dates exactes non fournies, ne pas assimiler automatiquement à l’année civile 2026.",
+    "case_cutoff": "2026-11-30",
+    "supports": "Exposition publique de 8 200 documents relatifs à environ 2 500 assurés pendant 19 jours.",
+    "does_not_establish": "8 200 documents et environ 2 500 assurés sont deux dénominateurs ; consultation non établie.",
+    "open_questions": [
+      "Dates de début/fin ? Nature des données et définition de dossier ? Traces de consultation ? Même événement que P04 à confirmer ?"
+    ]
+  },
+  {
+    "id": "I05",
+    "source_slide": 8,
+    "observation_verbatim": "4 signalements d’intermédiaires (connexions inhabituelles)",
+    "consequence_verbatim": "1 compte compromis confirmé ; 300 contrats consultés ; enquête en cours.",
+    "interpretation_limit": "4 signalements, 1 compte compromis confirmé ; 300 contrats consultés ; enquête ouverte.",
+    "source": "Historique pédagogique des incidents et signaux de l’énoncé",
+    "source_date": "Non indiquée pour chaque événement",
+    "source_date_precision": "inconnue",
+    "period_verbatim": "sur les 12 derniers mois",
+    "period_interpretation": "Période relative à l’arrêté du cas ; dates exactes non fournies, ne pas assimiler automatiquement à l’année civile 2026.",
+    "case_cutoff": "2026-11-30",
+    "supports": "Quatre signalements, un compte compromis confirmé, 300 contrats consultés et enquête ouverte.",
+    "does_not_establish": "4 signalements, 1 compte compromis confirmé ; 300 contrats consultés ; enquête ouverte.",
+    "open_questions": [
+      "Dates et état final de l’enquête ? Nature des données consultées ? Export possible ? Sort des trois autres signalements ?"
+    ]
+  }
+]

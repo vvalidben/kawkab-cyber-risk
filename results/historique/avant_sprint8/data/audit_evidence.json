@@ -1,0 +1,257 @@
+[
+  {
+    "id": "P01",
+    "source_slide": 5,
+    "source_date_verbatim": "Inventaire EDR · 11/2026",
+    "finding_verbatim": "88 % des postes compagnie et 65 % des serveurs couverts ; postes des agents généraux (hors domaine) non gérés par la compagnie.",
+    "nature": "Fait du cas fictif, non audit indépendant",
+    "interpretation_limit": "La couverture déclarée ne démontre ni bon fonctionnement ni efficacité. L’absence de gestion par la compagnie n’établit pas l’absence de protection déployée par les agents eux-mêmes.",
+    "source": "Inventaire EDR",
+    "source_date": "11/2026",
+    "source_date_precision": "mois",
+    "case_cutoff": "2026-11-30",
+    "supports": "Couverture EDR déclarée par catégorie et absence de gestion des postes agents hors domaine.",
+    "does_not_establish": "La couverture déclarée ne démontre ni bon fonctionnement ni efficacité. L’absence de gestion par la compagnie n’établit pas l’absence de protection déployée par les agents eux-mêmes.",
+    "open_questions": [
+      "Quel inventaire de référence ? Quels serveurs non couverts ? Les agents EDR remontent-ils et sont-ils supervisés ?"
+    ]
+  },
+  {
+    "id": "P02",
+    "source_slide": 5,
+    "source_date_verbatim": "Export IAM · 11/2026",
+    "finding_verbatim": "MFA sur le VPN salariés ; portail intermédiaires par mot de passe seul ; 140 comptes partagés chez les agents généraux.",
+    "nature": "Fait du cas fictif, non audit indépendant",
+    "interpretation_limit": "MFA VPN salariés uniquement ; aucune MFA généralisée établie.",
+    "source": "Export IAM",
+    "source_date": "11/2026",
+    "source_date_precision": "mois",
+    "case_cutoff": "2026-11-30",
+    "supports": "MFA sur le VPN salariés, authentification simple du portail et 140 comptes partagés chez les agents.",
+    "does_not_establish": "MFA VPN salariés uniquement ; aucune MFA généralisée établie.",
+    "open_questions": [
+      "Combien de comptes nominatifs ? Quels droits et journaux pour les comptes partagés ? Quelle MFA sur les accès administrateurs ?"
+    ]
+  },
+  {
+    "id": "P03",
+    "source_slide": 5,
+    "source_date_verbatim": "Revue des droits · 10/2026",
+    "finding_verbatim": "Un gestionnaire sinistres peut créer un bénéficiaire et valider un règlement jusqu’à 50 kMAD seul.",
+    "nature": "Fait du cas fictif, non audit indépendant",
+    "interpretation_limit": "Possibilité de cumul de fonctions ; ne démontre pas un détournement par ce gestionnaire.",
+    "source": "Revue des droits",
+    "source_date": "10/2026",
+    "source_date_precision": "mois",
+    "case_cutoff": "2026-11-30",
+    "supports": "Cumul possible création de bénéficiaire et validation individuelle jusqu’à 50 kMAD.",
+    "does_not_establish": "Possibilité de cumul de fonctions ; ne démontre pas un détournement par ce gestionnaire.",
+    "open_questions": [
+      "Quels contrôles compensatoires, contrôles RIB et rapprochements ? Qui dispose du droit et comment sont traités les montants supérieurs ?"
+    ]
+  },
+  {
+    "id": "P04",
+    "source_slide": 5,
+    "source_date_verbatim": "Audit cloud · 09/2026",
+    "finding_verbatim": "1 espace GED exposé publiquement par erreur, corrigé ; revue trimestrielle prévue depuis 01/2026, aucune exécution prouvée.",
+    "nature": "Fait du cas fictif, non audit indépendant",
+    "interpretation_limit": "Exposition corrigée ; aucune exécution prouvée de la revue ; pas de vol établi.",
+    "source": "Audit cloud",
+    "source_date": "09/2026",
+    "source_date_precision": "mois",
+    "case_cutoff": "2026-11-30",
+    "supports": "Une exposition GED corrigée ; revue trimestrielle prévue sans preuve d’exécution.",
+    "does_not_establish": "Exposition corrigée ; aucune exécution prouvée de la revue ; pas de vol établi.",
+    "open_questions": [
+      "Quels objets et destinataires concernés ? Quels logs d’accès ? Quel lien temporel avec I04 ? Quelles revues réellement effectuées ?"
+    ]
+  },
+  {
+    "id": "P05",
+    "source_slide": 5,
+    "source_date_verbatim": "Scan interne · 11/2026",
+    "finding_verbatim": "41 correctifs critiques hors délai ; 8 sur le progiciel, patchés par l’éditeur qui s’y connecte via un compte partagé.",
+    "nature": "Fait du cas fictif, non audit indépendant",
+    "interpretation_limit": "Ne pas interpréter « patchés par l’éditeur » comme preuve de correction des huit retards.",
+    "source": "Scan interne",
+    "source_date": "11/2026",
+    "source_date_precision": "mois",
+    "case_cutoff": "2026-11-30",
+    "supports": "41 correctifs critiques hors délai dont huit sur le progiciel ; accès éditeur via compte partagé.",
+    "does_not_establish": "Ne pas interpréter « patchés par l’éditeur » comme preuve de correction des huit retards.",
+    "open_questions": [
+      "Quelle date de scan et quel état par correctif ? « Patchés par l’éditeur » signifie-t-il responsabilité ou correction achevée ? Quels privilèges et traces ?"
+    ]
+  },
+  {
+    "id": "P06",
+    "source_slide": 6,
+    "source_date_verbatim": "Test d’intrusion · 06/2026",
+    "finding_verbatim": "API bancassurance : une banque partenaire peut consulter les contrats d’une autre banque ; aucun retest.",
+    "nature": "Fait du cas fictif, non audit indépendant",
+    "interpretation_limit": "Défaut d’autorisation interbanque constaté au test ; exploitation réelle non établie.",
+    "source": "Test d’intrusion",
+    "source_date": "06/2026",
+    "source_date_precision": "mois",
+    "case_cutoff": "2026-11-30",
+    "supports": "Défaut de séparation des consultations de contrats entre banques au test ; pas de retest.",
+    "does_not_establish": "Défaut d’autorisation interbanque constaté au test ; exploitation réelle non établie.",
+    "open_questions": [
+      "Quels endpoints, identifiants et droits ? Correction livrée ? Retest indépendant ? Logs d’exploitation et contrat d’API ?"
+    ]
+  },
+  {
+    "id": "P07",
+    "source_slide": 6,
+    "source_date_verbatim": "Rapport antifraude · 11/2026",
+    "finding_verbatim": "1 900 déclarations auto suspectes en 2026 contre 1 350 en 2025 (photos réutilisées ou générées par IA) ; contrôle par échantillonnage.",
+    "nature": "Fait du cas fictif, non audit indépendant",
+    "interpretation_limit": "Déclarations suspectes, et non fraudes prouvées ; échantillonnage d’efficacité inconnue.",
+    "source": "Rapport antifraude",
+    "source_date": "11/2026",
+    "source_date_precision": "mois",
+    "case_cutoff": "2026-11-30",
+    "supports": "Volume de déclarations auto suspectes et contrôle par échantillonnage.",
+    "does_not_establish": "Déclarations suspectes, et non fraudes prouvées ; échantillonnage d’efficacité inconnue.",
+    "open_questions": [
+      "Périodes comparables ? Nombre total de déclarations ? Faux positifs et fraudes confirmées ? Taux et critères d’échantillonnage ?"
+    ]
+  },
+  {
+    "id": "P08",
+    "source_slide": 6,
+    "source_date_verbatim": "Contrat centre d’appels · 2026",
+    "finding_verbatim": "Prestataire à l’étranger pouvant modifier les coordonnées bancaires des assurés ; pas de clause d’audit sécurité.",
+    "nature": "Fait du cas fictif, non audit indépendant",
+    "interpretation_limit": "Habilitation et lacune contractuelle établies ; clauses non fournies intégralement.",
+    "source": "Contrat centre d’appels",
+    "source_date": "2026",
+    "source_date_precision": "année",
+    "case_cutoff": "2026-11-30",
+    "supports": "Prestataire à l’étranger habilité à modifier les RIB ; absence de clause d’audit sécurité dans le constat.",
+    "does_not_establish": "Habilitation et lacune contractuelle établies ; clauses non fournies intégralement.",
+    "open_questions": [
+      "Pays et sous-traitants ? Justification des habilitations ? Double contrôle et preuve de consentement ? Contrat complet et clauses de sécurité ?"
+    ]
+  },
+  {
+    "id": "P09",
+    "source_slide": 6,
+    "source_date_verbatim": "Rapport SOC · 10/2026",
+    "finding_verbatim": "Supervision 24/7 ; journaux cloud et portail intermédiaires non intégrés ; délai moyen de qualification : 4 h.",
+    "nature": "Fait du cas fictif, non audit indépendant",
+    "interpretation_limit": "SOC 24/7 existant ; couverture partielle ; moyenne de qualification, pas délai maximal.",
+    "source": "Rapport SOC",
+    "source_date": "10/2026",
+    "source_date_precision": "mois",
+    "case_cutoff": "2026-11-30",
+    "supports": "SOC 24/7, deux périmètres de logs non intégrés, qualification moyenne à 4 h.",
+    "does_not_establish": "SOC 24/7 existant ; couverture partielle ; moyenne de qualification, pas délai maximal.",
+    "open_questions": [
+      "Période et échantillon de la moyenne ? Distribution des délais ? Couverture IAM, banques et éditeur ? Règles et tests de détection ?"
+    ]
+  },
+  {
+    "id": "P10",
+    "source_slide": 6,
+    "source_date_verbatim": "Entretien conformité · 11/2026",
+    "finding_verbatim": "Transfert vers le centre d’appels à l’étranger : autorisation CNDP non retrouvée ; déclarations CNDP à jour pour le siège seulement.",
+    "nature": "Fait du cas fictif, non audit indépendant",
+    "interpretation_limit": "Autorisation non retrouvée, et non absence juridiquement démontrée ; pays non précisé.",
+    "source": "Entretien conformité",
+    "source_date": "11/2026",
+    "source_date_precision": "mois",
+    "case_cutoff": "2026-11-30",
+    "supports": "Pièce d’autorisation du transfert non retrouvée et déclarations à jour pour le siège seulement.",
+    "does_not_establish": "Autorisation non retrouvée, et non absence juridiquement démontrée ; pays non précisé.",
+    "open_questions": [
+      "Quel pays, quelles données et quelles formalités ? Pièces archivées ailleurs ? Autorisations et sous-traitants de la GED/application ?"
+    ]
+  },
+  {
+    "id": "P11",
+    "source_slide": 7,
+    "source_date_verbatim": "Rapport exploitation",
+    "finding_verbatim": "Progiciel répliqué toutes les 30 min vers Rabat ; GED cloud sauvegardée par l’hébergeur (contrat non vérifié).",
+    "nature": "Fait du cas fictif, non audit indépendant",
+    "interpretation_limit": "Réplication différente d’une sauvegarde ; contrat de sauvegarde GED non vérifié.",
+    "source": "Rapport exploitation",
+    "source_date": "Non indiquée",
+    "source_date_precision": "inconnue",
+    "case_cutoff": "2026-11-30",
+    "supports": "Réplication du progiciel vers Rabat toutes les 30 min ; sauvegarde GED déclarée par l’hébergeur.",
+    "does_not_establish": "Réplication différente d’une sauvegarde ; contrat de sauvegarde GED non vérifié.",
+    "open_questions": [
+      "Quels périmètres, rétentions et comptes ? Contrat GED ? Copies isolées, restauration et dépendances réseau/identité ?"
+    ]
+  },
+  {
+    "id": "P12",
+    "source_slide": 7,
+    "source_date_verbatim": "Audit sauvegardes",
+    "finding_verbatim": "Sauvegardes gérées via l’annuaire ; copies cloud supprimables par les admins cloud ; immutabilité non démontrée.",
+    "nature": "Fait du cas fictif, non audit indépendant",
+    "interpretation_limit": "Immutabilité non démontrée ; ne pas affirmer que toutes les copies ont été supprimées.",
+    "source": "Audit sauvegardes",
+    "source_date": "Non indiquée",
+    "source_date_precision": "inconnue",
+    "case_cutoff": "2026-11-30",
+    "supports": "Gestion des sauvegardes liée à l’annuaire et copies cloud supprimables par les administrateurs.",
+    "does_not_establish": "Immutabilité non démontrée ; ne pas affirmer que toutes les copies ont été supprimées.",
+    "open_questions": [
+      "Quelles copies sont isolées ? Rétention verrouillée ? Comptes de secours ? Séparation des rôles et tests de suppression ?"
+    ]
+  },
+  {
+    "id": "P13",
+    "source_slide": 7,
+    "source_date_verbatim": "PV test PRA · 03/2026",
+    "finding_verbatim": "Bascule du progiciel en 12 h ; perte mesurée : 1 h. GED cloud testée par l’hébergeur (rapport fourni) ; appli mobile hors test.",
+    "nature": "Fait du cas fictif, non audit indépendant",
+    "interpretation_limit": "Test de bascule, sans preuve de reprise sûre après compromission ; mobile hors test.",
+    "source": "PV test PRA",
+    "source_date": "03/2026",
+    "source_date_precision": "mois",
+    "case_cutoff": "2026-11-30",
+    "supports": "Bascule du progiciel en 12 h avec perte mesurée 1 h au test de mars ; GED testée, mobile exclu.",
+    "does_not_establish": "Test de bascule, sans preuve de reprise sûre après compromission ; mobile hors test.",
+    "open_questions": [
+      "Quel périmètre et quelles conditions de test ? Rapport GED détaillé ? Compromission simulée ? Validation métier et restauration de dépendances ?"
+    ]
+  },
+  {
+    "id": "P14",
+    "source_slide": 7,
+    "source_date_verbatim": "Entretien métiers",
+    "finding_verbatim": "Interruption maximale déclarée : déclaration de sinistre 8 h, règlements 24 h, émission de contrats 48 h. Perte tolérée : 30 min, 1 h et 4 h.",
+    "nature": "Fait du cas fictif, non audit indépendant",
+    "interpretation_limit": "Tolérances déclarées par les métiers ; ne pas les confondre avec une capacité testée.",
+    "source": "Entretien métiers",
+    "source_date": "Non indiquée",
+    "source_date_precision": "inconnue",
+    "case_cutoff": "2026-11-30",
+    "supports": "Tolérances métier déclarées par service, distinctes des résultats de test.",
+    "does_not_establish": "Tolérances déclarées par les métiers ; ne pas les confondre avec une capacité testée.",
+    "open_questions": [
+      "Qui a validé les tolérances ? En heures ouvrées ou continues ? Services prioritaires, volumes minimum et modes dégradés ?"
+    ]
+  },
+  {
+    "id": "P15",
+    "source_slide": 7,
+    "source_date_verbatim": "Procédure de crise",
+    "finding_verbatim": "Cellule de crise définie ; pas de procédure d’information ni des intermédiaires ni des autorités ; dernier exercice : 2023.",
+    "nature": "Fait du cas fictif, non audit indépendant",
+    "interpretation_limit": "Cellule définie ; exercice ancien ; procédure d’information manquante, pas absence totale de gestion de crise.",
+    "source": "Procédure de crise",
+    "source_date": "Non indiquée",
+    "source_date_precision": "inconnue",
+    "case_cutoff": "2026-11-30",
+    "supports": "Cellule de crise définie, information intermédiaires/autorités absente de la procédure, exercice en 2023.",
+    "does_not_establish": "Cellule définie ; exercice ancien ; procédure d’information manquante, pas absence totale de gestion de crise.",
+    "open_questions": [
+      "Composition, astreintes et suppléance ? Déclenchement ? Contacts ? Comptes rendus et actions du dernier exercice ?"
+    ]
+  }
+]

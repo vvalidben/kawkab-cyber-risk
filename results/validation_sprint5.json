@@ -1,0 +1,573 @@
+{
+  "date": "2026-12-18",
+  "checks_passed": 79,
+  "checks_total": 79,
+  "checks": [
+    {
+      "check": "Original21 slides conservé",
+      "passed": true,
+      "evidence": "Empreinte initiale et extraction complète"
+    },
+    {
+      "check": "Entrées et finance préservées",
+      "passed": true,
+      "evidence": "24 fichiers sources/critères/finance ; pas de simulation inchangée relancée"
+    },
+    {
+      "check": "Instantané Sprint4 présent",
+      "passed": true,
+      "evidence": "Aucun état antérieur effacé"
+    },
+    {
+      "check": "Critères et acceptation inchangés",
+      "passed": true,
+      "evidence": "Seuils et planchers fixés avant cotation, pas adaptés au budget"
+    },
+    {
+      "check": "12 prix relus dans le PPTX",
+      "passed": true,
+      "evidence": "Association par libellé exact et prix le plus proche àdroite, même ligne ; pas simple somme du registre"
+    },
+    {
+      "check": "Catalogue source3 670 kMAD",
+      "passed": true,
+      "evidence": "Toutes les12 mesures, pas seulement les retenues"
+    },
+    {
+      "check": "Plafond source2 200 kMAD",
+      "passed": true,
+      "evidence": "Montant du texte de la slide10, rapprochement avec mission"
+    },
+    {
+      "check": "Sélection unique et traçable",
+      "passed": true,
+      "evidence": "Un seul poste de coût par lot partagé ; tous les IDs appartiennent au catalogue"
+    },
+    {
+      "check": "Total indépendant2 120 kMAD",
+      "passed": true,
+      "evidence": "Somme Decimal des prix source, indépendante du script constructeur"
+    },
+    {
+      "check": "Marge indépendante80 kMAD",
+      "passed": true,
+      "evidence": "80 non affecté, pas prix attribué àun besoin inconnu"
+    },
+    {
+      "check": "Conversion MAD exacte",
+      "passed": true,
+      "evidence": "2 120 kMAD=2 120 000 MAD, marge80 000 MAD"
+    },
+    {
+      "check": "Lignes de coût sans double compte",
+      "passed": true,
+      "evidence": "Pas de multiplication par risques, services, tests ou jalons"
+    },
+    {
+      "check": "Pas de rabais ou portée partielle forcée",
+      "passed": true,
+      "evidence": "Prix catalogue intégraux ; aucun surcoût caché absorbé en réduction de prix"
+    },
+    {
+      "check": "Alternatives chiffrées indépendamment",
+      "passed": true,
+      "evidence": "PA2120/80 ; PB2020/180 ; PC2140/60"
+    },
+    {
+      "check": "Coût du différé et dépassement complets",
+      "passed": true,
+      "evidence": "Ajouter M10 àPA dépasserait70 ; aucune économie inventée"
+    },
+    {
+      "check": "Coûts inconnus non nuls par défaut",
+      "passed": true,
+      "evidence": "U01–U05 ressources, audit, régularisation, récurrence et devis, pas zéros"
+    },
+    {
+      "check": "Engagement conditionné au financement",
+      "passed": true,
+      "evidence": "En cas d’obligation/capacité non financée, réarbitrage ; pas conformité prétendue par coût catalogue"
+    },
+    {
+      "check": "Catalogue source non transformé en déploiement",
+      "passed": true,
+      "evidence": "Catalogue historique inchangé, recommandation dans registre de traitement distinct"
+    },
+    {
+      "check": "12 décisions de mesure motivées",
+      "passed": true,
+      "evidence": "Retenues, exclueM06 et différées explicitement justifiées"
+    },
+    {
+      "check": "12 scénarios conservés",
+      "passed": true,
+      "evidence": "R01–R12 uniques, aucune fusion ou disparition pour réduire le risque"
+    },
+    {
+      "check": "Frontières, causes et preuves intactes",
+      "passed": true,
+      "evidence": "Même unité d’épisode, population et conséquences ; pas changement de scénario pour abaisser I"
+    },
+    {
+      "check": "15 P et5 I tous présents",
+      "passed": true,
+      "evidence": "Les données sources restent exactes et entièrement prises en compte"
+    },
+    {
+      "check": "Six réparations avant sélection documentées",
+      "passed": true,
+      "evidence": "Crédits, fréquence, horizon, réputation et audit indépendant"
+    },
+    {
+      "check": "R01/R07 crédits actuels retirés",
+      "passed": true,
+      "evidence": "Existence des barrières reconnue, pas effet annuel mesuré"
+    },
+    {
+      "check": "Présence des17 contrôles conservée",
+      "passed": true,
+      "evidence": "Pas négation de la fermeture GED ou du mot de passe ; pas mesure future devenue actuelle"
+    },
+    {
+      "check": "R05 probabilité alignée dans deux états",
+      "passed": true,
+      "evidence": "99,9918 % sous modèle et confianceC ; pas observation empirique de cette valeur"
+    },
+    {
+      "check": "R05 contre-factuel non inférieur par artefact",
+      "passed": true,
+      "evidence": "Ancien90 % inhérent ne subsiste pas face au nouveau99,9918 % actuel"
+    },
+    {
+      "check": "Actuel modifié seulement par réparations",
+      "passed": true,
+      "evidence": "R01 score12→15, R07 12→16 ; aucune réduction actuelle par mesure non déployée"
+    },
+    {
+      "check": "Fréquences et impacts conservés ailleurs",
+      "passed": true,
+      "evidence": "Pas recotation opportuniste pour rendre le budget suffisant"
+    },
+    {
+      "check": "Tous risques évalués, aucun accepté",
+      "passed": true,
+      "evidence": "Aucune rétention tacite d’un risque exclu des achats"
+    },
+    {
+      "check": "Quatre modes comparés par risque",
+      "passed": true,
+      "evidence": "Évitement ciblé, assurance/clauses sans gain présumé, rétention temporaire seulement"
+    },
+    {
+      "check": "Ordre de priorité reproductible",
+      "passed": true,
+      "evidence": "Bande, score, urgence juridique, dépendances, ID ; pas montant ni somme d’indices"
+    },
+    {
+      "check": "DP1 conditionnel et précis",
+      "passed": true,
+      "evidence": "Préparation possible, acceptation/conformité/engagement sans moyens bloqués"
+    },
+    {
+      "check": "Sept actions, coûts réconciliés",
+      "passed": true,
+      "evidence": "Coût des actions=budget unique, pas somme des jalons"
+    },
+    {
+      "check": "Chaque action complète",
+      "passed": true,
+      "evidence": "Responsable, coûts, risques, jalons, dépendances, fenêtre, preuve et test"
+    },
+    {
+      "check": "Période de12 mois et T0 explicites",
+      "passed": true,
+      "evidence": "Pas date réelle d’exécution inventée ; dates relatives proposées"
+    },
+    {
+      "check": "Jalons uniques et dépendances connues",
+      "passed": true,
+      "evidence": "Pas ID ou prérequis introuvable"
+    },
+    {
+      "check": "DAG de jalons sans cycle",
+      "passed": true,
+      "evidence": "Relations de phase, pas attente de fin de tous les lots parallèles"
+    },
+    {
+      "check": "Dépendances temporelles faisables",
+      "passed": true,
+      "evidence": "Prérequis àla même date ou avant, sous séquence de visa ; capacité non présumée"
+    },
+    {
+      "check": "PAM avant copie isolée, images avant test",
+      "passed": true,
+      "evidence": "PAM M5, copieM6, restaurationM8, images corrigées avant test"
+    },
+    {
+      "check": "Revues trimestrielles non annulées par retard",
+      "passed": true,
+      "evidence": "Manque de preuve bloque crédit cible, pas tenue de la revue"
+    },
+    {
+      "check": "Pas arrêt planifié pendant ouverture",
+      "passed": true,
+      "evidence": "Les horaires/fenêtres doivent être approuvés, aucune exception déduite de l’acceptation"
+    },
+    {
+      "check": "Portes non chiffrées visibles",
+      "passed": true,
+      "evidence": "Pilotage/communication/audit : capacité ou budget existant à établir, pas travail gratuit implicite"
+    },
+    {
+      "check": "Tests futurs et couverture définis",
+      "passed": true,
+      "evidence": "Pas test déjà réussi ni pourcentage annuel validé par simple installation"
+    },
+    {
+      "check": "Échéances légales instruites tôt",
+      "passed": true,
+      "evidence": "Audit/flux vérifiés au début ; le plan ne reporte pas une obligation exigible"
+    },
+    {
+      "check": "Douze cibles et hypothèses traçables",
+      "passed": true,
+      "evidence": "TR01–TR12, pas effet uniforme sur tous les risques"
+    },
+    {
+      "check": "108 calculs de trois états vérifiés",
+      "passed": true,
+      "evidence": "12 risques×3 états×3 bornes ; max des six impacts, V×I, bande brute et planchers recomputés"
+    },
+    {
+      "check": "Plages bornées et monotones",
+      "passed": true,
+      "evidence": "Pas intervalle statistique prétendu ; chaque dimension et p reste dans son échelle"
+    },
+    {
+      "check": "Confiance distincte des points",
+      "passed": true,
+      "evidence": "Qualité séparée de V, aucun B automatique promis"
+    },
+    {
+      "check": "Cible et registre principal identiques",
+      "passed": true,
+      "evidence": "Pas de cible orpheline ou résultat divergent entre JSON"
+    },
+    {
+      "check": "Sept baisses de V causales",
+      "passed": true,
+      "evidence": "Chaque baisse liée àun chemin et àdes tests, pas somme de points optimisée"
+    },
+    {
+      "check": "Crédits cibles sur seuls lots retenus",
+      "passed": true,
+      "evidence": "Aucun M01/M06/M08/M10/M11 différé ne baisse une cote"
+    },
+    {
+      "check": "Gravités non artificiellement réduites",
+      "passed": true,
+      "evidence": "Même épisode réussi, pas limite de volume/durée prouvée, six dimensions conservées"
+    },
+    {
+      "check": "R05/R08/R09/R10/R11 sans gain numérique inventé",
+      "passed": true,
+      "evidence": "WorkflowRIB ne vérifie pas image ; audit seul ne supprime pas fuite ; lots DDoS/image/crise non achetés"
+    },
+    {
+      "check": "R05 seuil de fréquence expliqué",
+      "passed": true,
+      "evidence": "Sous modèle S4, taux résiduel<13,23 % pour p<80 % ; effet annuel non démontré, V5 maintenu"
+    },
+    {
+      "check": "Cible distincte du déploiement",
+      "passed": true,
+      "evidence": "Même durée12 mois, cible annualisée après validation finM12 ; pas moyenne année1"
+    },
+    {
+      "check": "Retour au courant si test échoue",
+      "passed": true,
+      "evidence": "Achat/pilote ne clôture pas le risque ; pas d’efficacité présentée comme établie"
+    },
+    {
+      "check": "Aucun financier résiduel ou ROI fabriqué",
+      "passed": true,
+      "evidence": "Finance actuelle S4 conservée, aucun gain monétaire dérivé de V×I"
+    },
+    {
+      "check": "Comptes actuels5 Critiques/7 Élevés",
+      "passed": true,
+      "evidence": "Après réparation, pas ancien compte4/8 repris"
+    },
+    {
+      "check": "Comptes cibles3/8/1",
+      "passed": true,
+      "evidence": "Cible conservatrice, pas acceptabilité forcée par le budget"
+    },
+    {
+      "check": "DP2 négatif et risques restants complets",
+      "passed": true,
+      "evidence": "Aucun risque abandonné sans disposition/escalade"
+    },
+    {
+      "check": "R01 modéré central non accepté",
+      "passed": true,
+      "evidence": "Borne haute et confianceC priment, pas couleur du seul point central"
+    },
+    {
+      "check": "Circuit suit la borne haute",
+      "passed": true,
+      "evidence": "D vraie signature àobtenir ; critique30/7, élevé90/30 sous délégation"
+    },
+    {
+      "check": "Pas dérogation tacite12 mois",
+      "passed": true,
+      "evidence": "Plan annuel séparé des durées maximales et du droit impératif"
+    },
+    {
+      "check": "Registre AR cohérent après réparations",
+      "passed": true,
+      "evidence": "Pas ancien90 % inhérent AR05 masqué par le point99,9918 % du registre"
+    },
+    {
+      "check": "Douze obligations avec sources exactes",
+      "passed": true,
+      "evidence": "Articles et URL du registre vérifiéS2, aucune nouvelle source inventée"
+    },
+    {
+      "check": "Obligations non levées par exclusions",
+      "passed": true,
+      "evidence": "J09/J10 restent àcouvrir malgré M10 ; aucun budget ne dispense du droit"
+    },
+    {
+      "check": "J12 distinct de M12 et coût inconnu",
+      "passed": true,
+      "evidence": "Audit cyber indépendant pas facturé dans audit de tiers par assimilation"
+    },
+    {
+      "check": "Droit conditionnel conservé",
+      "passed": true,
+      "evidence": "Pas désignationIIV ni infraction par absence de pièce affirmée"
+    },
+    {
+      "check": "Liens mesure-risque-droit valides",
+      "passed": true,
+      "evidence": "Chaque effet est raccordé aux scénarios et obligations retenus"
+    },
+    {
+      "check": "Trois matrices complètes",
+      "passed": true,
+      "evidence": "25 cellules et12 placements uniques pour chaque état"
+    },
+    {
+      "check": "Placements conformes aux scores",
+      "passed": true,
+      "evidence": "Matrices courantes mises àjour, pas figures Sprint3 laissées comme actuelles"
+    },
+    {
+      "check": "Trois PNG inspectés et intacts",
+      "passed": true,
+      "evidence": "Revue après affichage réel, distincte de génération"
+    },
+    {
+      "check": "59 exigences actualisées",
+      "passed": true,
+      "evidence": "Travaux, sources, sorties et slides de réponse proposés reliés"
+    },
+    {
+      "check": "Hypothèses/décisions historiques préservées",
+      "passed": true,
+      "evidence": "H41–H49, TR et D45–D55 ajoutés ; D32 révisée explicitement sans effacer l’ancien choix"
+    },
+    {
+      "check": "Livrables lisibles et machine présents",
+      "passed": true,
+      "evidence": "Pas simple plan, chaque registre et décision sont produits"
+    },
+    {
+      "check": "Douze fiches cibles lisibles",
+      "passed": true,
+      "evidence": "Chaque scénario aV/I/S, justification, preuve, dépendances et échec"
+    },
+    {
+      "check": "État et périmètre d’arrêt explicites",
+      "passed": true,
+      "evidence": "Pas de PRA détaillé, contrôle réellement implémenté ou présentation finale commencé"
+    },
+    {
+      "check": "Liens des livrables résolus",
+      "passed": true,
+      "evidence": "Références existantes ; lien au présent rapport vérifié après écriture, sans nouvelle vérification web prétendue"
+    }
+  ],
+  "scope": "Vérification documentaire et calculatoire ; aucune approbation de portefeuille, attestation de conformité ou mesure d’efficacité réelle.",
+  "independent_budget": {
+    "source": "PPTX slide10 ; géométrie des formes",
+    "lines": [
+      {
+        "id": "M01",
+        "label": "EDR et SOC étendus (cloud, portail)",
+        "source_price_kmad": 380,
+        "label_xy": [
+          539496,
+          2167128
+        ],
+        "price_xy": [
+          5056632,
+          2167128
+        ]
+      },
+      {
+        "id": "M02",
+        "label": "MFA portail intermédiaires et PAM",
+        "source_price_kmad": 450,
+        "label_xy": [
+          6185916,
+          2167128
+        ],
+        "price_xy": [
+          10703052,
+          2167128
+        ]
+      },
+      {
+        "id": "M03",
+        "label": "Double validation règlements / RIB",
+        "source_price_kmad": 160,
+        "label_xy": [
+          539496,
+          2761488
+        ],
+        "price_xy": [
+          5056632,
+          2761488
+        ]
+      },
+      {
+        "id": "M04",
+        "label": "Durcissement et gestion des correctifs",
+        "source_price_kmad": 260,
+        "label_xy": [
+          6185916,
+          2761488
+        ],
+        "price_xy": [
+          10703052,
+          2761488
+        ]
+      },
+      {
+        "id": "M05",
+        "label": "Sécurité API bancassurance / retests",
+        "source_price_kmad": 300,
+        "label_xy": [
+          539496,
+          3355848
+        ],
+        "price_xy": [
+          5056632,
+          3355848
+        ]
+      },
+      {
+        "id": "M06",
+        "label": "Antifraude sinistres (images, scoring)",
+        "source_price_kmad": 600,
+        "label_xy": [
+          6185916,
+          3355848
+        ],
+        "price_xy": [
+          10703052,
+          3355848
+        ]
+      },
+      {
+        "id": "M07",
+        "label": "Gestion de la posture cloud (CSPM)",
+        "source_price_kmad": 250,
+        "label_xy": [
+          539496,
+          3950208
+        ],
+        "price_xy": [
+          5056632,
+          3950208
+        ]
+      },
+      {
+        "id": "M08",
+        "label": "Protection DDoS de l’appli mobile",
+        "source_price_kmad": 200,
+        "label_xy": [
+          6185916,
+          3950208
+        ],
+        "price_xy": [
+          10703052,
+          3950208
+        ]
+      },
+      {
+        "id": "M09",
+        "label": "Sauvegardes immuables / test restauration",
+        "source_price_kmad": 520,
+        "label_xy": [
+          539496,
+          4544568
+        ],
+        "price_xy": [
+          5056632,
+          4544568
+        ]
+      },
+      {
+        "id": "M10",
+        "label": "Exercice de crise cyber et PRA",
+        "source_price_kmad": 150,
+        "label_xy": [
+          6185916,
+          4544568
+        ],
+        "price_xy": [
+          10703052,
+          4544568
+        ]
+      },
+      {
+        "id": "M11",
+        "label": "Sécurité des intermédiaires (charte, postes)",
+        "source_price_kmad": 220,
+        "label_xy": [
+          539496,
+          5138928
+        ],
+        "price_xy": [
+          5056632,
+          5138928
+        ]
+      },
+      {
+        "id": "M12",
+        "label": "Audit tiers, contrats et conformité CNDP",
+        "source_price_kmad": 180,
+        "label_xy": [
+          6185916,
+          5138928
+        ],
+        "price_xy": [
+          10703052,
+          5138928
+        ]
+      }
+    ],
+    "cap_kmad": 2200,
+    "selected_total_kmad": 2120,
+    "headroom_kmad": 80
+  },
+  "material_limits": [
+    "Cibles et taux d’effet de conception non vérifiés, confianceC",
+    "Coûts U01–U05 et capacité àconfirmer, audit indépendant pas inclus par défaut",
+    "T0 et fenêtres non fixés, aucune autorisation ou mesure réellement mise en œuvre",
+    "DP2 négatif : aucune acceptation ordinaire ni garantie de baisse financière"
+  ]
+}

@@ -1,0 +1,35 @@
+[
+  {
+    "source_slide": 4,
+    "source_sha256": "ca0924bde0508a08057916c014d69e8ccd8f727be1285567ec13569fd379fc3a",
+    "image_path": "sources/lecture_formes/source_04.png",
+    "image_sha256": "0c5ab9a9f9419d123c347b3f5168571cfec86307bf1310da221ab0bb447e987e",
+    "inspected": true,
+    "inspection_date": "2026-12-18",
+    "finding": "Neuf blocs, six flèches vers la droite, bandeau de dépendances ; pas de flèches verticales.",
+    "method": "Vue de lecture OOXML générée puis affichée avec view_image ; confrontée à la géométrie source.",
+    "limit": "Pas un rendu natif ni une ouverture réussie dans PowerPoint."
+  },
+  {
+    "source_slide": 12,
+    "source_sha256": "ca0924bde0508a08057916c014d69e8ccd8f727be1285567ec13569fd379fc3a",
+    "image_path": "sources/lecture_formes/source_12.png",
+    "image_sha256": "cddd57219b5dbba8bbcc79115b0414be0786348d9d36aef16b0deeeb31fe9b21",
+    "inspected": true,
+    "inspection_date": "2026-12-18",
+    "finding": "Étapes 1–6, appréciation 2–4, deux points de décision et deux activités transversales.",
+    "method": "Vue de lecture OOXML générée puis affichée avec view_image ; confrontée à la géométrie source.",
+    "limit": "Pas un rendu natif ni une ouverture réussie dans PowerPoint."
+  },
+  {
+    "source_slide": 10,
+    "source_sha256": "ca0924bde0508a08057916c014d69e8ccd8f727be1285567ec13569fd379fc3a",
+    "image_path": "sources/lecture_formes/source_10.png",
+    "image_sha256": "40c002548f975b5fb642dead070107889b50cd3458046c32dc7bab749079abe0",
+    "inspected": true,
+    "inspection_date": "2026-12-18",
+    "finding": "Six lignes, deux paires mesure/coût par ligne ; correspondances vérifiées.",
+    "method": "Vue de lecture OOXML générée puis affichée avec view_image ; confrontée à la géométrie source.",
+    "limit": "Pas un rendu natif ni une ouverture réussie dans PowerPoint."
+  }
+]

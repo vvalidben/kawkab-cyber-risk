@@ -1,0 +1,870 @@
+{
+  "date": "2026-12-18",
+  "authority_policy": "data/acceptance_framework.json v1 inchangée",
+  "records": [
+    {
+      "id": "ACC-R01",
+      "risk_id": "R01",
+      "title": "Consultation illicite par un compte intermédiaire compromis",
+      "business_owner_proposed": "Distribution",
+      "authorized_decision_maker_proposed": "Conseil ; procédure de décision urgente et suppléance àformaliser",
+      "committee_role": "Comité des risques examine/recommande ; aucun pouvoir de signature présumé.",
+      "current_exposure": {
+        "likelihood": 5,
+        "impact": 3,
+        "score": 15,
+        "central_band": "Élevé",
+        "upper_band": "Critique",
+        "confidence": "C"
+      },
+      "target_residual_exposure": {
+        "likelihood": 3,
+        "impact": 3,
+        "score": 9,
+        "central_band": "Modéré",
+        "upper_band": "Critique",
+        "confidence": "C",
+        "horizon": "12 mois après validation de la configuration cible àfinM12 ; date dépend deT0, pas l’exposition moyenne de l’année de déploiement",
+        "status": "Cible estimée, non mise en œuvre, non testée, non acceptée"
+      },
+      "proposed_decision": "Pas d’acceptation ordinaire. Soumettre seulement, si nécessaire et licite, une demande d’exposition exceptionnelle/temporaire àl’autorité compétente.",
+      "justification": "Borne haute Critique et confianceC ; ni score central plus bas, budget ni achat prévu ne rend l’exposition acceptée. Preuve MFA et fin du partage, couverture des sessions et bornes ; postes agents et télémétrie M11/M01 non financés.",
+      "conditions": [
+        "Propriétaire/titulaire et délégation réellement identifiés",
+        "Avis risques/RSSI/conformité, licéité et absence de manquement impératif non régularisé",
+        "Périmètre, bornes, hypothèses et capacité d’exploitation justifiés",
+        "Plan et moyens financés, alternatives/compensations et limites connues",
+        "Preuves des mesures et tests avant crédit de cible ; sinon conserver l’actuel",
+        "Preuve MFA et fin du partage, couverture des sessions et bornes ; postes agents et télémétrie M11/M01 non financés."
+      ],
+      "linked_measures": [
+        "M02"
+      ],
+      "effectiveness_test_ids": [
+        "T-M02"
+      ],
+      "legal_obligation_ids": [
+        "J01",
+        "J08",
+        "J10"
+      ],
+      "maximum_temporary_days": 30,
+      "first_review_max_calendar_days_after_D": 7,
+      "proposed_dossier_review_date": "2026-12-23",
+      "dossier_date_note": "Revue du dossier proposée, non programmée ; ne vaut ni signature ni permission d’attendre. Escalades et notifications obligatoires restent immédiates selon leur règle.",
+      "review_date_rule": "D+7 jours maximum",
+      "expiry_rule": "Plus proche de D+plafond, échéance de traitement, autorisation/preuve ou événement imposant revue ; jamais renouvellement tacite.",
+      "escalation": "Alerte DG/RSSI immédiate et saisineConseil sous24 h selon cadre proposé, suivi au moins quotidien ; pas déclaration externe automatique à24 h.",
+      "review_triggers": [
+        "Incident ou nouveau fait",
+        "Échec/détérioration de contrôle",
+        "SeuilKRI dépassé ou mesure indisponible",
+        "Changement système/prestataire/flux/texte",
+        "Expiration ou jalon manqué"
+      ],
+      "status": "PROPOSITION_NON_APPROUVEE",
+      "accepted": false,
+      "signatory": null,
+      "delegation_reference": null,
+      "actual_decision_date": null,
+      "actual_expiry_date": null,
+      "actual_next_review_date": null,
+      "effective_acceptance": false
+    },
+    {
+      "id": "ACC-R02",
+      "risk_id": "R02",
+      "title": "Rançongiciel sur le cœur métier à Casablanca",
+      "business_owner_proposed": "Sinistres ; coordination DG des services partagés",
+      "authorized_decision_maker_proposed": "Conseil ; procédure de décision urgente et suppléance àformaliser",
+      "committee_role": "Comité des risques examine/recommande ; aucun pouvoir de signature présumé.",
+      "current_exposure": {
+        "likelihood": 3,
+        "impact": 5,
+        "score": 15,
+        "central_band": "Critique",
+        "upper_band": "Critique",
+        "confidence": "C"
+      },
+      "target_residual_exposure": {
+        "likelihood": 2,
+        "impact": 5,
+        "score": 10,
+        "central_band": "Critique",
+        "upper_band": "Critique",
+        "confidence": "C",
+        "horizon": "12 mois après validation de la configuration cible àfinM12 ; date dépend deT0, pas l’exposition moyenne de l’année de déploiement",
+        "status": "Cible estimée, non mise en œuvre, non testée, non acceptée"
+      },
+      "proposed_decision": "Pas d’acceptation ordinaire. Soumettre seulement, si nécessaire et licite, une demande d’exposition exceptionnelle/temporaire àl’autorité compétente.",
+      "justification": "Borne haute Critique et confianceC ; ni score central plus bas, budget ni achat prévu ne rend l’exposition acceptée. Portes duPRA-R02, environnement/identité/copies propres et preuve de retour métier ; RTO6 h/RPO15 min de déclaration non démontrés, I5 subsiste.",
+      "conditions": [
+        "Propriétaire/titulaire et délégation réellement identifiés",
+        "Avis risques/RSSI/conformité, licéité et absence de manquement impératif non régularisé",
+        "Périmètre, bornes, hypothèses et capacité d’exploitation justifiés",
+        "Plan et moyens financés, alternatives/compensations et limites connues",
+        "Preuves des mesures et tests avant crédit de cible ; sinon conserver l’actuel",
+        "Portes duPRA-R02, environnement/identité/copies propres et preuve de retour métier ; RTO6 h/RPO15 min de déclaration non démontrés, I5 subsiste."
+      ],
+      "linked_measures": [
+        "M02",
+        "M04",
+        "M09"
+      ],
+      "effectiveness_test_ids": [
+        "T-M02",
+        "T-M04",
+        "T-M09"
+      ],
+      "legal_obligation_ids": [
+        "J01",
+        "J05",
+        "J07",
+        "J08",
+        "J09",
+        "J10"
+      ],
+      "maximum_temporary_days": 30,
+      "first_review_max_calendar_days_after_D": 7,
+      "proposed_dossier_review_date": "2026-12-23",
+      "dossier_date_note": "Revue du dossier proposée, non programmée ; ne vaut ni signature ni permission d’attendre. Escalades et notifications obligatoires restent immédiates selon leur règle.",
+      "review_date_rule": "D+7 jours maximum",
+      "expiry_rule": "Plus proche de D+plafond, échéance de traitement, autorisation/preuve ou événement imposant revue ; jamais renouvellement tacite.",
+      "escalation": "Alerte DG/RSSI immédiate et saisineConseil sous24 h selon cadre proposé, suivi au moins quotidien ; pas déclaration externe automatique à24 h.",
+      "review_triggers": [
+        "Incident ou nouveau fait",
+        "Échec/détérioration de contrôle",
+        "SeuilKRI dépassé ou mesure indisponible",
+        "Changement système/prestataire/flux/texte",
+        "Expiration ou jalon manqué"
+      ],
+      "status": "PROPOSITION_NON_APPROUVEE",
+      "accepted": false,
+      "signatory": null,
+      "delegation_reference": null,
+      "actual_decision_date": null,
+      "actual_expiry_date": null,
+      "actual_next_review_date": null,
+      "effective_acceptance": false
+    },
+    {
+      "id": "ACC-R03",
+      "risk_id": "R03",
+      "title": "Altération de garanties via un accès privilégié éditeur",
+      "business_owner_proposed": "Distribution",
+      "authorized_decision_maker_proposed": "Conseil ; procédure de décision urgente et suppléance àformaliser",
+      "committee_role": "Comité des risques examine/recommande ; aucun pouvoir de signature présumé.",
+      "current_exposure": {
+        "likelihood": 3,
+        "impact": 4,
+        "score": 12,
+        "central_band": "Élevé",
+        "upper_band": "Critique",
+        "confidence": "C"
+      },
+      "target_residual_exposure": {
+        "likelihood": 2,
+        "impact": 4,
+        "score": 8,
+        "central_band": "Élevé",
+        "upper_band": "Critique",
+        "confidence": "C",
+        "horizon": "12 mois après validation de la configuration cible àfinM12 ; date dépend deT0, pas l’exposition moyenne de l’année de déploiement",
+        "status": "Cible estimée, non mise en œuvre, non testée, non acceptée"
+      },
+      "proposed_decision": "Pas d’acceptation ordinaire. Soumettre seulement, si nécessaire et licite, une demande d’exposition exceptionnelle/temporaire àl’autorité compétente.",
+      "justification": "Borne haute Critique et confianceC ; ni score central plus bas, budget ni achat prévu ne rend l’exposition acceptée. Accès éditeur nominatifs/temporels, PAM et tests d’abus, droits d’écriture réels et contrôle des changements.",
+      "conditions": [
+        "Propriétaire/titulaire et délégation réellement identifiés",
+        "Avis risques/RSSI/conformité, licéité et absence de manquement impératif non régularisé",
+        "Périmètre, bornes, hypothèses et capacité d’exploitation justifiés",
+        "Plan et moyens financés, alternatives/compensations et limites connues",
+        "Preuves des mesures et tests avant crédit de cible ; sinon conserver l’actuel",
+        "Accès éditeur nominatifs/temporels, PAM et tests d’abus, droits d’écriture réels et contrôle des changements."
+      ],
+      "linked_measures": [
+        "M02",
+        "M04",
+        "M12"
+      ],
+      "effectiveness_test_ids": [
+        "T-M02",
+        "T-M04",
+        "T-M12"
+      ],
+      "legal_obligation_ids": [
+        "J01",
+        "J05",
+        "J06",
+        "J08",
+        "J11"
+      ],
+      "maximum_temporary_days": 30,
+      "first_review_max_calendar_days_after_D": 7,
+      "proposed_dossier_review_date": "2026-12-23",
+      "dossier_date_note": "Revue du dossier proposée, non programmée ; ne vaut ni signature ni permission d’attendre. Escalades et notifications obligatoires restent immédiates selon leur règle.",
+      "review_date_rule": "D+7 jours maximum",
+      "expiry_rule": "Plus proche de D+plafond, échéance de traitement, autorisation/preuve ou événement imposant revue ; jamais renouvellement tacite.",
+      "escalation": "Alerte DG/RSSI immédiate et saisineConseil sous24 h selon cadre proposé, suivi au moins quotidien ; pas déclaration externe automatique à24 h.",
+      "review_triggers": [
+        "Incident ou nouveau fait",
+        "Échec/détérioration de contrôle",
+        "SeuilKRI dépassé ou mesure indisponible",
+        "Changement système/prestataire/flux/texte",
+        "Expiration ou jalon manqué"
+      ],
+      "status": "PROPOSITION_NON_APPROUVEE",
+      "accepted": false,
+      "signatory": null,
+      "delegation_reference": null,
+      "actual_decision_date": null,
+      "actual_expiry_date": null,
+      "actual_next_review_date": null,
+      "effective_acceptance": false
+    },
+    {
+      "id": "ACC-R04",
+      "risk_id": "R04",
+      "title": "Panne du cœur par exploitation d’un correctif critique en retard",
+      "business_owner_proposed": "Sinistres ; coordination DG des services partagés",
+      "authorized_decision_maker_proposed": "Conseil ; procédure de décision urgente et suppléance àformaliser",
+      "committee_role": "Comité des risques examine/recommande ; aucun pouvoir de signature présumé.",
+      "current_exposure": {
+        "likelihood": 3,
+        "impact": 5,
+        "score": 15,
+        "central_band": "Critique",
+        "upper_band": "Critique",
+        "confidence": "C"
+      },
+      "target_residual_exposure": {
+        "likelihood": 2,
+        "impact": 5,
+        "score": 10,
+        "central_band": "Critique",
+        "upper_band": "Critique",
+        "confidence": "C",
+        "horizon": "12 mois après validation de la configuration cible àfinM12 ; date dépend deT0, pas l’exposition moyenne de l’année de déploiement",
+        "status": "Cible estimée, non mise en œuvre, non testée, non acceptée"
+      },
+      "proposed_decision": "Pas d’acceptation ordinaire. Soumettre seulement, si nécessaire et licite, une demande d’exposition exceptionnelle/temporaire àl’autorité compétente.",
+      "justification": "Borne haute Critique et confianceC ; ni score central plus bas, budget ni achat prévu ne rend l’exposition acceptée. Qualification puis preuves des8 correctifs cœur et gestion des41 retards ; sécuriser les images de reprise, pas correction déclarative seule.",
+      "conditions": [
+        "Propriétaire/titulaire et délégation réellement identifiés",
+        "Avis risques/RSSI/conformité, licéité et absence de manquement impératif non régularisé",
+        "Périmètre, bornes, hypothèses et capacité d’exploitation justifiés",
+        "Plan et moyens financés, alternatives/compensations et limites connues",
+        "Preuves des mesures et tests avant crédit de cible ; sinon conserver l’actuel",
+        "Qualification puis preuves des8 correctifs cœur et gestion des41 retards ; sécuriser les images de reprise, pas correction déclarative seule."
+      ],
+      "linked_measures": [
+        "M04",
+        "M09"
+      ],
+      "effectiveness_test_ids": [
+        "T-M04",
+        "T-M09"
+      ],
+      "legal_obligation_ids": [
+        "J01",
+        "J08",
+        "J09",
+        "J11"
+      ],
+      "maximum_temporary_days": 30,
+      "first_review_max_calendar_days_after_D": 7,
+      "proposed_dossier_review_date": "2026-12-23",
+      "dossier_date_note": "Revue du dossier proposée, non programmée ; ne vaut ni signature ni permission d’attendre. Escalades et notifications obligatoires restent immédiates selon leur règle.",
+      "review_date_rule": "D+7 jours maximum",
+      "expiry_rule": "Plus proche de D+plafond, échéance de traitement, autorisation/preuve ou événement imposant revue ; jamais renouvellement tacite.",
+      "escalation": "Alerte DG/RSSI immédiate et saisineConseil sous24 h selon cadre proposé, suivi au moins quotidien ; pas déclaration externe automatique à24 h.",
+      "review_triggers": [
+        "Incident ou nouveau fait",
+        "Échec/détérioration de contrôle",
+        "SeuilKRI dépassé ou mesure indisponible",
+        "Changement système/prestataire/flux/texte",
+        "Expiration ou jalon manqué"
+      ],
+      "status": "PROPOSITION_NON_APPROUVEE",
+      "accepted": false,
+      "signatory": null,
+      "delegation_reference": null,
+      "actual_decision_date": null,
+      "actual_expiry_date": null,
+      "actual_next_review_date": null,
+      "effective_acceptance": false
+    },
+    {
+      "id": "ACC-R05",
+      "risk_id": "R05",
+      "title": "Détournement d’un paiement par changement frauduleux de RIB",
+      "business_owner_proposed": "Sinistres",
+      "authorized_decision_maker_proposed": "DG/directoire sous délégation écrite duConseil ; àdéfaut saisir leConseil",
+      "committee_role": "Comité des risques examine/recommande ; aucun pouvoir de signature présumé.",
+      "current_exposure": {
+        "likelihood": 5,
+        "impact": 3,
+        "score": 15,
+        "central_band": "Élevé",
+        "upper_band": "Élevé",
+        "confidence": "C"
+      },
+      "target_residual_exposure": {
+        "likelihood": 5,
+        "impact": 3,
+        "score": 15,
+        "central_band": "Élevé",
+        "upper_band": "Élevé",
+        "confidence": "C",
+        "horizon": "12 mois après validation de la configuration cible àfinM12 ; date dépend deT0, pas l’exposition moyenne de l’année de déploiement",
+        "status": "Cible estimée, non mise en œuvre, non testée, non acceptée"
+      },
+      "proposed_decision": "Pas d’acceptation ordinaire. Soumettre seulement, si nécessaire et licite, une demande d’exposition exceptionnelle/temporaire àl’autorité compétente.",
+      "justification": "Borne haute Élevé et confianceC ; ni score central plus bas, budget ni achat prévu ne rend l’exposition acceptée. Double validation et vérification bénéficiaire sur tous canaux/montants ; rattacher les3 voies inconnues deI02, calibrer taux futur sans confondre14 cas et campagnes.",
+      "conditions": [
+        "Propriétaire/titulaire et délégation réellement identifiés",
+        "Avis risques/RSSI/conformité, licéité et absence de manquement impératif non régularisé",
+        "Périmètre, bornes, hypothèses et capacité d’exploitation justifiés",
+        "Plan et moyens financés, alternatives/compensations et limites connues",
+        "Preuves des mesures et tests avant crédit de cible ; sinon conserver l’actuel",
+        "Double validation et vérification bénéficiaire sur tous canaux/montants ; rattacher les3 voies inconnues deI02, calibrer taux futur sans confondre14 cas et campagnes."
+      ],
+      "linked_measures": [
+        "M03",
+        "M02",
+        "M12"
+      ],
+      "effectiveness_test_ids": [
+        "T-M03",
+        "T-M02",
+        "T-M12"
+      ],
+      "legal_obligation_ids": [
+        "J01",
+        "J05",
+        "J06",
+        "J08",
+        "J11"
+      ],
+      "maximum_temporary_days": 90,
+      "first_review_max_calendar_days_after_D": 30,
+      "proposed_dossier_review_date": "2026-12-23",
+      "dossier_date_note": "Revue du dossier proposée, non programmée ; ne vaut ni signature ni permission d’attendre. Escalades et notifications obligatoires restent immédiates selon leur règle.",
+      "review_date_rule": "D+30 jours maximum",
+      "expiry_rule": "Plus proche de D+plafond, échéance de traitement, autorisation/preuve ou événement imposant revue ; jamais renouvellement tacite.",
+      "escalation": "DG sous2 jours ouvrés, comité/Conseil informé sous10 jours ouvrés ; réexamen si aggravation, aucun maintien permanent.",
+      "review_triggers": [
+        "Incident ou nouveau fait",
+        "Échec/détérioration de contrôle",
+        "SeuilKRI dépassé ou mesure indisponible",
+        "Changement système/prestataire/flux/texte",
+        "Expiration ou jalon manqué"
+      ],
+      "status": "PROPOSITION_NON_APPROUVEE",
+      "accepted": false,
+      "signatory": null,
+      "delegation_reference": null,
+      "actual_decision_date": null,
+      "actual_expiry_date": null,
+      "actual_next_review_date": null,
+      "effective_acceptance": false
+    },
+    {
+      "id": "ACC-R06",
+      "risk_id": "R06",
+      "title": "Lecture inter-banques via l’autorisation défaillante des API",
+      "business_owner_proposed": "Distribution",
+      "authorized_decision_maker_proposed": "Conseil ; procédure de décision urgente et suppléance àformaliser",
+      "committee_role": "Comité des risques examine/recommande ; aucun pouvoir de signature présumé.",
+      "current_exposure": {
+        "likelihood": 4,
+        "impact": 4,
+        "score": 16,
+        "central_band": "Critique",
+        "upper_band": "Critique",
+        "confidence": "C"
+      },
+      "target_residual_exposure": {
+        "likelihood": 2,
+        "impact": 4,
+        "score": 8,
+        "central_band": "Élevé",
+        "upper_band": "Critique",
+        "confidence": "C",
+        "horizon": "12 mois après validation de la configuration cible àfinM12 ; date dépend deT0, pas l’exposition moyenne de l’année de déploiement",
+        "status": "Cible estimée, non mise en œuvre, non testée, non acceptée"
+      },
+      "proposed_decision": "Pas d’acceptation ordinaire. Soumettre seulement, si nécessaire et licite, une demande d’exposition exceptionnelle/temporaire àl’autorité compétente.",
+      "justification": "Borne haute Critique et confianceC ; ni score central plus bas, budget ni achat prévu ne rend l’exposition acceptée. Retest d’autorisation objet pour les3 banques et tous rôles ; preuve de refus des lectures croisées avant clôture.",
+      "conditions": [
+        "Propriétaire/titulaire et délégation réellement identifiés",
+        "Avis risques/RSSI/conformité, licéité et absence de manquement impératif non régularisé",
+        "Périmètre, bornes, hypothèses et capacité d’exploitation justifiés",
+        "Plan et moyens financés, alternatives/compensations et limites connues",
+        "Preuves des mesures et tests avant crédit de cible ; sinon conserver l’actuel",
+        "Retest d’autorisation objet pour les3 banques et tous rôles ; preuve de refus des lectures croisées avant clôture."
+      ],
+      "linked_measures": [
+        "M05"
+      ],
+      "effectiveness_test_ids": [
+        "T-M05"
+      ],
+      "legal_obligation_ids": [
+        "J01",
+        "J08",
+        "J10"
+      ],
+      "maximum_temporary_days": 30,
+      "first_review_max_calendar_days_after_D": 7,
+      "proposed_dossier_review_date": "2026-12-23",
+      "dossier_date_note": "Revue du dossier proposée, non programmée ; ne vaut ni signature ni permission d’attendre. Escalades et notifications obligatoires restent immédiates selon leur règle.",
+      "review_date_rule": "D+7 jours maximum",
+      "expiry_rule": "Plus proche de D+plafond, échéance de traitement, autorisation/preuve ou événement imposant revue ; jamais renouvellement tacite.",
+      "escalation": "Alerte DG/RSSI immédiate et saisineConseil sous24 h selon cadre proposé, suivi au moins quotidien ; pas déclaration externe automatique à24 h.",
+      "review_triggers": [
+        "Incident ou nouveau fait",
+        "Échec/détérioration de contrôle",
+        "SeuilKRI dépassé ou mesure indisponible",
+        "Changement système/prestataire/flux/texte",
+        "Expiration ou jalon manqué"
+      ],
+      "status": "PROPOSITION_NON_APPROUVEE",
+      "accepted": false,
+      "signatory": null,
+      "delegation_reference": null,
+      "actual_decision_date": null,
+      "actual_expiry_date": null,
+      "actual_next_review_date": null,
+      "effective_acceptance": false
+    },
+    {
+      "id": "ACC-R07",
+      "risk_id": "R07",
+      "title": "Nouvelle exposition publique d’un espace GED cloud",
+      "business_owner_proposed": "Sinistres",
+      "authorized_decision_maker_proposed": "Conseil ; procédure de décision urgente et suppléance àformaliser",
+      "committee_role": "Comité des risques examine/recommande ; aucun pouvoir de signature présumé.",
+      "current_exposure": {
+        "likelihood": 4,
+        "impact": 4,
+        "score": 16,
+        "central_band": "Critique",
+        "upper_band": "Critique",
+        "confidence": "C"
+      },
+      "target_residual_exposure": {
+        "likelihood": 2,
+        "impact": 4,
+        "score": 8,
+        "central_band": "Élevé",
+        "upper_band": "Critique",
+        "confidence": "C",
+        "horizon": "12 mois après validation de la configuration cible àfinM12 ; date dépend deT0, pas l’exposition moyenne de l’année de déploiement",
+        "status": "Cible estimée, non mise en œuvre, non testée, non acceptée"
+      },
+      "proposed_decision": "Pas d’acceptation ordinaire. Soumettre seulement, si nécessaire et licite, une demande d’exposition exceptionnelle/temporaire àl’autorité compétente.",
+      "justification": "Borne haute Critique et confianceC ; ni score central plus bas, budget ni achat prévu ne rend l’exposition acceptée. Tous espaces GED et exceptions, blocage public effectif, personnes distinctes et sensibilité ; consultation deI04 non établie.",
+      "conditions": [
+        "Propriétaire/titulaire et délégation réellement identifiés",
+        "Avis risques/RSSI/conformité, licéité et absence de manquement impératif non régularisé",
+        "Périmètre, bornes, hypothèses et capacité d’exploitation justifiés",
+        "Plan et moyens financés, alternatives/compensations et limites connues",
+        "Preuves des mesures et tests avant crédit de cible ; sinon conserver l’actuel",
+        "Tous espaces GED et exceptions, blocage public effectif, personnes distinctes et sensibilité ; consultation deI04 non établie."
+      ],
+      "linked_measures": [
+        "M07",
+        "M02",
+        "M12"
+      ],
+      "effectiveness_test_ids": [
+        "T-M07",
+        "T-M02",
+        "T-M12"
+      ],
+      "legal_obligation_ids": [
+        "J01",
+        "J02",
+        "J03",
+        "J08",
+        "J10",
+        "J11"
+      ],
+      "maximum_temporary_days": 30,
+      "first_review_max_calendar_days_after_D": 7,
+      "proposed_dossier_review_date": "2026-12-23",
+      "dossier_date_note": "Revue du dossier proposée, non programmée ; ne vaut ni signature ni permission d’attendre. Escalades et notifications obligatoires restent immédiates selon leur règle.",
+      "review_date_rule": "D+7 jours maximum",
+      "expiry_rule": "Plus proche de D+plafond, échéance de traitement, autorisation/preuve ou événement imposant revue ; jamais renouvellement tacite.",
+      "escalation": "Alerte DG/RSSI immédiate et saisineConseil sous24 h selon cadre proposé, suivi au moins quotidien ; pas déclaration externe automatique à24 h.",
+      "review_triggers": [
+        "Incident ou nouveau fait",
+        "Échec/détérioration de contrôle",
+        "SeuilKRI dépassé ou mesure indisponible",
+        "Changement système/prestataire/flux/texte",
+        "Expiration ou jalon manqué"
+      ],
+      "status": "PROPOSITION_NON_APPROUVEE",
+      "accepted": false,
+      "signatory": null,
+      "delegation_reference": null,
+      "actual_decision_date": null,
+      "actual_expiry_date": null,
+      "actual_next_review_date": null,
+      "effective_acceptance": false
+    },
+    {
+      "id": "ACC-R08",
+      "risk_id": "R08",
+      "title": "Réutilisation indue de données par le centre d’appels étranger",
+      "business_owner_proposed": "Distribution ; Sinistres associé pour les données RIB",
+      "authorized_decision_maker_proposed": "Conseil ; procédure de décision urgente et suppléance àformaliser",
+      "committee_role": "Comité des risques examine/recommande ; aucun pouvoir de signature présumé.",
+      "current_exposure": {
+        "likelihood": 3,
+        "impact": 4,
+        "score": 12,
+        "central_band": "Élevé",
+        "upper_band": "Critique",
+        "confidence": "C"
+      },
+      "target_residual_exposure": {
+        "likelihood": 3,
+        "impact": 4,
+        "score": 12,
+        "central_band": "Élevé",
+        "upper_band": "Critique",
+        "confidence": "C",
+        "horizon": "12 mois après validation de la configuration cible àfinM12 ; date dépend deT0, pas l’exposition moyenne de l’année de déploiement",
+        "status": "Cible estimée, non mise en œuvre, non testée, non acceptée"
+      },
+      "proposed_decision": "Suspendre la décision de la pratique juridiquement non établie ; refuser toute acceptation ordinaire et demander instruction immédiate.",
+      "justification": "Borne haute Critique et confianceC ; ni score central plus bas, budget ni achat prévu ne rend l’exposition acceptée. Conformité établit pays, flux, destinataires, voie légale et contrats ; décision de la pratique suspendue si licéité non établie, sans infraction déduite deP10 seul.",
+      "conditions": [
+        "Propriétaire/titulaire et délégation réellement identifiés",
+        "Avis risques/RSSI/conformité, licéité et absence de manquement impératif non régularisé",
+        "Périmètre, bornes, hypothèses et capacité d’exploitation justifiés",
+        "Plan et moyens financés, alternatives/compensations et limites connues",
+        "Preuves des mesures et tests avant crédit de cible ; sinon conserver l’actuel",
+        "Conformité établit pays, flux, destinataires, voie légale et contrats ; décision de la pratique suspendue si licéité non établie, sans infraction déduite deP10 seul."
+      ],
+      "linked_measures": [
+        "M12"
+      ],
+      "effectiveness_test_ids": [
+        "T-M12"
+      ],
+      "legal_obligation_ids": [
+        "J01",
+        "J02",
+        "J03",
+        "J04",
+        "J10",
+        "J11"
+      ],
+      "maximum_temporary_days": 30,
+      "first_review_max_calendar_days_after_D": 7,
+      "proposed_dossier_review_date": "2026-12-23",
+      "dossier_date_note": "Revue du dossier proposée, non programmée ; ne vaut ni signature ni permission d’attendre. Escalades et notifications obligatoires restent immédiates selon leur règle.",
+      "review_date_rule": "D+7 jours maximum",
+      "expiry_rule": "Plus proche de D+plafond, échéance de traitement, autorisation/preuve ou événement imposant revue ; jamais renouvellement tacite.",
+      "escalation": "Alerte DG/RSSI immédiate et saisineConseil sous24 h selon cadre proposé, suivi au moins quotidien ; pas déclaration externe automatique à24 h.",
+      "review_triggers": [
+        "Incident ou nouveau fait",
+        "Échec/détérioration de contrôle",
+        "SeuilKRI dépassé ou mesure indisponible",
+        "Changement système/prestataire/flux/texte",
+        "Expiration ou jalon manqué"
+      ],
+      "status": "PROPOSITION_NON_APPROUVEE",
+      "accepted": false,
+      "signatory": null,
+      "delegation_reference": null,
+      "actual_decision_date": null,
+      "actual_expiry_date": null,
+      "actual_next_review_date": null,
+      "effective_acceptance": false
+    },
+    {
+      "id": "ACC-R09",
+      "risk_id": "R09",
+      "title": "Saturation malveillante du service mobile",
+      "business_owner_proposed": "Distribution",
+      "authorized_decision_maker_proposed": "Conseil ; procédure de décision urgente et suppléance àformaliser",
+      "committee_role": "Comité des risques examine/recommande ; aucun pouvoir de signature présumé.",
+      "current_exposure": {
+        "likelihood": 4,
+        "impact": 3,
+        "score": 12,
+        "central_band": "Élevé",
+        "upper_band": "Critique",
+        "confidence": "C"
+      },
+      "target_residual_exposure": {
+        "likelihood": 4,
+        "impact": 3,
+        "score": 12,
+        "central_band": "Élevé",
+        "upper_band": "Critique",
+        "confidence": "C",
+        "horizon": "12 mois après validation de la configuration cible àfinM12 ; date dépend deT0, pas l’exposition moyenne de l’année de déploiement",
+        "status": "Cible estimée, non mise en œuvre, non testée, non acceptée"
+      },
+      "proposed_decision": "Pas d’acceptation ordinaire. Soumettre seulement, si nécessaire et licite, une demande d’exposition exceptionnelle/temporaire àl’autorité compétente.",
+      "justification": "Borne haute Critique et confianceC ; ni score central plus bas, budget ni achat prévu ne rend l’exposition acceptée. ProtectionDDoS M08 non financée, tolérances de canal et mode alternatif non prouvés ;3 h/45 kMAD restent l’historique, pas capacité future.",
+      "conditions": [
+        "Propriétaire/titulaire et délégation réellement identifiés",
+        "Avis risques/RSSI/conformité, licéité et absence de manquement impératif non régularisé",
+        "Périmètre, bornes, hypothèses et capacité d’exploitation justifiés",
+        "Plan et moyens financés, alternatives/compensations et limites connues",
+        "Preuves des mesures et tests avant crédit de cible ; sinon conserver l’actuel",
+        "ProtectionDDoS M08 non financée, tolérances de canal et mode alternatif non prouvés ;3 h/45 kMAD restent l’historique, pas capacité future."
+      ],
+      "linked_measures": [],
+      "effectiveness_test_ids": [],
+      "legal_obligation_ids": [
+        "J08",
+        "J09",
+        "J10"
+      ],
+      "maximum_temporary_days": 30,
+      "first_review_max_calendar_days_after_D": 7,
+      "proposed_dossier_review_date": "2026-12-23",
+      "dossier_date_note": "Revue du dossier proposée, non programmée ; ne vaut ni signature ni permission d’attendre. Escalades et notifications obligatoires restent immédiates selon leur règle.",
+      "review_date_rule": "D+7 jours maximum",
+      "expiry_rule": "Plus proche de D+plafond, échéance de traitement, autorisation/preuve ou événement imposant revue ; jamais renouvellement tacite.",
+      "escalation": "Alerte DG/RSSI immédiate et saisineConseil sous24 h selon cadre proposé, suivi au moins quotidien ; pas déclaration externe automatique à24 h.",
+      "review_triggers": [
+        "Incident ou nouveau fait",
+        "Échec/détérioration de contrôle",
+        "SeuilKRI dépassé ou mesure indisponible",
+        "Changement système/prestataire/flux/texte",
+        "Expiration ou jalon manqué"
+      ],
+      "status": "PROPOSITION_NON_APPROUVEE",
+      "accepted": false,
+      "signatory": null,
+      "delegation_reference": null,
+      "actual_decision_date": null,
+      "actual_expiry_date": null,
+      "actual_next_review_date": null,
+      "effective_acceptance": false
+    },
+    {
+      "id": "ACC-R10",
+      "risk_id": "R10",
+      "title": "Indemnisation d’un faux sinistre à partir d’images manipulées",
+      "business_owner_proposed": "Antifraude ; Sinistres responsable du paiement",
+      "authorized_decision_maker_proposed": "DG/directoire sous délégation écrite duConseil ; àdéfaut saisir leConseil",
+      "committee_role": "Comité des risques examine/recommande ; aucun pouvoir de signature présumé.",
+      "current_exposure": {
+        "likelihood": 4,
+        "impact": 3,
+        "score": 12,
+        "central_band": "Élevé",
+        "upper_band": "Élevé",
+        "confidence": "C"
+      },
+      "target_residual_exposure": {
+        "likelihood": 4,
+        "impact": 3,
+        "score": 12,
+        "central_band": "Élevé",
+        "upper_band": "Élevé",
+        "confidence": "C",
+        "horizon": "12 mois après validation de la configuration cible àfinM12 ; date dépend deT0, pas l’exposition moyenne de l’année de déploiement",
+        "status": "Cible estimée, non mise en œuvre, non testée, non acceptée"
+      },
+      "proposed_decision": "Pas d’acceptation ordinaire. Soumettre seulement, si nécessaire et licite, une demande d’exposition exceptionnelle/temporaire àl’autorité compétente.",
+      "justification": "Borne haute Élevé et confianceC ; ni score central plus bas, budget ni achat prévu ne rend l’exposition acceptée. M06 non retenu, fraudes images effectivement payées àqualifier ;1 900 déclarations suspectes ne valent pas1 900 fraudes ni pertes.",
+      "conditions": [
+        "Propriétaire/titulaire et délégation réellement identifiés",
+        "Avis risques/RSSI/conformité, licéité et absence de manquement impératif non régularisé",
+        "Périmètre, bornes, hypothèses et capacité d’exploitation justifiés",
+        "Plan et moyens financés, alternatives/compensations et limites connues",
+        "Preuves des mesures et tests avant crédit de cible ; sinon conserver l’actuel",
+        "M06 non retenu, fraudes images effectivement payées àqualifier ;1 900 déclarations suspectes ne valent pas1 900 fraudes ni pertes."
+      ],
+      "linked_measures": [],
+      "effectiveness_test_ids": [],
+      "legal_obligation_ids": [
+        "J05",
+        "J06",
+        "J08"
+      ],
+      "maximum_temporary_days": 90,
+      "first_review_max_calendar_days_after_D": 30,
+      "proposed_dossier_review_date": "2026-12-23",
+      "dossier_date_note": "Revue du dossier proposée, non programmée ; ne vaut ni signature ni permission d’attendre. Escalades et notifications obligatoires restent immédiates selon leur règle.",
+      "review_date_rule": "D+30 jours maximum",
+      "expiry_rule": "Plus proche de D+plafond, échéance de traitement, autorisation/preuve ou événement imposant revue ; jamais renouvellement tacite.",
+      "escalation": "DG sous2 jours ouvrés, comité/Conseil informé sous10 jours ouvrés ; réexamen si aggravation, aucun maintien permanent.",
+      "review_triggers": [
+        "Incident ou nouveau fait",
+        "Échec/détérioration de contrôle",
+        "SeuilKRI dépassé ou mesure indisponible",
+        "Changement système/prestataire/flux/texte",
+        "Expiration ou jalon manqué"
+      ],
+      "status": "PROPOSITION_NON_APPROUVEE",
+      "accepted": false,
+      "signatory": null,
+      "delegation_reference": null,
+      "actual_decision_date": null,
+      "actual_expiry_date": null,
+      "actual_next_review_date": null,
+      "effective_acceptance": false
+    },
+    {
+      "id": "ACC-R11",
+      "risk_id": "R11",
+      "title": "Panne du fournisseur cloud ou d’une dépendance d’accès",
+      "business_owner_proposed": "Sinistres ; Distribution associée et coordination DG",
+      "authorized_decision_maker_proposed": "Conseil ; procédure de décision urgente et suppléance àformaliser",
+      "committee_role": "Comité des risques examine/recommande ; aucun pouvoir de signature présumé.",
+      "current_exposure": {
+        "likelihood": 3,
+        "impact": 4,
+        "score": 12,
+        "central_band": "Élevé",
+        "upper_band": "Critique",
+        "confidence": "C"
+      },
+      "target_residual_exposure": {
+        "likelihood": 3,
+        "impact": 4,
+        "score": 12,
+        "central_band": "Élevé",
+        "upper_band": "Critique",
+        "confidence": "C",
+        "horizon": "12 mois après validation de la configuration cible àfinM12 ; date dépend deT0, pas l’exposition moyenne de l’année de déploiement",
+        "status": "Cible estimée, non mise en œuvre, non testée, non acceptée"
+      },
+      "proposed_decision": "Pas d’acceptation ordinaire. Soumettre seulement, si nécessaire et licite, une demande d’exposition exceptionnelle/temporaire àl’autorité compétente.",
+      "justification": "Borne haute Critique et confianceC ; ni score central plus bas, budget ni achat prévu ne rend l’exposition acceptée. Rapport hébergeurGED complet et test mobile, dépendancesDNS/identités ; aucun délai de12 h transposé du cœur au cloud.",
+      "conditions": [
+        "Propriétaire/titulaire et délégation réellement identifiés",
+        "Avis risques/RSSI/conformité, licéité et absence de manquement impératif non régularisé",
+        "Périmètre, bornes, hypothèses et capacité d’exploitation justifiés",
+        "Plan et moyens financés, alternatives/compensations et limites connues",
+        "Preuves des mesures et tests avant crédit de cible ; sinon conserver l’actuel",
+        "Rapport hébergeurGED complet et test mobile, dépendancesDNS/identités ; aucun délai de12 h transposé du cœur au cloud."
+      ],
+      "linked_measures": [
+        "M09",
+        "M12"
+      ],
+      "effectiveness_test_ids": [
+        "T-M09",
+        "T-M12"
+      ],
+      "legal_obligation_ids": [
+        "J02",
+        "J08",
+        "J09",
+        "J11"
+      ],
+      "maximum_temporary_days": 30,
+      "first_review_max_calendar_days_after_D": 7,
+      "proposed_dossier_review_date": "2026-12-23",
+      "dossier_date_note": "Revue du dossier proposée, non programmée ; ne vaut ni signature ni permission d’attendre. Escalades et notifications obligatoires restent immédiates selon leur règle.",
+      "review_date_rule": "D+7 jours maximum",
+      "expiry_rule": "Plus proche de D+plafond, échéance de traitement, autorisation/preuve ou événement imposant revue ; jamais renouvellement tacite.",
+      "escalation": "Alerte DG/RSSI immédiate et saisineConseil sous24 h selon cadre proposé, suivi au moins quotidien ; pas déclaration externe automatique à24 h.",
+      "review_triggers": [
+        "Incident ou nouveau fait",
+        "Échec/détérioration de contrôle",
+        "SeuilKRI dépassé ou mesure indisponible",
+        "Changement système/prestataire/flux/texte",
+        "Expiration ou jalon manqué"
+      ],
+      "status": "PROPOSITION_NON_APPROUVEE",
+      "accepted": false,
+      "signatory": null,
+      "delegation_reference": null,
+      "actual_decision_date": null,
+      "actual_expiry_date": null,
+      "actual_next_review_date": null,
+      "effective_acceptance": false
+    },
+    {
+      "id": "ACC-R12",
+      "risk_id": "R12",
+      "title": "Compromission des copies et de l’identité de reprise",
+      "business_owner_proposed": "Sinistres ; coordination DG des services partagés",
+      "authorized_decision_maker_proposed": "Conseil ; procédure de décision urgente et suppléance àformaliser",
+      "committee_role": "Comité des risques examine/recommande ; aucun pouvoir de signature présumé.",
+      "current_exposure": {
+        "likelihood": 3,
+        "impact": 5,
+        "score": 15,
+        "central_band": "Critique",
+        "upper_band": "Critique",
+        "confidence": "C"
+      },
+      "target_residual_exposure": {
+        "likelihood": 2,
+        "impact": 5,
+        "score": 10,
+        "central_band": "Critique",
+        "upper_band": "Critique",
+        "confidence": "C",
+        "horizon": "12 mois après validation de la configuration cible àfinM12 ; date dépend deT0, pas l’exposition moyenne de l’année de déploiement",
+        "status": "Cible estimée, non mise en œuvre, non testée, non acceptée"
+      },
+      "proposed_decision": "Pas d’acceptation ordinaire. Soumettre seulement, si nécessaire et licite, une demande d’exposition exceptionnelle/temporaire àl’autorité compétente.",
+      "justification": "Borne haute Critique et confianceC ; ni score central plus bas, budget ni achat prévu ne rend l’exposition acceptée. Identité séparée, copies immuables et clés récupérables, test de suppression sûr, restauration propre et dépendances ; pas simple réplication30 min.",
+      "conditions": [
+        "Propriétaire/titulaire et délégation réellement identifiés",
+        "Avis risques/RSSI/conformité, licéité et absence de manquement impératif non régularisé",
+        "Périmètre, bornes, hypothèses et capacité d’exploitation justifiés",
+        "Plan et moyens financés, alternatives/compensations et limites connues",
+        "Preuves des mesures et tests avant crédit de cible ; sinon conserver l’actuel",
+        "Identité séparée, copies immuables et clés récupérables, test de suppression sûr, restauration propre et dépendances ; pas simple réplication30 min."
+      ],
+      "linked_measures": [
+        "M02",
+        "M07",
+        "M09"
+      ],
+      "effectiveness_test_ids": [
+        "T-M02",
+        "T-M07",
+        "T-M09"
+      ],
+      "legal_obligation_ids": [
+        "J01",
+        "J08",
+        "J09",
+        "J10",
+        "J11"
+      ],
+      "maximum_temporary_days": 30,
+      "first_review_max_calendar_days_after_D": 7,
+      "proposed_dossier_review_date": "2026-12-23",
+      "dossier_date_note": "Revue du dossier proposée, non programmée ; ne vaut ni signature ni permission d’attendre. Escalades et notifications obligatoires restent immédiates selon leur règle.",
+      "review_date_rule": "D+7 jours maximum",
+      "expiry_rule": "Plus proche de D+plafond, échéance de traitement, autorisation/preuve ou événement imposant revue ; jamais renouvellement tacite.",
+      "escalation": "Alerte DG/RSSI immédiate et saisineConseil sous24 h selon cadre proposé, suivi au moins quotidien ; pas déclaration externe automatique à24 h.",
+      "review_triggers": [
+        "Incident ou nouveau fait",
+        "Échec/détérioration de contrôle",
+        "SeuilKRI dépassé ou mesure indisponible",
+        "Changement système/prestataire/flux/texte",
+        "Expiration ou jalon manqué"
+      ],
+      "status": "PROPOSITION_NON_APPROUVEE",
+      "accepted": false,
+      "signatory": null,
+      "delegation_reference": null,
+      "actual_decision_date": null,
+      "actual_expiry_date": null,
+      "actual_next_review_date": null,
+      "effective_acceptance": false
+    }
+  ],
+  "approved_count": 0,
+  "target_intention_is_not_current_operation_acceptance": true,
+  "R01_note": "Central cibleModéré, mais borne hauteCritique etC : pas circuitModéré180 jours applicable maintenant."
+}

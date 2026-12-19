@@ -1,0 +1,365 @@
+{
+  "date": "2026-12-18",
+  "status": "Portefeuille recommandé aux autorités, sans achat/déploiement",
+  "measures": [
+    {
+      "id": "M01",
+      "label": "EDR et SOC étendus (cloud, portail)",
+      "source_slide": 10,
+      "cost_year_one_kmad": 380,
+      "risk_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R07",
+        "R09",
+        "R11",
+        "R12"
+      ],
+      "legal_obligation_ids": [
+        "J01",
+        "J08",
+        "J10"
+      ],
+      "decision": "Différé et non financé dans ce portefeuille année1",
+      "selected": false,
+      "expected_effect": "Détection et réponse : réduire la durée d’une activité non détectée ; prévention EDR dans son périmètre.",
+      "dependencies_and_feasibility": "Inventaire des sources, santé agents, couverture cloud/portail et processus SOC ; n’assure ni MFA ni autorisation métier.",
+      "effectiveness_evidence": "Tests d’alerte de bout en bout, sources manquantes visibles, attribution et temps de confinement mesurés.",
+      "rationale": "Différé : SOC24/7 existant mais couverture incomplète reste un risque explicite ; aucun gain attribué au portefeuille retenu.",
+      "price_scope": "Prix catalogue intégral CAPEX+OPEX année1 ; ventilation et récurrence année2 non fournies",
+      "implementation_status": "Non exécuté ; livrable de conseil uniquement"
+    },
+    {
+      "id": "M02",
+      "label": "MFA portail intermédiaires et PAM",
+      "source_slide": 10,
+      "cost_year_one_kmad": 450,
+      "risk_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R05",
+        "R07",
+        "R12"
+      ],
+      "legal_obligation_ids": [
+        "J01",
+        "J05",
+        "J08",
+        "J11"
+      ],
+      "decision": "Sélection recommandée, non achetée, non mise en œuvre",
+      "selected": true,
+      "expected_effect": "Réduire V des identités usurpées, accès privilégiés partagés et suppression de copies via un même compte.",
+      "dependencies_and_feasibility": "Comptes nominatifs, suppression du partage, MFA portail, PAM éditeur/cloud, compte de secours isolé ; dépend des contrats, du support et des fenêtres approuvées.",
+      "effectiveness_evidence": "Refus mot de passe seul, accès de secours contrôlé, révocation jeton, compte éditeur partagé désactivé, sessions privilégiées attribuées ; couverture exhaustive du périmètre.",
+      "rationale": "Retenu : P02/P05/P12 relient plusieurs chemins ; ne gère pas les postes des420 intermédiaires.",
+      "price_scope": "Prix catalogue intégral CAPEX+OPEX année1 ; ventilation et récurrence année2 non fournies",
+      "implementation_status": "Non exécuté ; livrable de conseil uniquement"
+    },
+    {
+      "id": "M03",
+      "label": "Double validation règlements / RIB",
+      "source_slide": 10,
+      "cost_year_one_kmad": 160,
+      "risk_ids": [
+        "R05"
+      ],
+      "legal_obligation_ids": [
+        "J01",
+        "J05",
+        "J06",
+        "J08"
+      ],
+      "decision": "Sélection recommandée, non achetée, non mise en œuvre",
+      "selected": true,
+      "expected_effect": "Réduire le succès d’un changement de RIB/paiement par séparation de deux personnes et vérification indépendante du bénéficiaire.",
+      "dependencies_and_feasibility": "Tous montants et canaux, identité des deux validateurs, indépendance réelle, traçabilité des overrides ; droits techniques protégés.",
+      "effectiveness_evidence": "Cas centre/mobile/autres routes, auto-approbation et double session du même opérateur refusées, modification après accord invalidant la validation ; rapprochement des14 cas.",
+      "rationale": "Retenu :14 pertes prouvées ; aucun crédit contre un faux sinistre à image trompeuse R10 ni baisse automatique de V annuelle.",
+      "price_scope": "Prix catalogue intégral CAPEX+OPEX année1 ; ventilation et récurrence année2 non fournies",
+      "implementation_status": "Non exécuté ; livrable de conseil uniquement"
+    },
+    {
+      "id": "M04",
+      "label": "Durcissement et gestion des correctifs",
+      "source_slide": 10,
+      "cost_year_one_kmad": 260,
+      "risk_ids": [
+        "R02",
+        "R03",
+        "R04",
+        "R12"
+      ],
+      "legal_obligation_ids": [
+        "J01",
+        "J08",
+        "J11"
+      ],
+      "decision": "Sélection recommandée, non achetée, non mise en œuvre",
+      "selected": true,
+      "expected_effect": "Réduire V de l’exploitation d’un correctif et des images de restauration vulnérables.",
+      "dependencies_and_feasibility": "Qualifier les41 retards dont8 cœur, compatibilité éditeur, exposition, tests de régression et retour arrière ; absence de preuve de correction ne vaut pas CVE exploitable certaine.",
+      "effectiveness_evidence": "Inventaire complet, rescans et version applicative, fermeture des8 cœur, non-régression métier ; exceptions explicites sans leur donner le statut de correction.",
+      "rationale": "Retenu : condition technique directement observée et dépendance des restaurations ; ne promet pas une reprise totale<=8 h.",
+      "price_scope": "Prix catalogue intégral CAPEX+OPEX année1 ; ventilation et récurrence année2 non fournies",
+      "implementation_status": "Non exécuté ; livrable de conseil uniquement"
+    },
+    {
+      "id": "M05",
+      "label": "Sécurité API bancassurance / retests",
+      "source_slide": 10,
+      "cost_year_one_kmad": 300,
+      "risk_ids": [
+        "R06"
+      ],
+      "legal_obligation_ids": [
+        "J01",
+        "J08"
+      ],
+      "decision": "Sélection recommandée, non achetée, non mise en œuvre",
+      "selected": true,
+      "expected_effect": "Réduire V de lecture inter-banques par autorisation serveur à chaque objet et chaque requête.",
+      "dependencies_and_feasibility": "Matrice des droits des3 banques, cas négatifs, gestion des jetons et versions ; le WAF ne remplace pas cette autorisation.",
+      "effectiveness_evidence": "Retest indépendant de tous les accès croisés et rôles, preuves de refus et droits légitimes conservés ; pas un test positif unique.",
+      "rationale": "Retenu : P06 démontré, aucun retest actuel ; aucune réduction de population d’un épisode réussi créditée.",
+      "price_scope": "Prix catalogue intégral CAPEX+OPEX année1 ; ventilation et récurrence année2 non fournies",
+      "implementation_status": "Non exécuté ; livrable de conseil uniquement"
+    },
+    {
+      "id": "M06",
+      "label": "Antifraude sinistres (images, scoring)",
+      "source_slide": 10,
+      "cost_year_one_kmad": 600,
+      "risk_ids": [
+        "R10"
+      ],
+      "legal_obligation_ids": [
+        "J05",
+        "J06",
+        "J08"
+      ],
+      "decision": "Exclu de l’arbitrage année1 ; réexaminer après données",
+      "selected": false,
+      "expected_effect": "Réduire l’acceptation de faux sinistres via analyse des images et contrôle métier.",
+      "dependencies_and_feasibility": "Corpus qualifié et licite, cas payés avérés, faux positifs, expertise et voie de recours ; dépendance aux données et au processus antifraude.",
+      "effectiveness_evidence": "Échantillon représentatif en aveugle, performance et coût des erreurs, preuve de fraude payée évitée.",
+      "rationale": "Exclu du portefeuille année1 :600 kMAD et conversion des1 900 signaux en pertes inconnue ; besoin d’analyse maintenu, pas risque accepté.",
+      "price_scope": "Prix catalogue intégral CAPEX+OPEX année1 ; ventilation et récurrence année2 non fournies",
+      "implementation_status": "Non exécuté ; livrable de conseil uniquement"
+    },
+    {
+      "id": "M07",
+      "label": "Gestion de la posture cloud (CSPM)",
+      "source_slide": 10,
+      "cost_year_one_kmad": 250,
+      "risk_ids": [
+        "R07",
+        "R12"
+      ],
+      "legal_obligation_ids": [
+        "J01",
+        "J02",
+        "J08"
+      ],
+      "decision": "Sélection recommandée, non achetée, non mise en œuvre",
+      "selected": true,
+      "expected_effect": "Réduire V d’une exposition publique par garde-fous préventifs et revue continue des permissions.",
+      "dependencies_and_feasibility": "Inventaire de tous espaces GED, politique de blocage public, exceptions approuvées, responsabilités cloud ; alertes locales à opérer sans présumer SOC étendu M01.",
+      "effectiveness_evidence": "Tentative de publication interdite, dérive injectée détectée et traitée, inventaire complet et revues signées ; toutes les exceptions vérifiées.",
+      "rationale": "Retenu : P04/I04 et absence de revue prouvée ; simple rapport CSPM sans blocage/traitement ne donne aucun crédit.",
+      "price_scope": "Prix catalogue intégral CAPEX+OPEX année1 ; ventilation et récurrence année2 non fournies",
+      "implementation_status": "Non exécuté ; livrable de conseil uniquement"
+    },
+    {
+      "id": "M08",
+      "label": "Protection DDoS de l’appli mobile",
+      "source_slide": 10,
+      "cost_year_one_kmad": 200,
+      "risk_ids": [
+        "R09"
+      ],
+      "legal_obligation_ids": [
+        "J08",
+        "J09"
+      ],
+      "decision": "Différé et non financé dans ce portefeuille année1",
+      "selected": false,
+      "expected_effect": "Réduire V et/ou durée d’un déni de service selon capacité prouvée.",
+      "dependencies_and_feasibility": "Protection du chemin complet, DNS, débit, hébergeur et mécanisme de bascule ; niveau de service et tests de charge.",
+      "effectiveness_evidence": "Tests maîtrisés d’absorption et retour de service, métriques et capacité ; pas d’essai risquant une interruption en ouverture.",
+      "rationale": "Différé : incident mobile3 h/45 kMAD réel, mais dépendances cœur/données privilégiées ; R09 reste Élevé, escalade requise.",
+      "price_scope": "Prix catalogue intégral CAPEX+OPEX année1 ; ventilation et récurrence année2 non fournies",
+      "implementation_status": "Non exécuté ; livrable de conseil uniquement"
+    },
+    {
+      "id": "M09",
+      "label": "Sauvegardes immuables / test restauration",
+      "source_slide": 10,
+      "cost_year_one_kmad": 520,
+      "risk_ids": [
+        "R02",
+        "R04",
+        "R11",
+        "R12"
+      ],
+      "legal_obligation_ids": [
+        "J01",
+        "J08",
+        "J09",
+        "J11"
+      ],
+      "decision": "Sélection recommandée, non achetée, non mise en œuvre",
+      "selected": true,
+      "expected_effect": "Réduire la probabilité de copies inutilisables/supprimées, et vérifier une restauration intègre.",
+      "dependencies_and_feasibility": "Périmètres cœur/GED, rétention et volumes, stockage et identité séparés, compatibilité PAM, images corrigées, dépendances IAM/DNS ; pas redondance mobile achetée implicitement.",
+      "effectiveness_evidence": "Suppression par compte AD/admin production refusée, copie propre restaurée en environnement isolé, intégrité métier contrôlée, temps/RPO mesurés et comparés àP14.",
+      "rationale": "Retenu : branche R12 et gravité du cœur ; aucune baisse d’impact ou RTO métier garanti sans preuve de reprise complète.",
+      "price_scope": "Prix catalogue intégral CAPEX+OPEX année1 ; ventilation et récurrence année2 non fournies",
+      "implementation_status": "Non exécuté ; livrable de conseil uniquement"
+    },
+    {
+      "id": "M10",
+      "label": "Exercice de crise cyber et PRA",
+      "source_slide": 10,
+      "cost_year_one_kmad": 150,
+      "risk_ids": [
+        "R02",
+        "R04",
+        "R07",
+        "R08",
+        "R09",
+        "R11",
+        "R12"
+      ],
+      "legal_obligation_ids": [
+        "J05",
+        "J06",
+        "J07",
+        "J09",
+        "J10"
+      ],
+      "decision": "Différé et non financé dans ce portefeuille année1",
+      "selected": false,
+      "expected_effect": "Améliorer coordination, communication et reprise de bout en bout ; effet sur I seulement si durée/conséquence démontrée.",
+      "dependencies_and_feasibility": "Services, prestataires, autorités et intermédiaires, critères métier et exercice compatible avec ouverture.",
+      "effectiveness_evidence": "Exercice cyber avec décisions, restauration et validation métier, délais réels et actions corrigées ; ne pas confondre avec seul test de copie.",
+      "rationale": "Différé :150 kMAD, ajout au portefeuille ferait2 270 ; ni J09 ni J10 ne sont dispensés, procédure et calendrier à instruire.",
+      "price_scope": "Prix catalogue intégral CAPEX+OPEX année1 ; ventilation et récurrence année2 non fournies",
+      "implementation_status": "Non exécuté ; livrable de conseil uniquement"
+    },
+    {
+      "id": "M11",
+      "label": "Sécurité des intermédiaires (charte, postes)",
+      "source_slide": 10,
+      "cost_year_one_kmad": 220,
+      "risk_ids": [
+        "R01",
+        "R02"
+      ],
+      "legal_obligation_ids": [
+        "J01",
+        "J02",
+        "J08"
+      ],
+      "decision": "Différé et non financé dans ce portefeuille année1",
+      "selected": false,
+      "expected_effect": "Réduire V de compromission des postes et pratiques des intermédiaires dans le périmètre négocié.",
+      "dependencies_and_feasibility": "Contrats, propriétaires des postes, capacités de déploiement, support et droits ;420 intermédiaires ne signifie pas420 postes gérés par Kawkab.",
+      "effectiveness_evidence": "Population couverte, conformité et tests d’accès, clauses appliquées et exceptions suivies.",
+      "rationale": "Différé :220 kMAD ; MFA portail ne remplace pas cette protection, menace de vol de session conservée.",
+      "price_scope": "Prix catalogue intégral CAPEX+OPEX année1 ; ventilation et récurrence année2 non fournies",
+      "implementation_status": "Non exécuté ; livrable de conseil uniquement"
+    },
+    {
+      "id": "M12",
+      "label": "Audit tiers, contrats et conformité CNDP",
+      "source_slide": 10,
+      "cost_year_one_kmad": 180,
+      "risk_ids": [
+        "R03",
+        "R05",
+        "R07",
+        "R08",
+        "R11",
+        "R12"
+      ],
+      "legal_obligation_ids": [
+        "J02",
+        "J03",
+        "J04",
+        "J07",
+        "J11"
+      ],
+      "decision": "Sélection recommandée, non achetée, non mise en œuvre",
+      "selected": true,
+      "expected_effect": "Établir licéité et obligations contractuelles, réduire les zones non maîtrisées si remédiations exécutées ; audit seul sans gain V/I.",
+      "dependencies_and_feasibility": "Contrats complets, pays/destinataires, flux et sous-traitants, CNDP, rôles, SLA/réversibilité ; issue juridique peut imposer restriction.",
+      "effectiveness_evidence": "Pièces opposables et voie applicable validées, clauses signées, auditabilité et actions suivies ; pas simple liste de documents manquants.",
+      "rationale": "Retenu : P08/P10/P11 et obligations ; ce lot ne prouve pas la conformité et n’inclut pas automatiquement J12 audit cyber indépendant.",
+      "price_scope": "Prix catalogue intégral CAPEX+OPEX année1 ; ventilation et récurrence année2 non fournies",
+      "implementation_status": "Non exécuté ; livrable de conseil uniquement"
+    }
+  ],
+  "alternatives": [
+    {
+      "id": "PA",
+      "name": "Prévention ciblée, données et reprise",
+      "measure_ids": [
+        "M02",
+        "M03",
+        "M04",
+        "M05",
+        "M07",
+        "M09",
+        "M12"
+      ],
+      "selected": true,
+      "rationale": "Traite autorisation API non retestée, exposition GED et revue, privilèges, correctifs cœur, fraude confirmée, copies et tiers. Couverture causale et obligations, pas nombre de contrôles ni somme de scores.",
+      "remaining": "Détection cloud/portail et EDR, DDoS, images, postes agents, crise complète ; reprises longues encore possibles.",
+      "cost_year_one_kmad": 2120,
+      "headroom_kmad": 80,
+      "partial_scopes_or_discounts": false
+    },
+    {
+      "id": "PB",
+      "name": "Exercice cyber à la place de CSPM",
+      "measure_ids": [
+        "M02",
+        "M03",
+        "M04",
+        "M05",
+        "M09",
+        "M10",
+        "M12"
+      ],
+      "selected": false,
+      "rationale": "Alternative plausible privilégiant coordination/reprise de bout en bout ; coût inférieur. Non retenue car P04/I04 et absence de revue restent une exposition directe des données sans garde-fou systématique.",
+      "remaining": "M07 absent, publication GED toujours possible ; M10 ne remplace pas les permissions cloud. À reconsidérer si contrôle équivalent de posture est prouvé et financé.",
+      "cost_year_one_kmad": 2020,
+      "headroom_kmad": 180,
+      "partial_scopes_or_discounts": false
+    },
+    {
+      "id": "PC",
+      "name": "Détection renforcée plutôt que correctifs/CSPM",
+      "measure_ids": [
+        "M01",
+        "M02",
+        "M03",
+        "M05",
+        "M09",
+        "M10",
+        "M12"
+      ],
+      "selected": false,
+      "rationale": "Alternative plausible orientée détection/réponse ; non retenue avec les41 correctifs critiques dont8 cœur non démontrés corrigés et revue cloud non prouvée.",
+      "remaining": "M04/M07 absents ; admissible à réexaminer seulement après preuve de correction et de contrôle cloud équivalent sous financement confirmé.",
+      "cost_year_one_kmad": 2140,
+      "headroom_kmad": 60,
+      "partial_scopes_or_discounts": false
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+# Journal des décisions de travail
+
+Ces décisions concernent la préparation académique. Aucune acceptation de risque ni dépense n’est autorisée au nom de Kawkab Assurances.
+
+| ID | Date | Décision | Justification et conséquence | Statut |
+|---|---|---|---|---|
+| D01 | 2026-12-18 | Démarrer par la collecte, aucun état antérieur trouvé dans l’espace fourni | Répertoire initial vide ; ne pas inventer un sprint déjà effectué | Exécuté |
+| D02 | 2026-12-18 | Conserver une copie binaire du PowerPoint et l’empreinte SHA-256 | Original disponible ; traçabilité et non-altération vérifiables | Exécuté |
+| D03 | 2026-12-18 | Retenir le 30 novembre 2026 comme date d’arrêté | Date explicitement donnée par la diapositive 5 ; conforme à la demande | Retenu |
+| D04 | 2026-12-18 | Extraire dans l’ordre réel du PowerPoint les textes, tableaux, notes et objets | Les tableaux des diapositives 5–10 sont souvent des formes textuelles, pas des tableaux natifs | Exécuté |
+| D05 | 2026-12-18 | Créer une structure proposée de 22 diapositives, couverture incluse | Le fichier ne contient pas de gabarit de restitution ; correspondances demandées dans les diapositives 13–19 respectées | Proposition |
+| D06 | 2026-12-18 | Conserver MAD/kMAD et données historiques séparés | I03 = 45 kMAD pour 3 h ; le taux de 30 kMAD/h est une estimation prospective, pas une correction de l’historique | Retenu |
+| D07 | 2026-12-18 | Reporter les affirmations juridiques à une vérification sur textes officiels | Les références de la diapositive 11 sont des pistes ; aucun article ou statut juridique encore validé | À exécuter au sprint suivant |
+| D08 | 2026-12-18 | Ne pas créditer une mesure candidate comme existante | Catalogue de coûts diapositive 10 ; efficacité future à justifier et à tester | Retenu |
+| D09 | 2026-12-18 | Documenter l’échec de visualisation sans revendiquer une lecture visuelle | COM PowerPoint : erreur 0x80070520 ; essai bureau : application fermée avant ouverture réussie du fichier | Réserve ouverte |
+| D10 | 2026-12-18 | Ne pas engager les cotations, la recherche juridique ou le plan de traitement dans le lot de collecte | La demande prévoit un travail par sprint ; le prochain sprint doit être demandé | Retenu |
+| D11 | 2026-12-18 | Appliquer le périmètre explicite du Sprint 1 : compréhension et fondation documentaire | La nouvelle consigne remplace le simple intitulé de prochain sprint antérieurement proposé ; aucune analyse juridique ni cotation n’est lancée | Exécuté |
+| D12 | 2026-12-18 | Clarifier le sens des schémas par des vues de lecture des formes OOXML | Sources 04 et 12 générées, affichées et inspectées ; source 10 également. Géométrie et flèches conservées ; aucun rendu natif PowerPoint revendiqué | Lecture accomplie ; limite de rendu natif conservée |
+| D13 | 2026-12-18 | Aligner la structure de réponse sur les 22 objets du Sprint 1 | Slide 07 = dépendances/contrôles, 08 = synthèse R01–R12, détails en annexe ; ancienne structure conservée dans l’historique | Exécuté |
+| D14 | 2026-12-18 | Recalculer le catalogue par une voie indépendante du registre normalisé | Cellules de coût source 10 identifiées par géométrie : 1 830 + 1 840 = 3 670 kMAD ; aucune valeur ajustée | Vérifié |
+| D15 | 2026-12-18 | Conserver les dates d’incident inconnues et « 12 derniers mois » | La source 08 ne donne pas les dates individuelles ; la période ne devient pas automatiquement l’année civile 2026 | Retenu |
+| D16 | 2026-12-18 | Préserver l’état et les validations avant augmentation | Copies dans results/historique/avant_sprint1 ; EX01–EX32 conservés, EX33–EX36 ajoutés | Exécuté |
+| D17 | 2026-12-18 | Séparer l’inspection visuelle de la génération des images | Une régénération ne crée pas une attestation d’inspection ; empreintes des images réellement vues conservées | Exécuté |
+| D18 | 2026-12-18 | Réaliser le Sprint 2 demandé et préserver la fondation | État, README, matrice et registres antérieurs copiés dans historique/avant_sprint2 | Exécuté |
+| D19 | 2026-12-18 | Séparer arrêté, recherche, projection et démarrage du plan | Arrêté 30/11/2026 ; recherche 18/12/2026 ; horizon 01/12/2026–30/11/2027 ; lancement M1 non daté comme fait | Fixé v1 |
+| D20 | 2026-12-18 | Retenir l’instruction cyber ACAPS P.IN.05/2023, distincte des orientations SBR | Six pages officielles inspectées ; champ art.1 et effet explicite 01/01/2024 art.22 ; pas besoin de désignation IIV pour ce texte | Vérifié |
+| D21 | 2026-12-18 | Garder 05-20/DNSSI/cloud conditionnels et examiner aussi la branche opérateurs | Absence de preuve IIV ne prouve pas l’exclusion de toute disposition 05-20 ; champ et qualifications à confirmer | Documenté |
+| D22 | 2026-12-18 | Distinguer publication du décret cloud et prise d’effet liée à l’arrêté | Art.19 et BO7432 ; transition 24 mois, pas de dépassement présumé au 30/11/2026 ; date opposable à confirmer | Réserve explicite |
+| D23 | 2026-12-18 | Fixer le maximum des six impacts et V×I avant cotation | Bornes explicites, planchers I4/I5, score brut conservé et droit impératif prioritaire ; aucun score réel attribué | Fixé v1 |
+| D24 | 2026-12-18 | Séparer confiance et vraisemblance | A/B/C qualifie les preuves ; aucun multiplicateur ni baisse de V par absence de preuve | Fixé v1 |
+| D25 | 2026-12-18 | Proposer les responsabilités et durées sans signer à la place de la compagnie | Propriétaires métier ; DG/Conseil sous délégation ; cadre d’acceptation conditionnel et temporaire selon niveaux | Proposé |
+| D26 | 2026-12-18 | Conserver les échecs d’archivage TLS DGSSI sans désactiver la validation | Textes lus par web officiel ; six PDF CNDP/ACAPS archivés ; aucune copie DGSSI prétendue | Exécuté |
+| D27 | 2026-12-18 | Ne pas traiter l’inventaire de besoins comme une cotation ou une CMDB vérifiée | Échelle C/I/D 1–3 distincte des impacts1–5 ; liens inférés explicitement marqués | Fixé v1 |
+
+La méthode future sera une démarche unique ISO/IEC 27005:2022 ; NIST SP 800-30 Rev. 1 soutiendra l’identification et l’analyse. Aucun accès au texte payant ISO, aucune citation ni clause ISO n’est revendiqué.

@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-18",
+  "purpose": "Empreintes des entrées conservées pour reproductibilité Sprint3 ; ne constitue pas une validation externe.",
+  "files": [
+    {
+      "path": "sources/Kawkab_Assurances_Enonce_EMSI.pptx",
+      "sha256": "ca0924bde0508a08057916c014d69e8ccd8f727be1285567ec13569fd379fc3a"
+    },
+    {
+      "path": "sources/instructions_utilisateur.txt",
+      "sha256": "d7b35180ef25c89c725ac637233a9600bdc8b603f0219a38e797451544dbe5e2"
+    },
+    {
+      "path": "data/source_extraction.json",
+      "sha256": "db11287af51a11a759f66ba7040f59dc61d8b61166ba4047b89a051de5eca060"
+    },
+    {
+      "path": "data/audit_evidence.json",
+      "sha256": "c7c40e3431dc485c145f419d8d3e9448e2b444144f79e645cc4e033ef184465e"
+    },
+    {
+      "path": "data/incidents.json",
+      "sha256": "8578ceecaa39325e2d3c23c98bf3f1216690b23bbc794e1fd33844fcebe9931c"
+    },
+    {
+      "path": "data/financial_inputs.json",
+      "sha256": "ea07e6a3a40fbe312aac43e85ab79e1e5eb23451f2c2042a1fb37534091445a0"
+    },
+    {
+      "path": "data/financial_ledger.json",
+      "sha256": "9c05dafcbea3b0fefa3925e1f28e1495724a9c2872e905072931388bcc84e4a6"
+    },
+    {
+      "path": "data/candidate_measures.json",
+      "sha256": "62e3eacb363135d1cddd5a70814f81f71f483f17c21591977659fb6c337d7db5"
+    },
+    {
+      "path": "data/service_asset_inventory.json",
+      "sha256": "6c3fe43201f62b1872fe9727c8bdaaff15e6c3020ea1e3efa01994053e89f888"
+    },
+    {
+      "path": "data/scoring_framework.json",
+      "sha256": "3f50bccc6663f1e1e7c5d05122d312ce997e1bd9381d4b898ae9a23ca6b1df01"
+    },
+    {
+      "path": "data/acceptance_framework.json",
+      "sha256": "2384789e53b227e2abc9ae408c47a2fa0515a8ccf77960869a10c2dc4976c5ba"
+    },
+    {
+      "path": "data/legal_register.json",
+      "sha256": "fde58b41e47ae12f904dced6bf9ae02db8a81851cfa9917c920eceeb598bcc2b"
+    },
+    {
+      "path": "analysis/risk_criteria.py",
+      "sha256": "5f756b183715715c6d4bf6354d96ab3d205d30d1dcd643b93d8c3bad07b2ecde"
+    }
+  ]
+}

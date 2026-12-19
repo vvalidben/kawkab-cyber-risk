@@ -1,0 +1,2536 @@
+[
+  {
+    "id": "EX01",
+    "required_work": "Préserver l’original",
+    "source_reference": "U",
+    "planned_artifact": "sources/*.pptx ; empreinte",
+    "acceptance_criterion": "Égalité SHA-256 avec fichier source",
+    "status": "Conservation vérifiée",
+    "source_slides": [],
+    "planned_response_slides": [],
+    "planned_appendix": "Dossier de travail, hors présentation",
+    "completion_evidence": [
+      "data/source_inventory.json",
+      "results/validation_sprint1.md"
+    ],
+    "remaining_work": "Aucun pour la conservation documentaire.",
+    "sprint8_verification": "Couverture documentaire contrôlée ; voir audit du barème et chaîne complète. Ne prouve ni mise en œuvre ni maîtrise individuelle effective."
+  },
+  {
+    "id": "EX02",
+    "required_work": "Lire les 21 slides, tableaux, schémas et notes",
+    "source_reference": "E1–21 ; U",
+    "planned_artifact": "enonce_extrait.md ; source_extraction.json",
+    "acceptance_criterion": "21 slides dans l’ordre ; notes et objets inventoriés ; schémas lus visuellement",
+    "status": "Fondation accomplie : texte, tableaux et sens des schémas inspectés",
+    "source_slides": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "planned_response_slides": [],
+    "planned_appendix": "Dossier de travail, hors présentation",
+    "completion_evidence": [
+      "sources/enonce_ordre_lecture.md",
+      "data/source_tables.json",
+      "data/visual_review.json",
+      "analysis/architecture_dependances.md"
+    ],
+    "remaining_work": "Aucun pour la compréhension documentaire ; rendu natif PowerPoint non certifié.",
+    "sprint8_verification": "Couverture documentaire contrôlée ; voir audit du barème et chaîne complète. Ne prouve ni mise en œuvre ni maîtrise individuelle effective."
+  },
+  {
+    "id": "EX03",
+    "required_work": "Répertoires et continuité du projet",
+    "source_reference": "U",
+    "planned_artifact": "README ; PROJECT_STATE ; registres",
+    "acceptance_criterion": "Structure complète ; état et prochain sprint explicites",
+    "status": "Produit",
+    "source_slides": [],
+    "planned_response_slides": [],
+    "planned_appendix": "Dossier de travail, hors présentation",
+    "completion_evidence": [
+      "README.md",
+      "PROJECT_STATE.md",
+      "analysis/registre_hypotheses.md",
+      "analysis/journal_decisions.md"
+    ],
+    "remaining_work": "Maintenir les registres à chaque sprint.",
+    "sprint8_verification": "Couverture documentaire contrôlée ; voir audit du barème et chaîne complète. Ne prouve ni mise en œuvre ni maîtrise individuelle effective."
+  },
+  {
+    "id": "EX04",
+    "required_work": "Mission, périmètre, exclusions et acteurs",
+    "source_reference": "E2–4, E13",
+    "planned_artifact": "analysis/contexte_evaluation.md ; analysis/inventaire_services_actifs.md",
+    "acceptance_criterion": "Services, actifs, dépendances, C/I/D et propriétaires complets",
+    "status": "Contexte et inventaire proposés, validation métier à obtenir",
+    "source_slides": [
+      2,
+      3,
+      4,
+      13
+    ],
+    "planned_response_slides": [
+      3,
+      6,
+      7
+    ],
+    "planned_appendix": "Registre ou preuve détaillée en annexe",
+    "completion_evidence": [
+      "analysis/comprehension_projet.md",
+      "analysis/architecture_dependances.md",
+      "analysis/contexte_evaluation.md",
+      "analysis/inventaire_services_actifs.md",
+      "data/service_asset_inventory.json"
+    ],
+    "remaining_work": "Confirmer tolérances, flux et propriétaires ; appliquer ensuite aux scénarios.",
+    "presentation_evidence": {
+      "file": "deliverables/soumission_finale/Kawkab_Assurances_Soumission_Final.pptx",
+      "main_slides": [
+        3,
+        6,
+        7
+      ],
+      "notes_and_appendices": "Notes natives sourcées et annexes A01–A62"
+    },
+    "sprint8_verification": "Couverture documentaire contrôlée ; voir audit du barème et chaîne complète. Ne prouve ni mise en œuvre ni maîtrise individuelle effective."
+  },
+  {
+    "id": "EX05",
+    "required_work": "Méthode unique ISO 27005 enrichie de NIST",
+    "source_reference": "E11–12, U",
+    "planned_artifact": "analysis/registre_risques.md",
+    "acceptance_criterion": "Une seule appréciation ; rôle de NIST précis ; pas de citation inventée",
+    "status": "Démarche unique appliquée aux douze scénarios",
+    "source_slides": [
+      11,
+      12
+    ],
+    "planned_response_slides": [
+      5
+    ],
+    "planned_appendix": "Registre ou preuve détaillée en annexe",
+    "completion_evidence": [
+      "analysis/registre_risques.md"
+    ],
+    "remaining_work": "Poursuivre quantification et traitement dans la même démarche.",
+    "presentation_evidence": {
+      "file": "deliverables/soumission_finale/Kawkab_Assurances_Soumission_Final.pptx",
+      "main_slides": [
+        5
+      ],
+      "notes_and_appendices": "Notes natives sourcées et annexes A01–A62"
+    },
+    "sprint8_verification": "Couverture documentaire contrôlée ; voir audit du barème et chaîne complète. Ne prouve ni mise en œuvre ni maîtrise individuelle effective."
+  },
+  {
+    "id": "EX06",
+    "required_work": "Au moins quatre obligations marocaines",
+    "source_reference": "E11, E13, U",
+    "planned_artifact": "analysis/registre_juridique.md ; data/legal_register.json",
+    "acceptance_criterion": "Texte officiel, article, dates, applicabilité, preuve, action et incertitude",
+    "status": "Douze obligations retenues sur sources précises ; conformité des faits à instruire",
+    "source_slides": [
+      11,
+      13
+    ],
+    "planned_response_slides": [
+      4
+    ],
+    "planned_appendix": "Registre ou preuve détaillée en annexe",
+    "completion_evidence": [
+      "data/references_extraites.json",
+      "analysis/registre_juridique.md",
+      "data/legal_register.json",
+      "analysis/sources_juridiques_lecture.md"
+    ],
+    "remaining_work": "Obtenir les pièces Kawkab et maintenir la veille ; ne pas confondre champ et manquement.",
+    "presentation_evidence": {
+      "file": "deliverables/soumission_finale/Kawkab_Assurances_Soumission_Final.pptx",
+      "main_slides": [
+        4
+      ],
+      "notes_and_appendices": "Notes natives sourcées et annexes A01–A62"
+    },
+    "sprint8_verification": "Couverture documentaire contrôlée ; voir audit du barème et chaîne complète. Ne prouve ni mise en œuvre ni maîtrise individuelle effective."
+  },
+  {
+    "id": "EX07",
+    "required_work": "Vérifier le champ 05-20, DNSSI et décret cloud",
+    "source_reference": "E11, U",
+    "planned_artifact": "Registre juridique, branches JC01–JC04",
+    "acceptance_criterion": "Statut IIV/SIS non présumé ; droit au 30/11/2026 ; statut des orientations distingué",
+    "status": "Applicabilités conditionnelles et délais étudiés, sans présumer IIV",
+    "source_slides": [
+      11
+    ],
+    "planned_response_slides": [
+      4
+    ],
+    "planned_appendix": "Registre ou preuve détaillée en annexe",
+    "completion_evidence": [
+      "analysis/registre_hypotheses.md",
+      "analysis/registre_juridique.md",
+      "data/legal_register.json"
+    ],
+    "remaining_work": "Confirmer statut et classification, édition opposable pour échéance cloud, et rôle opérateur.",
+    "presentation_evidence": {
+      "file": "deliverables/soumission_finale/Kawkab_Assurances_Soumission_Final.pptx",
+      "main_slides": [
+        4
+      ],
+      "notes_and_appendices": "Notes natives sourcées et annexes A01–A62"
+    },
+    "sprint8_verification": "Couverture documentaire contrôlée ; voir audit du barème et chaîne complète. Ne prouve ni mise en œuvre ni maîtrise individuelle effective."
+  },
+  {
+    "id": "EX08",
+    "required_work": "Échelles V/I de 1 à 5",
+    "source_reference": "E13",
+    "planned_artifact": "Méthodologie et critères v1",
+    "acceptance_criterion": "Définitions, dimensions, agrégation, calcul et exemples cohérents",
+    "status": "Échelles et agrégation v1 établies avant cotation",
+    "source_slides": [
+      13
+    ],
+    "planned_response_slides": [
+      5
+    ],
+    "planned_appendix": "Registre ou preuve détaillée en annexe",
+    "completion_evidence": [
+      "analysis/methodologie_criteres.md",
+      "data/scoring_framework.json",
+      "analysis/risk_criteria.py"
+    ],
+    "remaining_work": "Valider organisationnellement ; appliquer les mêmes critères à tous les scénarios.",
+    "presentation_evidence": {
+      "file": "deliverables/soumission_finale/Kawkab_Assurances_Soumission_Final.pptx",
+      "main_slides": [
+        5
+      ],
+      "notes_and_appendices": "Notes natives sourcées et annexes A01–A62"
+    },
+    "sprint8_verification": "Couverture documentaire contrôlée ; voir audit du barème et chaîne complète. Ne prouve ni mise en œuvre ni maîtrise individuelle effective."
+  },
+  {
+    "id": "EX09",
+    "required_work": "Acceptation et escalade",
+    "source_reference": "E13, E18",
+    "planned_artifact": "Cadre d’acceptation v1",
+    "acceptance_criterion": "Seuils, autorités et règles d’escalade explicites",
+    "status": "Seuils, circuits et dérogations licites définis comme propositions",
+    "source_slides": [
+      13,
+      18
+    ],
+    "planned_response_slides": [
+      5,
+      19
+    ],
+    "planned_appendix": "Registre ou preuve détaillée en annexe",
+    "completion_evidence": [
+      "analysis/cadre_acceptation.md",
+      "data/acceptance_framework.json"
+    ],
+    "remaining_work": "Faire adopter les délégations et remplir les futures fiches, sans décision présumée.",
+    "presentation_evidence": {
+      "file": "deliverables/soumission_finale/Kawkab_Assurances_Soumission_Final.pptx",
+      "main_slides": [
+        5,
+        19
+      ],
+      "notes_and_appendices": "Notes natives sourcées et annexes A01–A62"
+    },
+    "sprint8_verification": "Couverture documentaire contrôlée ; voir audit du barème et chaîne complète. Ne prouve ni mise en œuvre ni maîtrise individuelle effective."
+  },
+  {
+    "id": "EX10",
+    "required_work": "12 scénarios distincts R01–R12",
+    "source_reference": "E14, E20, U",
+    "planned_artifact": "data/risk_register.json ; analysis/registre_risques.md",
+    "acceptance_criterion": "12 IDs uniques ; menace, événement, condition, actif et conséquence",
+    "status": "12 chaînes conservées, actuel réparé et cible conditionnelle ajoutée",
+    "source_slides": [
+      14,
+      20
+    ],
+    "planned_response_slides": [
+      8
+    ],
+    "planned_appendix": "Registre ou preuve détaillée en annexe",
+    "completion_evidence": [
+      "data/risk_register.json",
+      "analysis/registre_risques.md"
+    ],
+    "remaining_work": "Valider hypothèses et preuves techniques ; aucune implementation prétendue.",
+    "presentation_evidence": {
+      "file": "deliverables/soumission_finale/Kawkab_Assurances_Soumission_Final.pptx",
+      "main_slides": [
+        8
+      ],
+      "notes_and_appendices": "Notes natives sourcées et annexes A01–A62"
+    },
+    "sprint8_verification": "Couverture documentaire contrôlée ; voir audit du barème et chaîne complète. Ne prouve ni mise en œuvre ni maîtrise individuelle effective."
+  },
+  {
+    "id": "EX11",
+    "required_work": "Traçabilité P01–P15 et I01–I05",
+    "source_reference": "E5–8, E14",
+    "planned_artifact": "analysis/tracabilite_risques.md ; data/risk_traceability.json",
+    "acceptance_criterion": "IDs complets ; chaque lien justifié ; signaux séparés des incidents",
+    "status": "15 P et5 I reliés, rôles et limites explicites",
+    "source_slides": [
+      5,
+      6,
+      7,
+      8,
+      14
+    ],
+    "planned_response_slides": [
+      7,
+      8
+    ],
+    "planned_appendix": "Registre ou preuve détaillée en annexe",
+    "completion_evidence": [
+      "analysis/tracabilite_risques.md",
+      "data/risk_traceability.json"
+    ],
+    "remaining_work": "Enrichir après réception de preuves techniques ; aucune assimilation alerte/incident.",
+    "presentation_evidence": {
+      "file": "deliverables/soumission_finale/Kawkab_Assurances_Soumission_Final.pptx",
+      "main_slides": [
+        7,
+        8
+      ],
+      "notes_and_appendices": "Notes natives sourcées et annexes A01–A62"
+    },
+    "sprint8_verification": "Couverture documentaire contrôlée ; voir audit du barème et chaîne complète. Ne prouve ni mise en œuvre ni maîtrise individuelle effective."
+  },
+  {
+    "id": "EX12",
+    "required_work": "Besoins de confidentialité/intégrité/disponibilité",
+    "source_reference": "E14",
+    "planned_artifact": "Inventaire métier/support et besoins C/I/D",
+    "acceptance_criterion": "Besoins liés à un service et justifiés",
+    "status": "Besoins C/I/D des services/actifs proposés sur une échelle distincte",
+    "source_slides": [
+      14
+    ],
+    "planned_response_slides": [
+      6
+    ],
+    "planned_appendix": "Registre ou preuve détaillée en annexe",
+    "completion_evidence": [
+      "analysis/inventaire_services_actifs.md",
+      "data/service_asset_inventory.json"
+    ],
+    "remaining_work": "Valider les besoins et liens auprès des métiers/DSI ; pas de score de risque déduit du besoin.",
+    "presentation_evidence": {
+      "file": "deliverables/soumission_finale/Kawkab_Assurances_Soumission_Final.pptx",
+      "main_slides": [
+        6
+      ],
+      "notes_and_appendices": "Notes natives sourcées et annexes A01–A62"
+    },
+    "sprint8_verification": "Couverture documentaire contrôlée ; voir audit du barème et chaîne complète. Ne prouve ni mise en œuvre ni maîtrise individuelle effective."
+  },
+  {
+    "id": "EX13",
+    "required_work": "Cotations inhérentes, actuelles et cibles",
+    "source_reference": "E15, E17",
+    "planned_artifact": "data/target_residual_register.json ; analysis/registre_residuel_cible.md",
+    "acceptance_criterion": "Trois états séparés ; mesures existantes prouvées ; cibles conditionnelles",
+    "status": "Trois états cotés ; cible estimée après portefeuille non exécuté",
+    "source_slides": [
+      15,
+      17
+    ],
+    "planned_response_slides": [
+      9,
+      10,
+      18
+    ],
+    "planned_appendix": "Registre ou preuve détaillée en annexe",
+    "completion_evidence": [
+      "data/target_residual_register.json",
+      "analysis/registre_residuel_cible.md"
+    ],
+    "remaining_work": "Vérifier les mesures, bornes et horizon cible avant acceptation ; pas résultat établi.",
+    "presentation_evidence": {
+      "file": "deliverables/soumission_finale/Kawkab_Assurances_Soumission_Final.pptx",
+      "main_slides": [
+        9,
+        10,
+        18
+      ],
+      "notes_and_appendices": "Notes natives sourcées et annexes A01–A62"
+    },
+    "sprint8_verification": "Couverture documentaire contrôlée ; voir audit du barème et chaîne complète. Ne prouve ni mise en œuvre ni maîtrise individuelle effective."
+  },
+  {
+    "id": "EX14",
+    "required_work": "V et I justifiés séparément",
+    "source_reference": "E15",
+    "planned_artifact": "analysis/registre_risques.md ; data/target_residual_register.json",
+    "acceptance_criterion": "Justification indépendante par dimension ; preuve ou hypothèse identifiable",
+    "status": "V/I/S actuels et cibles séparés ; six impacts et écarts explicites",
+    "source_slides": [
+      15
+    ],
+    "planned_response_slides": [
+      9,
+      10
+    ],
+    "planned_appendix": "Registre ou preuve détaillée en annexe",
+    "completion_evidence": [
+      "analysis/registre_risques.md",
+      "data/target_residual_register.json"
+    ],
+    "remaining_work": "Pas de baisse d’impact sans preuve de limitation de conséquence.",
+    "presentation_evidence": {
+      "file": "deliverables/soumission_finale/Kawkab_Assurances_Soumission_Final.pptx",
+      "main_slides": [
+        9,
+        10
+      ],
+      "notes_and_appendices": "Notes natives sourcées et annexes A01–A62"
+    },
+    "sprint8_verification": "Couverture documentaire contrôlée ; voir audit du barème et chaîne complète. Ne prouve ni mise en œuvre ni maîtrise individuelle effective."
+  },
+  {
+    "id": "EX15",
+    "required_work": "Confiance A/B/C et incertitude",
+    "source_reference": "E15",
+    "planned_artifact": "data/sprint5_repairs.json ; data/target_residual_assumptions.json",
+    "acceptance_criterion": "Règles de confiance définies ; lacunes et sensibilité explicites",
+    "status": "Toutes projections actuelles et cibles de confianceC après révision",
+    "source_slides": [
+      15
+    ],
+    "planned_response_slides": [
+      9,
+      10,
+      12,
+      14
+    ],
+    "planned_appendix": "Registre ou preuve détaillée en annexe",
+    "completion_evidence": [
+      "data/sprint5_repairs.json",
+      "data/target_residual_assumptions.json"
+    ],
+    "remaining_work": "Recueillir preuves et borner les hypothèses ; pas multiplication du score par confiance.",
+    "presentation_evidence": {
+      "file": "deliverables/soumission_finale/Kawkab_Assurances_Soumission_Final.pptx",
+      "main_slides": [
+        9,
+        10,
+        12,
+        14
+      ],
+      "notes_and_appendices": "Notes natives sourcées et annexes A01–A62"
+    },
+    "sprint8_verification": "Couverture documentaire contrôlée ; voir audit du barème et chaîne complète. Ne prouve ni mise en œuvre ni maîtrise individuelle effective."
+  },
+  {
+    "id": "EX16",
+    "required_work": "Deux quantifications SLE/ARO/ALE",
+    "source_reference": "E9, E15",
+    "planned_artifact": "analysis/quantification_financiere.md ; results/finance/model_results.json ; models/financial_models.py",
+    "acceptance_criterion": "Formules, unités et paramètres reproductibles ; historique correctement calibré",
+    "status": "Deux modèles SLE/ARO/ALE actuels exécutés",
+    "source_slides": [
+      9,
+      15
+    ],
+    "planned_response_slides": [
+      11
+    ],
+    "planned_appendix": "Registre ou preuve détaillée en annexe",
+    "completion_evidence": [
+      "analysis/quantification_financiere.md",
+      "results/finance/model_results.json",
+      "models/financial_models.py"
+    ],
+    "remaining_work": "Valider les paramètresC avant usage décisionnel ; aucune cible financière.",
+    "presentation_evidence": {
+      "file": "deliverables/soumission_finale/Kawkab_Assurances_Soumission_Final.pptx",
+      "main_slides": [
+        11
+      ],
+      "notes_and_appendices": "Notes natives sourcées et annexes A01–A62"
+    },
+    "sprint8_verification": "Couverture documentaire contrôlée ; voir audit du barème et chaîne complète. Ne prouve ni mise en œuvre ni maîtrise individuelle effective."
+  },
+  {
+    "id": "EX17",
+    "required_work": "Monte-Carlo pour au moins un risque",
+    "source_reference": "E15, U",
+    "planned_artifact": "models/financial_models.py ; results/finance/R02_results.json ; results/finance/R05_results.json ; results/finance/sensitivity_tail.json",
+    "acceptance_criterion": "Graine, distributions, nombre de tirages, moyenne, percentile et sensibilité documentés",
+    "status": "Deux simulations annuelles centrales et13 variantes exécutées",
+    "source_slides": [
+      15
+    ],
+    "planned_response_slides": [
+      12
+    ],
+    "planned_appendix": "Registre ou preuve détaillée en annexe",
+    "completion_evidence": [
+      "models/financial_models.py",
+      "results/finance/R02_results.json",
+      "results/finance/R05_results.json",
+      "results/finance/sensitivity_tail.json"
+    ],
+    "remaining_work": "Ne pas présenter P95 comme plafond ; confirmer dépendances et queues.",
+    "presentation_evidence": {
+      "file": "deliverables/soumission_finale/Kawkab_Assurances_Soumission_Final.pptx",
+      "main_slides": [
+        12
+      ],
+      "notes_and_appendices": "Notes natives sourcées et annexes A01–A62"
+    },
+    "sprint8_verification": "Couverture documentaire contrôlée ; voir audit du barème et chaîne complète. Ne prouve ni mise en œuvre ni maîtrise individuelle effective."
+  },
+  {
+    "id": "EX18",
+    "required_work": "Éviter doubles comptes et fausse précision",
+    "source_reference": "E9, U",
+    "planned_artifact": "analysis/quantification_financiere.md ; data/financial_model_inputs.json",
+    "acceptance_criterion": "Arrêts imbriqués traités ; dossier défini ; aucune amende inventée ; aucune conversion score/MAD",
+    "status": "Frontières et exclusions appliquées aux calculs",
+    "source_slides": [
+      9
+    ],
+    "planned_response_slides": [
+      11,
+      12,
+      16
+    ],
+    "planned_appendix": "Registre ou preuve détaillée en annexe",
+    "completion_evidence": [
+      "analysis/quantification_financiere.md",
+      "data/financial_model_inputs.json"
+    ],
+    "remaining_work": "Coûts partagés du futur portefeuille de traitement encore à dédupliquer.",
+    "presentation_evidence": {
+      "file": "deliverables/soumission_finale/Kawkab_Assurances_Soumission_Final.pptx",
+      "main_slides": [
+        11,
+        12,
+        16
+      ],
+      "notes_and_appendices": "Notes natives sourcées et annexes A01–A62"
+    },
+    "sprint8_verification": "Couverture documentaire contrôlée ; voir audit du barème et chaîne complète. Ne prouve ni mise en œuvre ni maîtrise individuelle effective."
+  },
+  {
+    "id": "EX19",
+    "required_work": "Matrices, classement et qualité de l’appréciation",
+    "source_reference": "E16",
+    "planned_artifact": "analysis/evaluation_risques.md ; analysis/matrices_risques.md ; data/assessment_decision_points.json",
+    "acceptance_criterion": "Comparaison aux seuils, priorités expliquées, décision qualité explicite",
+    "status": "Évaluation courante, trois matrices et DP1/DP2 produits",
+    "source_slides": [
+      16
+    ],
+    "planned_response_slides": [
+      13,
+      14
+    ],
+    "planned_appendix": "Registre ou preuve détaillée en annexe",
+    "completion_evidence": [
+      "analysis/evaluation_risques.md",
+      "analysis/matrices_risques.md",
+      "data/assessment_decision_points.json"
+    ],
+    "remaining_work": "Aucune acceptation ordinaire ; actualiser après faits nouveaux.",
+    "presentation_evidence": {
+      "file": "deliverables/soumission_finale/Kawkab_Assurances_Soumission_Final.pptx",
+      "main_slides": [
+        13,
+        14
+      ],
+      "notes_and_appendices": "Notes natives sourcées et annexes A01–A62"
+    },
+    "sprint8_verification": "Couverture documentaire contrôlée ; voir audit du barème et chaîne complète. Ne prouve ni mise en œuvre ni maîtrise individuelle effective."
+  },
+  {
+    "id": "EX20",
+    "required_work": "Alternatives retenues et écartées",
+    "source_reference": "E10, E17",
+    "planned_artifact": "analysis/portefeuille_traitement.md ; data/treatment_portfolio.json",
+    "acceptance_criterion": "Réduction/évitement/partage/maintien examinés ; exclusions motivées",
+    "status": "Quatre modes comparés par risque, trois portefeuilles comparés",
+    "source_slides": [
+      10,
+      17
+    ],
+    "planned_response_slides": [
+      15
+    ],
+    "planned_appendix": "Registre ou preuve détaillée en annexe",
+    "completion_evidence": [
+      "analysis/portefeuille_traitement.md",
+      "data/treatment_portfolio.json"
+    ],
+    "remaining_work": "Exécuter seulement après décision autorisée ; alternatives non achetées.",
+    "presentation_evidence": {
+      "file": "deliverables/soumission_finale/Kawkab_Assurances_Soumission_Final.pptx",
+      "main_slides": [
+        15
+      ],
+      "notes_and_appendices": "Notes natives sourcées et annexes A01–A62"
+    },
+    "sprint8_verification": "Couverture documentaire contrôlée ; voir audit du barème et chaîne complète. Ne prouve ni mise en œuvre ni maîtrise individuelle effective."
+  },
+  {
+    "id": "EX21",
+    "required_work": "Budget additionnel année 1 ≤ 2 200 kMAD",
+    "source_reference": "E2, E10",
+    "planned_artifact": "analysis/budget_traitement.md ; data/treatment_budget.json ; results/validation_sprint5.md",
+    "acceptance_criterion": "Coûts uniques, somme contrôlée, CAPEX/OPEX an 1, dépendances couvertes",
+    "status": "PA recommandé :2 120 kMAD, marge80 sans rabais",
+    "source_slides": [
+      2,
+      10
+    ],
+    "planned_response_slides": [
+      16
+    ],
+    "planned_appendix": "Registre ou preuve détaillée en annexe",
+    "completion_evidence": [
+      "analysis/budget_traitement.md",
+      "data/treatment_budget.json",
+      "results/validation_sprint5.md"
+    ],
+    "remaining_work": "Chiffrer U01–U05 avant engagement ; total de toutes obligations non certifié.",
+    "presentation_evidence": {
+      "file": "deliverables/soumission_finale/Kawkab_Assurances_Soumission_Final.pptx",
+      "main_slides": [
+        16
+      ],
+      "notes_and_appendices": "Notes natives sourcées et annexes A01–A62"
+    },
+    "sprint8_verification": "Couverture documentaire contrôlée ; voir audit du barème et chaîne complète. Ne prouve ni mise en œuvre ni maîtrise individuelle effective."
+  },
+  {
+    "id": "EX22",
+    "required_work": "Feuille de route sur 12 mois sans arrêt en ouverture",
+    "source_reference": "E2, E17",
+    "planned_artifact": "analysis/feuille_route_12_mois.md ; data/treatment_roadmap.json",
+    "acceptance_criterion": "Responsables, dépendances, fenêtres hors ouverture, retour arrière et preuve de réalisation",
+    "status": "Feuille12 mois, responsables, dépendances et fenêtres définis",
+    "source_slides": [
+      2,
+      17
+    ],
+    "planned_response_slides": [
+      16
+    ],
+    "planned_appendix": "Registre ou preuve détaillée en annexe",
+    "completion_evidence": [
+      "analysis/feuille_route_12_mois.md",
+      "data/treatment_roadmap.json"
+    ],
+    "remaining_work": "Fixer T0/capacité/fenêtres ; aucun arrêt en ouverture autorisé.",
+    "presentation_evidence": {
+      "file": "deliverables/soumission_finale/Kawkab_Assurances_Soumission_Final.pptx",
+      "main_slides": [
+        16
+      ],
+      "notes_and_appendices": "Notes natives sourcées et annexes A01–A62"
+    },
+    "sprint8_verification": "Couverture documentaire contrôlée ; voir audit du barème et chaîne complète. Ne prouve ni mise en œuvre ni maîtrise individuelle effective."
+  },
+  {
+    "id": "EX23",
+    "required_work": "PRA cyber sur un risque majeur du registre",
+    "source_reference": "E7, E17",
+    "planned_artifact": "analysis/pra_cyber_R02.md ; data/cyber_recovery_plan.json ; analysis/exercice_restauration_crise.md",
+    "acceptance_criterion": "Scénario R identifié, objectifs métier/capacité testée, RTO/RPO, restauration saine, ordre et tests",
+    "status": "PRA cyber R02 conçu, portes de confiance et lacunes explicites",
+    "source_slides": [
+      7,
+      17
+    ],
+    "planned_response_slides": [
+      17
+    ],
+    "planned_appendix": "Registre ou preuve détaillée en annexe",
+    "completion_evidence": [
+      "analysis/pra_cyber_R02.md",
+      "data/cyber_recovery_plan.json",
+      "analysis/exercice_restauration_crise.md"
+    ],
+    "remaining_work": "Capacités non prouvées, exercices non réalisés ; ne pas confondre rédaction et aptitude opérationnelle.",
+    "presentation_evidence": {
+      "file": "deliverables/soumission_finale/Kawkab_Assurances_Soumission_Final.pptx",
+      "main_slides": [
+        17
+      ],
+      "notes_and_appendices": "Notes natives sourcées et annexes A01–A62"
+    },
+    "sprint8_verification": "Couverture documentaire contrôlée ; voir audit du barème et chaîne complète. Ne prouve ni mise en œuvre ni maîtrise individuelle effective."
+  },
+  {
+    "id": "EX24",
+    "required_work": "Réduction résiduelle causale et vérifiable",
+    "source_reference": "E17–18, U",
+    "planned_artifact": "data/target_residual_register.json ; analysis/registre_residuel_cible.md",
+    "acceptance_criterion": "Action → mécanisme → V/I ; efficacité supposée puis critères de test ; écarts escaladés",
+    "status": "Réductions cibles causales et critères de vérification définis",
+    "source_slides": [
+      17,
+      18
+    ],
+    "planned_response_slides": [
+      18
+    ],
+    "planned_appendix": "Registre ou preuve détaillée en annexe",
+    "completion_evidence": [
+      "data/target_residual_register.json",
+      "analysis/registre_residuel_cible.md"
+    ],
+    "remaining_work": "Efficacité non établie : vérifier puis recoter ; pas de baisse de l’actuel sur promesse.",
+    "presentation_evidence": {
+      "file": "deliverables/soumission_finale/Kawkab_Assurances_Soumission_Final.pptx",
+      "main_slides": [
+        18
+      ],
+      "notes_and_appendices": "Notes natives sourcées et annexes A01–A62"
+    },
+    "sprint8_verification": "Couverture documentaire contrôlée ; voir audit du barème et chaîne complète. Ne prouve ni mise en œuvre ni maîtrise individuelle effective."
+  },
+  {
+    "id": "EX25",
+    "required_work": "Acceptations seulement proposées",
+    "source_reference": "E18",
+    "planned_artifact": "analysis/acceptations_proposees.md ; data/proposed_acceptance_records.json",
+    "acceptance_criterion": "Propriétaire, autorité, conditions, durée, réexamen ; pas de dérogation illégale présumée",
+    "status": "Douze fiches proposées, zéro autorisation réelle",
+    "source_slides": [
+      18
+    ],
+    "planned_response_slides": [
+      19
+    ],
+    "planned_appendix": "Registre ou preuve détaillée en annexe",
+    "completion_evidence": [
+      "analysis/acceptations_proposees.md",
+      "data/proposed_acceptance_records.json"
+    ],
+    "remaining_work": "Nommer signataires/délégations et renseigner D/revue/expiration après vraie décision seulement.",
+    "presentation_evidence": {
+      "file": "deliverables/soumission_finale/Kawkab_Assurances_Soumission_Final.pptx",
+      "main_slides": [
+        19
+      ],
+      "notes_and_appendices": "Notes natives sourcées et annexes A01–A62"
+    },
+    "sprint8_verification": "Couverture documentaire contrôlée ; voir audit du barème et chaîne complète. Ne prouve ni mise en œuvre ni maîtrise individuelle effective."
+  },
+  {
+    "id": "EX26",
+    "required_work": "Communication et consultation transversales",
+    "source_reference": "E12, E19",
+    "planned_artifact": "analysis/communication_consultation.md ; analysis/notifications_obligations.md",
+    "acceptance_criterion": "Destinataires, contenu, canal, moment, consultations et désaccords",
+    "status": "Communication et six consultations conçues ; notifications sourcées",
+    "source_slides": [
+      12,
+      19
+    ],
+    "planned_response_slides": [
+      20
+    ],
+    "planned_appendix": "Registre ou preuve détaillée en annexe",
+    "completion_evidence": [
+      "analysis/communication_consultation.md",
+      "analysis/notifications_obligations.md"
+    ],
+    "remaining_work": "Aucun envoi/consultation effectif ; confirmer champ, mandats et annuaire.",
+    "presentation_evidence": {
+      "file": "deliverables/soumission_finale/Kawkab_Assurances_Soumission_Final.pptx",
+      "main_slides": [
+        20
+      ],
+      "notes_and_appendices": "Notes natives sourcées et annexes A01–A62"
+    },
+    "sprint8_verification": "Couverture documentaire contrôlée ; voir audit du barème et chaîne complète. Ne prouve ni mise en œuvre ni maîtrise individuelle effective."
+  },
+  {
+    "id": "EX27",
+    "required_work": "KRI, surveillance et revue",
+    "source_reference": "E19",
+    "planned_artifact": "analysis/kri_surveillance.md ; analysis/revues_declencheurs.md ; data/kri_register.json",
+    "acceptance_criterion": "Liens R, seuils, source, cadence, responsable, action et déclencheurs",
+    "status": "Dix KRI et revues/déclencheurs définis",
+    "source_slides": [
+      19
+    ],
+    "planned_response_slides": [
+      21
+    ],
+    "planned_appendix": "Registre ou preuve détaillée en annexe",
+    "completion_evidence": [
+      "analysis/kri_surveillance.md",
+      "analysis/revues_declencheurs.md",
+      "data/kri_register.json"
+    ],
+    "remaining_work": "Instrumenter/valider sources et seuils ; absence de mesure jamais zéro.",
+    "presentation_evidence": {
+      "file": "deliverables/soumission_finale/Kawkab_Assurances_Soumission_Final.pptx",
+      "main_slides": [
+        21
+      ],
+      "notes_and_appendices": "Notes natives sourcées et annexes A01–A62"
+    },
+    "sprint8_verification": "Couverture documentaire contrôlée ; voir audit du barème et chaîne complète. Ne prouve ni mise en œuvre ni maîtrise individuelle effective."
+  },
+  {
+    "id": "EX28",
+    "required_work": "22 slides principales et annexes utiles",
+    "source_reference": "E20, U",
+    "planned_artifact": "slides/ ; future présentation",
+    "acceptance_criterion": "22 principales, couverture comprise ; structure explicitement proposée",
+    "status": "Restitution finale livrée et inspectée, sans exécution opérationnelle ni acceptation réelle",
+    "source_slides": [
+      20
+    ],
+    "planned_response_slides": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+    ],
+    "planned_appendix": "Registre ou preuve détaillée en annexe",
+    "completion_evidence": [
+      "slides/structure_proposee_22_slides.md",
+      "deliverables/Kawkab_Assurances_Comite_Risques_Final.pptx",
+      "deliverables/Preparation_orale_Kawkab.md",
+      "results/validation_sprint7.md"
+    ],
+    "remaining_work": "Rédiger puis produire la présentation dans un sprint ultérieur.",
+    "presentation_evidence": {
+      "file": "deliverables/soumission_finale/Kawkab_Assurances_Soumission_Final.pptx",
+      "main_slides": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "notes_and_appendices": "Notes natives sourcées et annexes A01–A62"
+    },
+    "sprint8_verification": "Couverture documentaire contrôlée ; voir audit du barème et chaîne complète. Ne prouve ni mise en œuvre ni maîtrise individuelle effective."
+  },
+  {
+    "id": "EX29",
+    "required_work": "20 minutes, quatre voix et 10 minutes de questions",
+    "source_reference": "E20, U",
+    "planned_artifact": "Future présentation et préparation Q/R",
+    "acceptance_criterion": "1 200 s ; chaque membre intervient et peut défendre l’ensemble",
+    "status": "Restitution finale livrée et inspectée, sans exécution opérationnelle ni acceptation réelle",
+    "source_slides": [
+      20
+    ],
+    "planned_response_slides": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+    ],
+    "planned_appendix": "Registre ou preuve détaillée en annexe",
+    "completion_evidence": [
+      "slides/structure_proposee_22_slides.md",
+      "deliverables/Kawkab_Assurances_Comite_Risques_Final.pptx",
+      "deliverables/Preparation_orale_Kawkab.md",
+      "results/validation_sprint7.md"
+    ],
+    "remaining_work": "Préparer les notes et questions ; répéter à quatre ; vérifier la maîtrise individuelle.",
+    "presentation_evidence": {
+      "file": "deliverables/soumission_finale/Kawkab_Assurances_Soumission_Final.pptx",
+      "main_slides": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "notes_and_appendices": "Notes natives sourcées et annexes A01–A62"
+    },
+    "sprint8_verification": "Couverture documentaire contrôlée ; voir audit du barème et chaîne complète. Ne prouve ni mise en œuvre ni maîtrise individuelle effective."
+  },
+  {
+    "id": "EX30",
+    "required_work": "Français professionnel et calculs joints ; aucun Word",
+    "source_reference": "E20, U",
+    "planned_artifact": "Future présentation et modèles",
+    "acceptance_criterion": "Contenus français ; notes et sources ; calculs exécutables ; pas de rapport Word",
+    "status": "Restitution finale livrée et inspectée, sans exécution opérationnelle ni acceptation réelle",
+    "source_slides": [
+      20
+    ],
+    "planned_response_slides": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+    ],
+    "planned_appendix": "Registre ou preuve détaillée en annexe",
+    "completion_evidence": [
+      "deliverables/Kawkab_Assurances_Comite_Risques_Final.pptx",
+      "deliverables/Preparation_orale_Kawkab.md",
+      "results/validation_sprint7.md"
+    ],
+    "remaining_work": "Travail d’analyse ou de restitution à réaliser dans un sprint ultérieur.",
+    "presentation_evidence": {
+      "file": "deliverables/soumission_finale/Kawkab_Assurances_Soumission_Final.pptx",
+      "main_slides": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "notes_and_appendices": "Notes natives sourcées et annexes A01–A62"
+    },
+    "sprint8_verification": "Couverture documentaire contrôlée ; voir audit du barème et chaîne complète. Ne prouve ni mise en œuvre ni maîtrise individuelle effective."
+  },
+  {
+    "id": "EX31",
+    "required_work": "Véracité des déclarations de validation",
+    "source_reference": "U",
+    "planned_artifact": "results/validation_sprint6.md ; results/sprint6/notification_reading_record.json",
+    "acceptance_criterion": "Ne revendiquer que les ouvertures, exécutions et inspections réellement accomplies",
+    "status": "Restitution finale livrée et inspectée, sans exécution opérationnelle ni acceptation réelle",
+    "source_slides": [],
+    "planned_response_slides": [
+      22
+    ],
+    "planned_appendix": "Registre ou preuve détaillée en annexe",
+    "completion_evidence": [
+      "results/validation_sprint6.md",
+      "results/sprint6/notification_reading_record.json",
+      "deliverables/Kawkab_Assurances_Comite_Risques_Final.pptx",
+      "deliverables/Preparation_orale_Kawkab.md",
+      "results/validation_sprint7.md"
+    ],
+    "remaining_work": "Pas preuve d’une restauration, d’un exercice, d’une notification ou d’un contrôle effectivement exécuté.",
+    "presentation_evidence": {
+      "file": "deliverables/soumission_finale/Kawkab_Assurances_Soumission_Final.pptx",
+      "main_slides": [
+        22
+      ],
+      "notes_and_appendices": "Notes natives sourcées et annexes A01–A62"
+    },
+    "sprint8_verification": "Couverture documentaire contrôlée ; voir audit du barème et chaîne complète. Ne prouve ni mise en œuvre ni maîtrise individuelle effective."
+  },
+  {
+    "id": "EX32",
+    "required_work": "Attendre le sprint demandé",
+    "source_reference": "U",
+    "planned_artifact": "PROJECT_STATE.md",
+    "acceptance_criterion": "Ne pas lancer les sprints substantiels suivants sans instruction",
+    "status": "Sprint 7 demandé exécuté ; aucune nouvelle phase opérationnelle engagée",
+    "source_slides": [],
+    "planned_response_slides": [],
+    "planned_appendix": "Dossier de travail, hors présentation",
+    "completion_evidence": [
+      "PROJECT_STATE.md"
+    ],
+    "remaining_work": "Attendre la prochaine consigne avant production du deck final ou action opérationnelle.",
+    "sprint8_verification": "Couverture documentaire contrôlée ; voir audit du barème et chaîne complète. Ne prouve ni mise en œuvre ni maîtrise individuelle effective."
+  },
+  {
+    "id": "EX33",
+    "required_work": "Inventorier les sources, références et 21 slides",
+    "source_reference": "Sprint 1 ; E1, E11, E20, E21",
+    "source_slides": [
+      1,
+      11,
+      20,
+      21
+    ],
+    "planned_artifact": "Inventaire et manifeste juridique",
+    "planned_response_slides": [],
+    "planned_appendix": "Détails documentaires et registres complets en annexe",
+    "acceptance_criterion": "21 entrées, provenance et lacunes explicites",
+    "completion_evidence": [
+      "sources/inventaire_sources.md",
+      "data/source_inventory.json",
+      "data/source_slide_inventory.json",
+      "data/references_extraites.json",
+      "data/legal_register.json",
+      "sources/juridique/download_manifest.json"
+    ],
+    "status": "Inventaire Sprint1 conservé et sources juridiques ajoutées",
+    "remaining_work": "Maintenir les dates/statuts ; ne pas prétendre les trois PDF DGSSI archivés.",
+    "sprint8_verification": "Couverture documentaire contrôlée ; voir audit du barème et chaîne complète. Ne prouve ni mise en œuvre ni maîtrise individuelle effective."
+  },
+  {
+    "id": "EX34",
+    "required_work": "Écrire la compréhension complète du mandat",
+    "source_reference": "Sprint 1 ; E2, E3, E4, E11, E12, E13, E14, E15, E16, E17, E18, E19, E20, E21",
+    "source_slides": [
+      2,
+      3,
+      4,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "planned_artifact": "Compréhension puis contexte de référence",
+    "planned_response_slides": [
+      3,
+      6,
+      7,
+      22
+    ],
+    "planned_appendix": "Détails documentaires et registres complets en annexe",
+    "acceptance_criterion": "Mandat, contexte, périmètre, acteurs, contraintes, travaux, livrables, format et barème",
+    "completion_evidence": [
+      "analysis/comprehension_projet.md",
+      "analysis/contexte_evaluation.md"
+    ],
+    "status": "Compréhension Sprint1 complétée par le contexte v1",
+    "remaining_work": "Validation organisationnelle proposée, pas effectuée.",
+    "presentation_evidence": {
+      "file": "deliverables/soumission_finale/Kawkab_Assurances_Soumission_Final.pptx",
+      "main_slides": [
+        3,
+        6,
+        7,
+        22
+      ],
+      "notes_and_appendices": "Notes natives sourcées et annexes A01–A62"
+    },
+    "sprint8_verification": "Couverture documentaire contrôlée ; voir audit du barème et chaîne complète. Ne prouve ni mise en œuvre ni maîtrise individuelle effective."
+  },
+  {
+    "id": "EX35",
+    "required_work": "Compléter tous les champs des registres P/I",
+    "source_reference": "Sprint 1 ; E5, E6, E7, E8",
+    "source_slides": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "planned_artifact": "data/audit_evidence.json ; data/incidents.json ; analysis/registre_preuves.md",
+    "planned_response_slides": [
+      7,
+      8
+    ],
+    "planned_appendix": "Détails documentaires et registres complets en annexe",
+    "acceptance_criterion": "20 entrées : observation, source/date, slide, étaye/ne démontre pas, questions ; aucun score",
+    "completion_evidence": [
+      "data/audit_evidence.json",
+      "data/incidents.json",
+      "analysis/registre_preuves.md"
+    ],
+    "status": "Fondation achevée",
+    "remaining_work": "Maintenir la traçabilité ; pas de cotation ni présentation produite au Sprint 1.",
+    "presentation_evidence": {
+      "file": "deliverables/soumission_finale/Kawkab_Assurances_Soumission_Final.pptx",
+      "main_slides": [
+        7,
+        8
+      ],
+      "notes_and_appendices": "Notes natives sourcées et annexes A01–A62"
+    },
+    "sprint8_verification": "Couverture documentaire contrôlée ; voir audit du barème et chaîne complète. Ne prouve ni mise en œuvre ni maîtrise individuelle effective."
+  },
+  {
+    "id": "EX36",
+    "required_work": "Recalculer indépendamment les 12 coûts du catalogue",
+    "source_reference": "Sprint 1 ; E9, E10",
+    "source_slides": [
+      9,
+      10
+    ],
+    "planned_artifact": "analysis/donnees_financieres_catalogue.md ; data/catalogue_reconciliation.json",
+    "planned_response_slides": [
+      16
+    ],
+    "planned_appendix": "Détails documentaires et registres complets en annexe",
+    "acceptance_criterion": "Unités année 1 ; deux voies de somme ; comparaison attendue et budget ; écart investigué",
+    "completion_evidence": [
+      "analysis/donnees_financieres_catalogue.md",
+      "data/catalogue_reconciliation.json"
+    ],
+    "status": "Fondation achevée",
+    "remaining_work": "Maintenir la traçabilité ; pas de cotation ni présentation produite au Sprint 1.",
+    "presentation_evidence": {
+      "file": "deliverables/soumission_finale/Kawkab_Assurances_Soumission_Final.pptx",
+      "main_slides": [
+        16
+      ],
+      "notes_and_appendices": "Notes natives sourcées et annexes A01–A62"
+    },
+    "sprint8_verification": "Couverture documentaire contrôlée ; voir audit du barème et chaîne complète. Ne prouve ni mise en œuvre ni maîtrise individuelle effective."
+  },
+  {
+    "id": "EX37",
+    "source_reference": "Sprint2 ; E2, E3, E13, E18",
+    "source_slides": [
+      2,
+      3,
+      13,
+      18
+    ],
+    "required_work": "Établir contexte, horizon, acteurs et autorités",
+    "planned_artifact": "analysis/contexte_evaluation.md",
+    "planned_response_slides": [
+      3,
+      5,
+      19
+    ],
+    "planned_appendix": "Registre complet et explications techniques en annexe",
+    "acceptance_criterion": "Horizon fixe, arrêté séparé de recherche et lancement ; propriétaires et autorités proposés",
+    "completion_evidence": [
+      "analysis/contexte_evaluation.md"
+    ],
+    "status": "Sprint2 accompli, cadre proposé v1",
+    "remaining_work": "Valider les hypothèses/délégations et appliquer au sprint suivant ; pas de score de scénario au Sprint2.",
+    "presentation_evidence": {
+      "file": "deliverables/soumission_finale/Kawkab_Assurances_Soumission_Final.pptx",
+      "main_slides": [
+        3,
+        5,
+        19
+      ],
+      "notes_and_appendices": "Notes natives sourcées et annexes A01–A62"
+    },
+    "sprint8_verification": "Couverture documentaire contrôlée ; voir audit du barème et chaîne complète. Ne prouve ni mise en œuvre ni maîtrise individuelle effective."
+  },
+  {
+    "id": "EX38",
+    "source_reference": "Sprint2 ; E3, E4, E7, E14",
+    "source_slides": [
+      3,
+      4,
+      7,
+      14
+    ],
+    "required_work": "Mapper services → informations → supports → dépendances et besoins C/I/D",
+    "planned_artifact": "analysis/inventaire_services_actifs.md ; data/service_asset_inventory.json",
+    "planned_response_slides": [
+      6,
+      7
+    ],
+    "planned_appendix": "Registre complet et explications techniques en annexe",
+    "acceptance_criterion": "Métiers et supports séparés ; sources, liens à confirmer, tolérances et besoins justifiés",
+    "completion_evidence": [
+      "analysis/inventaire_services_actifs.md",
+      "data/service_asset_inventory.json"
+    ],
+    "status": "Sprint2 accompli, cadre proposé v1",
+    "remaining_work": "Valider les hypothèses/délégations et appliquer au sprint suivant ; pas de score de scénario au Sprint2.",
+    "presentation_evidence": {
+      "file": "deliverables/soumission_finale/Kawkab_Assurances_Soumission_Final.pptx",
+      "main_slides": [
+        6,
+        7
+      ],
+      "notes_and_appendices": "Notes natives sourcées et annexes A01–A62"
+    },
+    "sprint8_verification": "Couverture documentaire contrôlée ; voir audit du barème et chaîne complète. Ne prouve ni mise en œuvre ni maîtrise individuelle effective."
+  },
+  {
+    "id": "EX39",
+    "source_reference": "Sprint2 ; E11, E13",
+    "source_slides": [
+      11,
+      13
+    ],
+    "required_work": "Vérifier au moins quatre obligations marocaines distinctes et leur statut",
+    "planned_artifact": "analysis/registre_juridique.md ; data/legal_register.json",
+    "planned_response_slides": [
+      4
+    ],
+    "planned_appendix": "Registre complet et explications techniques en annexe",
+    "acceptance_criterion": "Sources officielles, articles, dates, champ, preuves, actions, fonction et incertitude ; branches conditionnelles non comptées",
+    "completion_evidence": [
+      "analysis/registre_juridique.md",
+      "data/legal_register.json"
+    ],
+    "status": "Sprint2 accompli, cadre proposé v1",
+    "remaining_work": "Valider les hypothèses/délégations et appliquer au sprint suivant ; pas de score de scénario au Sprint2.",
+    "presentation_evidence": {
+      "file": "deliverables/soumission_finale/Kawkab_Assurances_Soumission_Final.pptx",
+      "main_slides": [
+        4
+      ],
+      "notes_and_appendices": "Notes natives sourcées et annexes A01–A62"
+    },
+    "sprint8_verification": "Couverture documentaire contrôlée ; voir audit du barème et chaîne complète. Ne prouve ni mise en œuvre ni maîtrise individuelle effective."
+  },
+  {
+    "id": "EX40",
+    "source_reference": "Sprint2 ; E13, E15, E16",
+    "source_slides": [
+      13,
+      15,
+      16
+    ],
+    "required_work": "Fixer critères 1–5 et confiance avant scénarios",
+    "planned_artifact": "analysis/methodologie_criteres.md ; data/scoring_framework.json ; analysis/risk_criteria.py",
+    "planned_response_slides": [
+      5,
+      9,
+      10,
+      13,
+      14
+    ],
+    "planned_appendix": "Registre complet et explications techniques en annexe",
+    "acceptance_criterion": "Bornes et agrégation réutilisables ; trois états ; confiance séparée ; tests abstraits sans cotation Rxx",
+    "completion_evidence": [
+      "analysis/methodologie_criteres.md",
+      "data/scoring_framework.json",
+      "analysis/risk_criteria.py"
+    ],
+    "status": "Sprint2 accompli, cadre proposé v1",
+    "remaining_work": "Valider les hypothèses/délégations et appliquer au sprint suivant ; pas de score de scénario au Sprint2.",
+    "presentation_evidence": {
+      "file": "deliverables/soumission_finale/Kawkab_Assurances_Soumission_Final.pptx",
+      "main_slides": [
+        5,
+        9,
+        10,
+        13,
+        14
+      ],
+      "notes_and_appendices": "Notes natives sourcées et annexes A01–A62"
+    },
+    "sprint8_verification": "Couverture documentaire contrôlée ; voir audit du barème et chaîne complète. Ne prouve ni mise en œuvre ni maîtrise individuelle effective."
+  },
+  {
+    "id": "EX41",
+    "source_reference": "Sprint2 ; E13, E18",
+    "source_slides": [
+      13,
+      18
+    ],
+    "required_work": "Fixer acceptation, conditions, durée, revue et restrictions légales",
+    "planned_artifact": "analysis/cadre_acceptation.md ; data/acceptance_framework.json",
+    "planned_response_slides": [
+      5,
+      19
+    ],
+    "planned_appendix": "Registre complet et explications techniques en annexe",
+    "acceptance_criterion": "Délégations proposées, dates réelles à renseigner, aucune dispense illégale ni acceptation signée fictive",
+    "completion_evidence": [
+      "analysis/cadre_acceptation.md",
+      "data/acceptance_framework.json"
+    ],
+    "status": "Sprint2 accompli, cadre proposé v1",
+    "remaining_work": "Valider les hypothèses/délégations et appliquer au sprint suivant ; pas de score de scénario au Sprint2.",
+    "presentation_evidence": {
+      "file": "deliverables/soumission_finale/Kawkab_Assurances_Soumission_Final.pptx",
+      "main_slides": [
+        5,
+        19
+      ],
+      "notes_and_appendices": "Notes natives sourcées et annexes A01–A62"
+    },
+    "sprint8_verification": "Couverture documentaire contrôlée ; voir audit du barème et chaîne complète. Ne prouve ni mise en œuvre ni maîtrise individuelle effective."
+  },
+  {
+    "id": "EX42",
+    "source_reference": "Sprint3 ; U ; E3, E4, E14",
+    "source_slides": [
+      3,
+      4,
+      14
+    ],
+    "required_work": "Décrire chaînes cause/événement/conséquence, actifs, propriétaire et hypothèses",
+    "planned_artifact": "data/risk_register.json ; analysis/registre_risques.md",
+    "planned_response_slides": [
+      8
+    ],
+    "planned_appendix": "Registres complets, hypothèses, justifications et contrôles en annexes",
+    "acceptance_criterion": "R01–R12, champs complets et frontières distinctes",
+    "completion_evidence": [
+      "data/risk_register.json",
+      "analysis/registre_risques.md"
+    ],
+    "status": "Sprint3 produit ; appréciation proposée, non approuvée",
+    "remaining_work": "Confirmer les hypothèses et preuves listées ; ne pas confondre production et validation métier.",
+    "presentation_evidence": {
+      "file": "deliverables/soumission_finale/Kawkab_Assurances_Soumission_Final.pptx",
+      "main_slides": [
+        8
+      ],
+      "notes_and_appendices": "Notes natives sourcées et annexes A01–A62"
+    },
+    "sprint8_verification": "Couverture documentaire contrôlée ; voir audit du barème et chaîne complète. Ne prouve ni mise en œuvre ni maîtrise individuelle effective."
+  },
+  {
+    "id": "EX43",
+    "source_reference": "Sprint3 ; U ; E5, E6, E7",
+    "source_slides": [
+      5,
+      6,
+      7
+    ],
+    "required_work": "Qualifier couverture, opération, efficacité et limites des contrôles existants",
+    "planned_artifact": "data/existing_controls.json ; analysis/registre_controles_existants.md",
+    "planned_response_slides": [
+      7,
+      10
+    ],
+    "planned_appendix": "Registres complets, hypothèses, justifications et contrôles en annexes",
+    "acceptance_criterion": "Aucune mesure catalogue créditée comme mise en œuvre",
+    "completion_evidence": [
+      "data/existing_controls.json",
+      "analysis/registre_controles_existants.md"
+    ],
+    "status": "Sprint3 produit ; appréciation proposée, non approuvée",
+    "remaining_work": "Confirmer les hypothèses et preuves listées ; ne pas confondre production et validation métier.",
+    "presentation_evidence": {
+      "file": "deliverables/soumission_finale/Kawkab_Assurances_Soumission_Final.pptx",
+      "main_slides": [
+        7,
+        10
+      ],
+      "notes_and_appendices": "Notes natives sourcées et annexes A01–A62"
+    },
+    "sprint8_verification": "Couverture documentaire contrôlée ; voir audit du barème et chaîne complète. Ne prouve ni mise en œuvre ni maîtrise individuelle effective."
+  },
+  {
+    "id": "EX44",
+    "source_reference": "Sprint3 ; U ; E15",
+    "source_slides": [
+      15
+    ],
+    "required_work": "Coter les deux états, justifier séparément V/I/S et tout écart",
+    "planned_artifact": "data/risk_register.json ; data/risk_assumptions.json",
+    "planned_response_slides": [
+      9,
+      10
+    ],
+    "planned_appendix": "Registres complets, hypothèses, justifications et contrôles en annexes",
+    "acceptance_criterion": "Critères v1 figés ; bornes et confiance ; aucune cible",
+    "completion_evidence": [
+      "data/risk_register.json",
+      "data/risk_assumptions.json"
+    ],
+    "status": "Sprint3 produit ; appréciation proposée, non approuvée",
+    "remaining_work": "Confirmer les hypothèses et preuves listées ; ne pas confondre production et validation métier.",
+    "presentation_evidence": {
+      "file": "deliverables/soumission_finale/Kawkab_Assurances_Soumission_Final.pptx",
+      "main_slides": [
+        9,
+        10
+      ],
+      "notes_and_appendices": "Notes natives sourcées et annexes A01–A62"
+    },
+    "sprint8_verification": "Couverture documentaire contrôlée ; voir audit du barème et chaîne complète. Ne prouve ni mise en œuvre ni maîtrise individuelle effective."
+  },
+  {
+    "id": "EX45",
+    "source_reference": "Sprint3 ; U ; E16",
+    "source_slides": [
+      16
+    ],
+    "required_work": "Produire deux matrices, classement ordinal et priorités droit/dépendances",
+    "planned_artifact": "results/risk_matrices.json ; analysis/synthese_appreciation.md",
+    "planned_response_slides": [
+      13,
+      14
+    ],
+    "planned_appendix": "Registres complets, hypothèses, justifications et contrôles en annexes",
+    "acceptance_criterion": "12 placements uniques par état ; ordres de départage explicites",
+    "completion_evidence": [
+      "results/risk_matrices.json",
+      "analysis/synthese_appreciation.md"
+    ],
+    "status": "Sprint3 produit ; appréciation proposée, non approuvée",
+    "remaining_work": "Confirmer les hypothèses et preuves listées ; ne pas confondre production et validation métier.",
+    "presentation_evidence": {
+      "file": "deliverables/soumission_finale/Kawkab_Assurances_Soumission_Final.pptx",
+      "main_slides": [
+        13,
+        14
+      ],
+      "notes_and_appendices": "Notes natives sourcées et annexes A01–A62"
+    },
+    "sprint8_verification": "Couverture documentaire contrôlée ; voir audit du barème et chaîne complète. Ne prouve ni mise en œuvre ni maîtrise individuelle effective."
+  },
+  {
+    "id": "EX46",
+    "source_reference": "Sprint3 ; U ; E9, E15",
+    "source_slides": [
+      9,
+      15
+    ],
+    "required_work": "Sélectionner deux risques majeurs pour quantification future",
+    "planned_artifact": "analysis/selection_quantification.md ; analysis/quantification_financiere.md",
+    "planned_response_slides": [
+      11
+    ],
+    "planned_appendix": "Registres complets, hypothèses, justifications et contrôles en annexes",
+    "acceptance_criterion": "Matérialité, données, limites et rejet des alternatives justifiés",
+    "completion_evidence": [
+      "analysis/selection_quantification.md",
+      "analysis/quantification_financiere.md"
+    ],
+    "status": "Sélection Sprint3 appliquée : R02/R05 modélisés",
+    "remaining_work": "Collecter les données manquantes documentées.",
+    "presentation_evidence": {
+      "file": "deliverables/soumission_finale/Kawkab_Assurances_Soumission_Final.pptx",
+      "main_slides": [
+        11
+      ],
+      "notes_and_appendices": "Notes natives sourcées et annexes A01–A62"
+    },
+    "sprint8_verification": "Couverture documentaire contrôlée ; voir audit du barème et chaîne complète. Ne prouve ni mise en œuvre ni maîtrise individuelle effective."
+  },
+  {
+    "id": "EX47",
+    "source_reference": "Sprint3 ; U",
+    "source_slides": [],
+    "required_work": "Livrer registres lisibles et machine, puis maintenir état et registres",
+    "planned_artifact": "analysis/registre_risques.md ; data/risk_register.json ; PROJECT_STATE.md",
+    "planned_response_slides": [
+      8,
+      9,
+      10,
+      14
+    ],
+    "planned_appendix": "Registres complets, hypothèses, justifications et contrôles en annexes",
+    "acceptance_criterion": "Preuves et limites traçables ; aucun modèle ou deck prématuré",
+    "completion_evidence": [
+      "analysis/registre_risques.md",
+      "data/risk_register.json",
+      "PROJECT_STATE.md"
+    ],
+    "status": "Sprint3 produit ; appréciation proposée, non approuvée",
+    "remaining_work": "Confirmer les hypothèses et preuves listées ; ne pas confondre production et validation métier.",
+    "presentation_evidence": {
+      "file": "deliverables/soumission_finale/Kawkab_Assurances_Soumission_Final.pptx",
+      "main_slides": [
+        8,
+        9,
+        10,
+        14
+      ],
+      "notes_and_appendices": "Notes natives sourcées et annexes A01–A62"
+    },
+    "sprint8_verification": "Couverture documentaire contrôlée ; voir audit du barème et chaîne complète. Ne prouve ni mise en œuvre ni maîtrise individuelle effective."
+  },
+  {
+    "id": "EX48",
+    "source_reference": "Sprint4 ; U ; E9/15",
+    "source_slides": [
+      9,
+      15
+    ],
+    "required_work": "Définir événement, horizon, SLE/ARO/ALE et unités pour deux risques",
+    "planned_artifact": "analysis/quantification_financiere.md ; data/financial_risk_fields.json",
+    "planned_response_slides": [
+      11
+    ],
+    "planned_appendix": "Modèles, hypothèses, résultats et détails des simulations en annexe",
+    "acceptance_criterion": "Calculs exécutés, unités et frontières cohérentes, résultats reproductibles ; aucune prétention de certitude",
+    "completion_evidence": [
+      "analysis/quantification_financiere.md",
+      "data/financial_risk_fields.json"
+    ],
+    "status": "Produit au Sprint4, hypothèses financièresC non validées par Kawkab",
+    "remaining_work": "Confirmer les données ; ne pas convertir des percentiles en limites garanties.",
+    "presentation_evidence": {
+      "file": "deliverables/soumission_finale/Kawkab_Assurances_Soumission_Final.pptx",
+      "main_slides": [
+        11
+      ],
+      "notes_and_appendices": "Notes natives sourcées et annexes A01–A62"
+    },
+    "sprint8_verification": "Couverture documentaire contrôlée ; voir audit du barème et chaîne complète. Ne prouve ni mise en œuvre ni maîtrise individuelle effective."
+  },
+  {
+    "id": "EX49",
+    "source_reference": "Sprint4 ; U ; E9/15",
+    "source_slides": [
+      9,
+      15
+    ],
+    "required_work": "Sourcer les paramètres matériels bas/central/haut, confiance et sensibilité",
+    "planned_artifact": "data/financial_model_inputs.json ; analysis/hypotheses_financieres.md",
+    "planned_response_slides": [
+      11,
+      12
+    ],
+    "planned_appendix": "Modèles, hypothèses, résultats et détails des simulations en annexe",
+    "acceptance_criterion": "Calculs exécutés, unités et frontières cohérentes, résultats reproductibles ; aucune prétention de certitude",
+    "completion_evidence": [
+      "data/financial_model_inputs.json",
+      "analysis/hypotheses_financieres.md"
+    ],
+    "status": "Produit au Sprint4, hypothèses financièresC non validées par Kawkab",
+    "remaining_work": "Confirmer les données ; ne pas convertir des percentiles en limites garanties.",
+    "presentation_evidence": {
+      "file": "deliverables/soumission_finale/Kawkab_Assurances_Soumission_Final.pptx",
+      "main_slides": [
+        11,
+        12
+      ],
+      "notes_and_appendices": "Notes natives sourcées et annexes A01–A62"
+    },
+    "sprint8_verification": "Couverture documentaire contrôlée ; voir audit du barème et chaîne complète. Ne prouve ni mise en œuvre ni maîtrise individuelle effective."
+  },
+  {
+    "id": "EX50",
+    "source_reference": "Sprint4 ; U ; E9/15",
+    "source_slides": [
+      9,
+      15
+    ],
+    "required_work": "Exécuter Monte-Carlo annuel avec distributions, paramètres, dépendances et graines",
+    "planned_artifact": "models/financial_models.py ; results/finance/model_results.json",
+    "planned_response_slides": [
+      12
+    ],
+    "planned_appendix": "Modèles, hypothèses, résultats et détails des simulations en annexe",
+    "acceptance_criterion": "Calculs exécutés, unités et frontières cohérentes, résultats reproductibles ; aucune prétention de certitude",
+    "completion_evidence": [
+      "models/financial_models.py",
+      "results/finance/model_results.json"
+    ],
+    "status": "Produit au Sprint4, hypothèses financièresC non validées par Kawkab",
+    "remaining_work": "Confirmer les données ; ne pas convertir des percentiles en limites garanties.",
+    "presentation_evidence": {
+      "file": "deliverables/soumission_finale/Kawkab_Assurances_Soumission_Final.pptx",
+      "main_slides": [
+        12
+      ],
+      "notes_and_appendices": "Notes natives sourcées et annexes A01–A62"
+    },
+    "sprint8_verification": "Couverture documentaire contrôlée ; voir audit du barème et chaîne complète. Ne prouve ni mise en œuvre ni maîtrise individuelle effective."
+  },
+  {
+    "id": "EX51",
+    "source_reference": "Sprint4 ; U ; E9/15",
+    "source_slides": [
+      9,
+      15
+    ],
+    "required_work": "Restituer distribution, dépassement, sensibilité, percentiles et comparaison ALE",
+    "planned_artifact": "analysis/quantification_financiere.md ; results/finance/charts_manifest.json ; results/finance/sensitivity_ale.json",
+    "planned_response_slides": [
+      11,
+      12
+    ],
+    "planned_appendix": "Modèles, hypothèses, résultats et détails des simulations en annexe",
+    "acceptance_criterion": "Calculs exécutés, unités et frontières cohérentes, résultats reproductibles ; aucune prétention de certitude",
+    "completion_evidence": [
+      "analysis/quantification_financiere.md",
+      "results/finance/charts_manifest.json",
+      "results/finance/sensitivity_ale.json"
+    ],
+    "status": "Produit au Sprint4, hypothèses financièresC non validées par Kawkab",
+    "remaining_work": "Confirmer les données ; ne pas convertir des percentiles en limites garanties.",
+    "presentation_evidence": {
+      "file": "deliverables/soumission_finale/Kawkab_Assurances_Soumission_Final.pptx",
+      "main_slides": [
+        11,
+        12
+      ],
+      "notes_and_appendices": "Notes natives sourcées et annexes A01–A62"
+    },
+    "sprint8_verification": "Couverture documentaire contrôlée ; voir audit du barème et chaîne complète. Ne prouve ni mise en œuvre ni maîtrise individuelle effective."
+  },
+  {
+    "id": "EX52",
+    "source_reference": "Sprint4 ; U ; E9/15",
+    "source_slides": [
+      9,
+      15
+    ],
+    "required_work": "Conserver scripts, dépendances, résultats et preuve de reproduction",
+    "planned_artifact": "models/README.md ; models/requirements-plots.txt ; results/validation_sprint4.md",
+    "planned_response_slides": [
+      11,
+      12
+    ],
+    "planned_appendix": "Modèles, hypothèses, résultats et détails des simulations en annexe",
+    "acceptance_criterion": "Calculs exécutés, unités et frontières cohérentes, résultats reproductibles ; aucune prétention de certitude",
+    "completion_evidence": [
+      "models/README.md",
+      "models/requirements-plots.txt",
+      "results/validation_sprint4.md"
+    ],
+    "status": "Produit au Sprint4, hypothèses financièresC non validées par Kawkab",
+    "remaining_work": "Confirmer les données ; ne pas convertir des percentiles en limites garanties.",
+    "presentation_evidence": {
+      "file": "deliverables/soumission_finale/Kawkab_Assurances_Soumission_Final.pptx",
+      "main_slides": [
+        11,
+        12
+      ],
+      "notes_and_appendices": "Notes natives sourcées et annexes A01–A62"
+    },
+    "sprint8_verification": "Couverture documentaire contrôlée ; voir audit du barème et chaîne complète. Ne prouve ni mise en œuvre ni maîtrise individuelle effective."
+  },
+  {
+    "id": "EX53",
+    "source_reference": "Sprint5 ; U ; E10/16/17/18",
+    "source_slides": [
+      10,
+      16,
+      17,
+      18
+    ],
+    "required_work": "Évaluer acceptabilité, traitement, escalade et ordre de priorité",
+    "planned_artifact": "analysis/evaluation_risques.md ; data/risk_evaluation.json",
+    "planned_response_slides": [
+      13,
+      14,
+      19
+    ],
+    "planned_appendix": "Évaluation, budget, options, justifications et registres complets",
+    "acceptance_criterion": "Produits traçables et chiffrés sans invention de coûts/efficacité ; cibles conditionnelles et obligations conservées",
+    "completion_evidence": [
+      "analysis/evaluation_risques.md",
+      "data/risk_evaluation.json"
+    ],
+    "status": "Sprint5 produit, proposition non approuvée/non mise en œuvre",
+    "remaining_work": "Valider pièces, moyens et décisions des autorités ; requalifier après tests.",
+    "presentation_evidence": {
+      "file": "deliverables/soumission_finale/Kawkab_Assurances_Soumission_Final.pptx",
+      "main_slides": [
+        13,
+        14,
+        19
+      ],
+      "notes_and_appendices": "Notes natives sourcées et annexes A01–A62"
+    },
+    "sprint8_verification": "Couverture documentaire contrôlée ; voir audit du barème et chaîne complète. Ne prouve ni mise en œuvre ni maîtrise individuelle effective."
+  },
+  {
+    "id": "EX54",
+    "source_reference": "Sprint5 ; U ; E10/16/17/18",
+    "source_slides": [
+      10,
+      16,
+      17,
+      18
+    ],
+    "required_work": "Compléter DP1 et réparer les incohérences avant sélection",
+    "planned_artifact": "data/sprint5_repairs.json ; data/assessment_decision_points.json",
+    "planned_response_slides": [
+      14,
+      22
+    ],
+    "planned_appendix": "Évaluation, budget, options, justifications et registres complets",
+    "acceptance_criterion": "Produits traçables et chiffrés sans invention de coûts/efficacité ; cibles conditionnelles et obligations conservées",
+    "completion_evidence": [
+      "data/sprint5_repairs.json",
+      "data/assessment_decision_points.json"
+    ],
+    "status": "Sprint5 produit, proposition non approuvée/non mise en œuvre",
+    "remaining_work": "Valider pièces, moyens et décisions des autorités ; requalifier après tests.",
+    "presentation_evidence": {
+      "file": "deliverables/soumission_finale/Kawkab_Assurances_Soumission_Final.pptx",
+      "main_slides": [
+        14,
+        22
+      ],
+      "notes_and_appendices": "Notes natives sourcées et annexes A01–A62"
+    },
+    "sprint8_verification": "Couverture documentaire contrôlée ; voir audit du barème et chaîne complète. Ne prouve ni mise en œuvre ni maîtrise individuelle effective."
+  },
+  {
+    "id": "EX55",
+    "source_reference": "Sprint5 ; U ; E10/16/17/18",
+    "source_slides": [
+      10,
+      16,
+      17,
+      18
+    ],
+    "required_work": "Comparer réduction, évitement, partage et rétention par scénario",
+    "planned_artifact": "analysis/portefeuille_traitement.md ; data/treatment_portfolio.json",
+    "planned_response_slides": [
+      15
+    ],
+    "planned_appendix": "Évaluation, budget, options, justifications et registres complets",
+    "acceptance_criterion": "Produits traçables et chiffrés sans invention de coûts/efficacité ; cibles conditionnelles et obligations conservées",
+    "completion_evidence": [
+      "analysis/portefeuille_traitement.md",
+      "data/treatment_portfolio.json"
+    ],
+    "status": "Sprint5 produit, proposition non approuvée/non mise en œuvre",
+    "remaining_work": "Valider pièces, moyens et décisions des autorités ; requalifier après tests.",
+    "presentation_evidence": {
+      "file": "deliverables/soumission_finale/Kawkab_Assurances_Soumission_Final.pptx",
+      "main_slides": [
+        15
+      ],
+      "notes_and_appendices": "Notes natives sourcées et annexes A01–A62"
+    },
+    "sprint8_verification": "Couverture documentaire contrôlée ; voir audit du barème et chaîne complète. Ne prouve ni mise en œuvre ni maîtrise individuelle effective."
+  },
+  {
+    "id": "EX56",
+    "source_reference": "Sprint5 ; U ; E10/16/17/18",
+    "source_slides": [
+      10,
+      16,
+      17,
+      18
+    ],
+    "required_work": "Choisir catalogue, coûts partagés uniques et alternative plausible",
+    "planned_artifact": "data/treatment_budget.json ; analysis/budget_traitement.md",
+    "planned_response_slides": [
+      16
+    ],
+    "planned_appendix": "Évaluation, budget, options, justifications et registres complets",
+    "acceptance_criterion": "Produits traçables et chiffrés sans invention de coûts/efficacité ; cibles conditionnelles et obligations conservées",
+    "completion_evidence": [
+      "data/treatment_budget.json",
+      "analysis/budget_traitement.md"
+    ],
+    "status": "Sprint5 produit, proposition non approuvée/non mise en œuvre",
+    "remaining_work": "Valider pièces, moyens et décisions des autorités ; requalifier après tests.",
+    "presentation_evidence": {
+      "file": "deliverables/soumission_finale/Kawkab_Assurances_Soumission_Final.pptx",
+      "main_slides": [
+        16
+      ],
+      "notes_and_appendices": "Notes natives sourcées et annexes A01–A62"
+    },
+    "sprint8_verification": "Couverture documentaire contrôlée ; voir audit du barème et chaîne complète. Ne prouve ni mise en œuvre ni maîtrise individuelle effective."
+  },
+  {
+    "id": "EX57",
+    "source_reference": "Sprint5 ; U ; E10/16/17/18",
+    "source_slides": [
+      10,
+      16,
+      17,
+      18
+    ],
+    "required_work": "Planifier12 mois avec propriétaires, jalons, coûts, dépendances et tests",
+    "planned_artifact": "data/treatment_roadmap.json ; analysis/feuille_route_12_mois.md",
+    "planned_response_slides": [
+      16
+    ],
+    "planned_appendix": "Évaluation, budget, options, justifications et registres complets",
+    "acceptance_criterion": "Produits traçables et chiffrés sans invention de coûts/efficacité ; cibles conditionnelles et obligations conservées",
+    "completion_evidence": [
+      "data/treatment_roadmap.json",
+      "analysis/feuille_route_12_mois.md"
+    ],
+    "status": "Sprint5 produit, proposition non approuvée/non mise en œuvre",
+    "remaining_work": "Valider pièces, moyens et décisions des autorités ; requalifier après tests.",
+    "presentation_evidence": {
+      "file": "deliverables/soumission_finale/Kawkab_Assurances_Soumission_Final.pptx",
+      "main_slides": [
+        16
+      ],
+      "notes_and_appendices": "Notes natives sourcées et annexes A01–A62"
+    },
+    "sprint8_verification": "Couverture documentaire contrôlée ; voir audit du barème et chaîne complète. Ne prouve ni mise en œuvre ni maîtrise individuelle effective."
+  },
+  {
+    "id": "EX58",
+    "source_reference": "Sprint5 ; U ; E10/16/17/18",
+    "source_slides": [
+      10,
+      16,
+      17,
+      18
+    ],
+    "required_work": "Estimer V/I/S/confiance cibles pourR01–R12 sans résultat présumé",
+    "planned_artifact": "data/target_residual_register.json ; data/target_residual_assumptions.json",
+    "planned_response_slides": [
+      18
+    ],
+    "planned_appendix": "Évaluation, budget, options, justifications et registres complets",
+    "acceptance_criterion": "Produits traçables et chiffrés sans invention de coûts/efficacité ; cibles conditionnelles et obligations conservées",
+    "completion_evidence": [
+      "data/target_residual_register.json",
+      "data/target_residual_assumptions.json"
+    ],
+    "status": "Sprint5 produit, proposition non approuvée/non mise en œuvre",
+    "remaining_work": "Valider pièces, moyens et décisions des autorités ; requalifier après tests.",
+    "presentation_evidence": {
+      "file": "deliverables/soumission_finale/Kawkab_Assurances_Soumission_Final.pptx",
+      "main_slides": [
+        18
+      ],
+      "notes_and_appendices": "Notes natives sourcées et annexes A01–A62"
+    },
+    "sprint8_verification": "Couverture documentaire contrôlée ; voir audit du barème et chaîne complète. Ne prouve ni mise en œuvre ni maîtrise individuelle effective."
+  },
+  {
+    "id": "EX59",
+    "source_reference": "Sprint5 ; U ; E10/16/17/18",
+    "source_slides": [
+      10,
+      16,
+      17,
+      18
+    ],
+    "required_work": "Compléter DP2 et escalader obligations/risques non acceptables",
+    "planned_artifact": "analysis/registre_residuel_cible.md ; analysis/traitement_obligations.md ; data/assessment_decision_points.json",
+    "planned_response_slides": [
+      19,
+      22
+    ],
+    "planned_appendix": "Évaluation, budget, options, justifications et registres complets",
+    "acceptance_criterion": "Produits traçables et chiffrés sans invention de coûts/efficacité ; cibles conditionnelles et obligations conservées",
+    "completion_evidence": [
+      "analysis/registre_residuel_cible.md",
+      "analysis/traitement_obligations.md",
+      "data/assessment_decision_points.json"
+    ],
+    "status": "Sprint5 produit, proposition non approuvée/non mise en œuvre",
+    "remaining_work": "Valider pièces, moyens et décisions des autorités ; requalifier après tests.",
+    "presentation_evidence": {
+      "file": "deliverables/soumission_finale/Kawkab_Assurances_Soumission_Final.pptx",
+      "main_slides": [
+        19,
+        22
+      ],
+      "notes_and_appendices": "Notes natives sourcées et annexes A01–A62"
+    },
+    "sprint8_verification": "Couverture documentaire contrôlée ; voir audit du barème et chaîne complète. Ne prouve ni mise en œuvre ni maîtrise individuelle effective."
+  },
+  {
+    "id": "EX60",
+    "required_work": "Relier PRA au scénario majeur, capacités et financements réels/proposés",
+    "source_reference": "Sprint6 ; U ; E7/18/19",
+    "source_slides": [
+      7,
+      18,
+      19
+    ],
+    "planned_artifact": "analysis/pra_cyber_R02.md ; data/cyber_recovery_plan.json",
+    "planned_response_slides": [
+      17
+    ],
+    "planned_appendix": "PRA, exercices, fiches, règles et sources détaillées",
+    "acceptance_criterion": "Conception complète et cohérente, capacités/autorités inconnues visibles ; aucune exécution/approbation prétendue",
+    "completion_evidence": [
+      "analysis/pra_cyber_R02.md",
+      "data/cyber_recovery_plan.json"
+    ],
+    "status": "Sprint6 conçu et sauvegardé ; non exécuté/non approuvé",
+    "remaining_work": "Valider capacités/mandats/sources, financer les lacunes et exercer avant toute preuve d’efficacité.",
+    "presentation_evidence": {
+      "file": "deliverables/soumission_finale/Kawkab_Assurances_Soumission_Final.pptx",
+      "main_slides": [
+        17
+      ],
+      "notes_and_appendices": "Notes natives sourcées et annexes A01–A62"
+    },
+    "sprint8_verification": "Couverture documentaire contrôlée ; voir audit du barème et chaîne complète. Ne prouve ni mise en œuvre ni maîtrise individuelle effective."
+  },
+  {
+    "id": "EX61",
+    "required_work": "Rapprocher cadence30 min, test12 h/perte1 h, tolérances et objectifs",
+    "source_reference": "Sprint6 ; U ; E7/18/19",
+    "source_slides": [
+      7,
+      18,
+      19
+    ],
+    "planned_artifact": "analysis/objectifs_reprise.md ; data/recovery_service_objectives.json",
+    "planned_response_slides": [
+      17
+    ],
+    "planned_appendix": "PRA, exercices, fiches, règles et sources détaillées",
+    "acceptance_criterion": "Conception complète et cohérente, capacités/autorités inconnues visibles ; aucune exécution/approbation prétendue",
+    "completion_evidence": [
+      "analysis/objectifs_reprise.md",
+      "data/recovery_service_objectives.json"
+    ],
+    "status": "Sprint6 conçu et sauvegardé ; non exécuté/non approuvé",
+    "remaining_work": "Valider capacités/mandats/sources, financer les lacunes et exercer avant toute preuve d’efficacité.",
+    "presentation_evidence": {
+      "file": "deliverables/soumission_finale/Kawkab_Assurances_Soumission_Final.pptx",
+      "main_slides": [
+        17
+      ],
+      "notes_and_appendices": "Notes natives sourcées et annexes A01–A62"
+    },
+    "sprint8_verification": "Couverture documentaire contrôlée ; voir audit du barème et chaîne complète. Ne prouve ni mise en œuvre ni maîtrise individuelle effective."
+  },
+  {
+    "id": "EX62",
+    "required_work": "Définir restauration sûre, identités, copie propre et retour métier contrôlé",
+    "source_reference": "Sprint6 ; U ; E7/18/19",
+    "source_slides": [
+      7,
+      18,
+      19
+    ],
+    "planned_artifact": "data/cyber_recovery_plan.json ; analysis/pra_cyber_R02.md",
+    "planned_response_slides": [
+      17
+    ],
+    "planned_appendix": "PRA, exercices, fiches, règles et sources détaillées",
+    "acceptance_criterion": "Conception complète et cohérente, capacités/autorités inconnues visibles ; aucune exécution/approbation prétendue",
+    "completion_evidence": [
+      "data/cyber_recovery_plan.json",
+      "analysis/pra_cyber_R02.md"
+    ],
+    "status": "Sprint6 conçu et sauvegardé ; non exécuté/non approuvé",
+    "remaining_work": "Valider capacités/mandats/sources, financer les lacunes et exercer avant toute preuve d’efficacité.",
+    "presentation_evidence": {
+      "file": "deliverables/soumission_finale/Kawkab_Assurances_Soumission_Final.pptx",
+      "main_slides": [
+        17
+      ],
+      "notes_and_appendices": "Notes natives sourcées et annexes A01–A62"
+    },
+    "sprint8_verification": "Couverture documentaire contrôlée ; voir audit du barème et chaîne complète. Ne prouve ni mise en œuvre ni maîtrise individuelle effective."
+  },
+  {
+    "id": "EX63",
+    "required_work": "Concevoir tests/restauration et crise avec mesures, échecs et rejeu",
+    "source_reference": "Sprint6 ; U ; E7/18/19",
+    "source_slides": [
+      7,
+      18,
+      19
+    ],
+    "planned_artifact": "analysis/exercice_restauration_crise.md ; data/recovery_exercise_plan.json",
+    "planned_response_slides": [
+      17,
+      21
+    ],
+    "planned_appendix": "PRA, exercices, fiches, règles et sources détaillées",
+    "acceptance_criterion": "Conception complète et cohérente, capacités/autorités inconnues visibles ; aucune exécution/approbation prétendue",
+    "completion_evidence": [
+      "analysis/exercice_restauration_crise.md",
+      "data/recovery_exercise_plan.json"
+    ],
+    "status": "Sprint6 conçu et sauvegardé ; non exécuté/non approuvé",
+    "remaining_work": "Valider capacités/mandats/sources, financer les lacunes et exercer avant toute preuve d’efficacité.",
+    "presentation_evidence": {
+      "file": "deliverables/soumission_finale/Kawkab_Assurances_Soumission_Final.pptx",
+      "main_slides": [
+        17,
+        21
+      ],
+      "notes_and_appendices": "Notes natives sourcées et annexes A01–A62"
+    },
+    "sprint8_verification": "Couverture documentaire contrôlée ; voir audit du barème et chaîne complète. Ne prouve ni mise en œuvre ni maîtrise individuelle effective."
+  },
+  {
+    "id": "EX64",
+    "required_work": "Proposer acceptation/décision pour chacun des12 risques, dates et escalades",
+    "source_reference": "Sprint6 ; U ; E7/18/19",
+    "source_slides": [
+      7,
+      18,
+      19
+    ],
+    "planned_artifact": "data/proposed_acceptance_records.json ; analysis/acceptations_proposees.md",
+    "planned_response_slides": [
+      19
+    ],
+    "planned_appendix": "PRA, exercices, fiches, règles et sources détaillées",
+    "acceptance_criterion": "Conception complète et cohérente, capacités/autorités inconnues visibles ; aucune exécution/approbation prétendue",
+    "completion_evidence": [
+      "data/proposed_acceptance_records.json",
+      "analysis/acceptations_proposees.md"
+    ],
+    "status": "Sprint6 conçu et sauvegardé ; non exécuté/non approuvé",
+    "remaining_work": "Valider capacités/mandats/sources, financer les lacunes et exercer avant toute preuve d’efficacité.",
+    "presentation_evidence": {
+      "file": "deliverables/soumission_finale/Kawkab_Assurances_Soumission_Final.pptx",
+      "main_slides": [
+        19
+      ],
+      "notes_and_appendices": "Notes natives sourcées et annexes A01–A62"
+    },
+    "sprint8_verification": "Couverture documentaire contrôlée ; voir audit du barème et chaîne complète. Ne prouve ni mise en œuvre ni maîtrise individuelle effective."
+  },
+  {
+    "id": "EX65",
+    "required_work": "Distinguer escalade, consultation et notifications légales sourcées",
+    "source_reference": "Sprint6 ; U ; E7/18/19",
+    "source_slides": [
+      7,
+      18,
+      19
+    ],
+    "planned_artifact": "data/communication_consultation_plan.json ; data/notification_legal_register.json",
+    "planned_response_slides": [
+      20
+    ],
+    "planned_appendix": "PRA, exercices, fiches, règles et sources détaillées",
+    "acceptance_criterion": "Conception complète et cohérente, capacités/autorités inconnues visibles ; aucune exécution/approbation prétendue",
+    "completion_evidence": [
+      "data/communication_consultation_plan.json",
+      "data/notification_legal_register.json"
+    ],
+    "status": "Sprint6 conçu et sauvegardé ; non exécuté/non approuvé",
+    "remaining_work": "Valider capacités/mandats/sources, financer les lacunes et exercer avant toute preuve d’efficacité.",
+    "presentation_evidence": {
+      "file": "deliverables/soumission_finale/Kawkab_Assurances_Soumission_Final.pptx",
+      "main_slides": [
+        20
+      ],
+      "notes_and_appendices": "Notes natives sourcées et annexes A01–A62"
+    },
+    "sprint8_verification": "Couverture documentaire contrôlée ; voir audit du barème et chaîne complète. Ne prouve ni mise en œuvre ni maîtrise individuelle effective."
+  },
+  {
+    "id": "EX66",
+    "required_work": "KRI compacts avec formule, source, propriétaire, seuils et réponse",
+    "source_reference": "Sprint6 ; U ; E7/18/19",
+    "source_slides": [
+      7,
+      18,
+      19
+    ],
+    "planned_artifact": "data/kri_register.json ; analysis/kri_surveillance.md",
+    "planned_response_slides": [
+      21
+    ],
+    "planned_appendix": "PRA, exercices, fiches, règles et sources détaillées",
+    "acceptance_criterion": "Conception complète et cohérente, capacités/autorités inconnues visibles ; aucune exécution/approbation prétendue",
+    "completion_evidence": [
+      "data/kri_register.json",
+      "analysis/kri_surveillance.md"
+    ],
+    "status": "Sprint6 conçu et sauvegardé ; non exécuté/non approuvé",
+    "remaining_work": "Valider capacités/mandats/sources, financer les lacunes et exercer avant toute preuve d’efficacité.",
+    "presentation_evidence": {
+      "file": "deliverables/soumission_finale/Kawkab_Assurances_Soumission_Final.pptx",
+      "main_slides": [
+        21
+      ],
+      "notes_and_appendices": "Notes natives sourcées et annexes A01–A62"
+    },
+    "sprint8_verification": "Couverture documentaire contrôlée ; voir audit du barème et chaîne complète. Ne prouve ni mise en œuvre ni maîtrise individuelle effective."
+  },
+  {
+    "id": "EX67",
+    "required_work": "Périodicités et déclencheurs de revue du dispositif",
+    "source_reference": "Sprint6 ; U ; E7/18/19",
+    "source_slides": [
+      7,
+      18,
+      19
+    ],
+    "planned_artifact": "data/review_monitoring_framework.json ; analysis/revues_declencheurs.md",
+    "planned_response_slides": [
+      21,
+      22
+    ],
+    "planned_appendix": "PRA, exercices, fiches, règles et sources détaillées",
+    "acceptance_criterion": "Conception complète et cohérente, capacités/autorités inconnues visibles ; aucune exécution/approbation prétendue",
+    "completion_evidence": [
+      "data/review_monitoring_framework.json",
+      "analysis/revues_declencheurs.md"
+    ],
+    "status": "Sprint6 conçu et sauvegardé ; non exécuté/non approuvé",
+    "remaining_work": "Valider capacités/mandats/sources, financer les lacunes et exercer avant toute preuve d’efficacité.",
+    "presentation_evidence": {
+      "file": "deliverables/soumission_finale/Kawkab_Assurances_Soumission_Final.pptx",
+      "main_slides": [
+        21,
+        22
+      ],
+      "notes_and_appendices": "Notes natives sourcées et annexes A01–A62"
+    },
+    "sprint8_verification": "Couverture documentaire contrôlée ; voir audit du barème et chaîne complète. Ne prouve ni mise en œuvre ni maîtrise individuelle effective."
+  },
+  {
+    "id": "EX68",
+    "required_work": "Réconcilier et figer les résultats courants",
+    "source_reference": "Demande utilisateur Sprint 7",
+    "source_slides": [],
+    "planned_artifact": "analysis/reconciliation_sprint7.md ; slides/frozen_results.json",
+    "planned_response_slides": [],
+    "planned_appendix": "A01–A62 selon sujet",
+    "acceptance_criterion": "Support réel, cohérent, traçable et inspecté",
+    "completion_evidence": [
+      "analysis/reconciliation_sprint7.md",
+      "slides/frozen_results.json"
+    ],
+    "status": "Réalisé et vérifié Sprint 7",
+    "remaining_work": "Les décisions opérationnelles, ressources et validations métier restent à l’entreprise.",
+    "sprint8_verification": "Couverture documentaire contrôlée ; voir audit du barème et chaîne complète. Ne prouve ni mise en œuvre ni maîtrise individuelle effective."
+  },
+  {
+    "id": "EX69",
+    "required_work": "Créer le vrai support avec 22 diapositives principales et annexes",
+    "source_reference": "Demande utilisateur Sprint 7",
+    "source_slides": [],
+    "planned_artifact": "deliverables/Kawkab_Assurances_Comite_Risques_Final.pptx",
+    "planned_response_slides": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+    ],
+    "planned_appendix": "A01–A62 selon sujet",
+    "acceptance_criterion": "Support réel, cohérent, traçable et inspecté",
+    "completion_evidence": [
+      "deliverables/Kawkab_Assurances_Comite_Risques_Final.pptx"
+    ],
+    "status": "Réalisé et vérifié Sprint 7",
+    "remaining_work": "Les décisions opérationnelles, ressources et validations métier restent à l’entreprise.",
+    "sprint8_verification": "Couverture documentaire contrôlée ; voir audit du barème et chaîne complète. Ne prouve ni mise en œuvre ni maîtrise individuelle effective."
+  },
+  {
+    "id": "EX70",
+    "required_work": "Appliquer un système visuel et conserver des objets éditables",
+    "source_reference": "Demande utilisateur Sprint 7",
+    "source_slides": [],
+    "planned_artifact": "slides/build/editability_check.json ; slides/build/chart_audit.json",
+    "planned_response_slides": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+    ],
+    "planned_appendix": "A01–A62 selon sujet",
+    "acceptance_criterion": "Support réel, cohérent, traçable et inspecté",
+    "completion_evidence": [
+      "slides/build/editability_check.json",
+      "slides/build/chart_audit.json"
+    ],
+    "status": "Réalisé et vérifié Sprint 7",
+    "remaining_work": "Les décisions opérationnelles, ressources et validations métier restent à l’entreprise.",
+    "sprint8_verification": "Couverture documentaire contrôlée ; voir audit du barème et chaîne complète. Ne prouve ni mise en œuvre ni maîtrise individuelle effective."
+  },
+  {
+    "id": "EX71",
+    "required_work": "Rédiger des notes françaises substantielles et sourcées",
+    "source_reference": "Demande utilisateur Sprint 7",
+    "source_slides": [],
+    "planned_artifact": "slides/deck_content.json ; deliverables/Kawkab_Assurances_Comite_Risques_Final.pptx",
+    "planned_response_slides": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+    ],
+    "planned_appendix": "A01–A62 selon sujet",
+    "acceptance_criterion": "Support réel, cohérent, traçable et inspecté",
+    "completion_evidence": [
+      "slides/deck_content.json",
+      "deliverables/Kawkab_Assurances_Comite_Risques_Final.pptx"
+    ],
+    "status": "Réalisé et vérifié Sprint 7",
+    "remaining_work": "Les décisions opérationnelles, ressources et validations métier restent à l’entreprise.",
+    "sprint8_verification": "Couverture documentaire contrôlée ; voir audit du barème et chaîne complète. Ne prouve ni mise en œuvre ni maîtrise individuelle effective."
+  },
+  {
+    "id": "EX72",
+    "required_work": "Répartir quatre voix, 20 minutes, puis préparer 10 minutes de questions",
+    "source_reference": "Demande utilisateur Sprint 7",
+    "source_slides": [],
+    "planned_artifact": "deliverables/Preparation_orale_Kawkab.md",
+    "planned_response_slides": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+    ],
+    "planned_appendix": "A01–A62 selon sujet",
+    "acceptance_criterion": "Support réel, cohérent, traçable et inspecté",
+    "completion_evidence": [
+      "deliverables/Preparation_orale_Kawkab.md"
+    ],
+    "status": "Réalisé et vérifié Sprint 7",
+    "remaining_work": "Les décisions opérationnelles, ressources et validations métier restent à l’entreprise.",
+    "sprint8_verification": "Couverture documentaire contrôlée ; voir audit du barème et chaîne complète. Ne prouve ni mise en œuvre ni maîtrise individuelle effective."
+  },
+  {
+    "id": "EX73",
+    "required_work": "Relier chaque affirmation juridique/cas aux preuves précises",
+    "source_reference": "Demande utilisateur Sprint 7",
+    "source_slides": [],
+    "planned_artifact": "deliverables/Kawkab_Assurances_Comite_Risques_Final.pptx ; data/legal_register.json",
+    "planned_response_slides": [
+      4,
+      7,
+      20
+    ],
+    "planned_appendix": "A01–A62 selon sujet",
+    "acceptance_criterion": "Support réel, cohérent, traçable et inspecté",
+    "completion_evidence": [
+      "deliverables/Kawkab_Assurances_Comite_Risques_Final.pptx",
+      "data/legal_register.json"
+    ],
+    "status": "Réalisé et vérifié Sprint 7",
+    "remaining_work": "Les décisions opérationnelles, ressources et validations métier restent à l’entreprise.",
+    "sprint8_verification": "Couverture documentaire contrôlée ; voir audit du barème et chaîne complète. Ne prouve ni mise en œuvre ni maîtrise individuelle effective."
+  },
+  {
+    "id": "EX74",
+    "required_work": "Ouvrir, rendre et inspecter le fichier final sauvegardé",
+    "source_reference": "Demande utilisateur Sprint 7",
+    "source_slides": [],
+    "planned_artifact": "results/sprint7_visual_review.json ; results/validation_sprint7.md",
+    "planned_response_slides": [],
+    "planned_appendix": "A01–A62 selon sujet",
+    "acceptance_criterion": "Support réel, cohérent, traçable et inspecté",
+    "completion_evidence": [
+      "results/sprint7_visual_review.json",
+      "results/validation_sprint7.md"
+    ],
+    "status": "Réalisé et vérifié Sprint 7",
+    "remaining_work": "Les décisions opérationnelles, ressources et validations métier restent à l’entreprise.",
+    "sprint8_verification": "Couverture documentaire contrôlée ; voir audit du barème et chaîne complète. Ne prouve ni mise en œuvre ni maîtrise individuelle effective."
+  },
+  {
+    "id": "EX75",
+    "required_work": "Finaliser README, étapes de reproduction et état du projet",
+    "source_reference": "Demande utilisateur Sprint 7",
+    "source_slides": [],
+    "planned_artifact": "README.md ; PROJECT_STATE.md",
+    "planned_response_slides": [],
+    "planned_appendix": "A01–A62 selon sujet",
+    "acceptance_criterion": "Support réel, cohérent, traçable et inspecté",
+    "completion_evidence": [
+      "README.md",
+      "PROJECT_STATE.md"
+    ],
+    "status": "Réalisé et vérifié Sprint 7",
+    "remaining_work": "Les décisions opérationnelles, ressources et validations métier restent à l’entreprise.",
+    "sprint8_verification": "Couverture documentaire contrôlée ; voir audit du barème et chaîne complète. Ne prouve ni mise en œuvre ni maîtrise individuelle effective."
+  },
+  {
+    "id": "EX76",
+    "required_work": "Auditer les huit critères du barème sans prédire de note",
+    "source_reference": "Demande utilisateur Sprint 8",
+    "source_slides": [],
+    "planned_response_slides": [],
+    "planned_artifact": "deliverables/soumission_finale/Audit_et_validation_Sprint8.md",
+    "planned_appendix": "Annexes et dossier de validation",
+    "acceptance_criterion": "Preuves réelles et limites explicites",
+    "completion_evidence": [
+      "deliverables/soumission_finale/Audit_et_validation_Sprint8.md"
+    ],
+    "status": "Réalisé ; vérification documentaire et numérique, réserves matérielles explicites",
+    "remaining_work": "Décisions et capacités réelles à établir par l’entreprise ; pas un travail de production du dossier restant."
+  },
+  {
+    "id": "EX77",
+    "required_work": "Vérifier douze chaînes complètes jusqu’au KRI",
+    "source_reference": "Demande utilisateur Sprint 8",
+    "source_slides": [],
+    "planned_response_slides": [],
+    "planned_artifact": "results/sprint8/traceability_chain.json ; results/sprint8/numerical_traceability_audit.json",
+    "planned_appendix": "Annexes et dossier de validation",
+    "acceptance_criterion": "Preuves réelles et limites explicites",
+    "completion_evidence": [
+      "results/sprint8/traceability_chain.json",
+      "results/sprint8/numerical_traceability_audit.json"
+    ],
+    "status": "Réalisé ; vérification documentaire et numérique, réserves matérielles explicites",
+    "remaining_work": "Décisions et capacités réelles à établir par l’entreprise ; pas un travail de production du dossier restant."
+  },
+  {
+    "id": "EX78",
+    "required_work": "Reproduire finance et Monte Carlo, recalculer budget et percentiles",
+    "source_reference": "Demande utilisateur Sprint 8",
+    "source_slides": [],
+    "planned_response_slides": [],
+    "planned_artifact": "results/sprint8/reproduction_check.json ; analysis/audit_sprint8.py",
+    "planned_appendix": "Annexes et dossier de validation",
+    "acceptance_criterion": "Preuves réelles et limites explicites",
+    "completion_evidence": [
+      "results/sprint8/reproduction_check.json",
+      "analysis/audit_sprint8.py"
+    ],
+    "status": "Réalisé ; vérification documentaire et numérique, réserves matérielles explicites",
+    "remaining_work": "Décisions et capacités réelles à établir par l’entreprise ; pas un travail de production du dossier restant."
+  },
+  {
+    "id": "EX79",
+    "required_work": "Rouvrir les sources légales et consigner champ, dates et réserves",
+    "source_reference": "Demande utilisateur Sprint 8",
+    "source_slides": [],
+    "planned_response_slides": [],
+    "planned_artifact": "analysis/revue_juridique_sprint8.md ; results/sprint8/legal_verification.json",
+    "planned_appendix": "Annexes et dossier de validation",
+    "acceptance_criterion": "Preuves réelles et limites explicites",
+    "completion_evidence": [
+      "analysis/revue_juridique_sprint8.md",
+      "results/sprint8/legal_verification.json"
+    ],
+    "status": "Réalisé ; vérification documentaire et numérique, réserves matérielles explicites",
+    "remaining_work": "Décisions et capacités réelles à établir par l’entreprise ; pas un travail de production du dossier restant."
+  },
+  {
+    "id": "EX80",
+    "required_work": "Examiner scénarios, preuves, dépendances, reprise et acceptation",
+    "source_reference": "Demande utilisateur Sprint 8",
+    "source_slides": [],
+    "planned_response_slides": [],
+    "planned_artifact": "deliverables/soumission_finale/Audit_et_validation_Sprint8.md ; data/cyber_recovery_plan.json",
+    "planned_appendix": "Annexes et dossier de validation",
+    "acceptance_criterion": "Preuves réelles et limites explicites",
+    "completion_evidence": [
+      "deliverables/soumission_finale/Audit_et_validation_Sprint8.md",
+      "data/cyber_recovery_plan.json"
+    ],
+    "status": "Réalisé ; vérification documentaire et numérique, réserves matérielles explicites",
+    "remaining_work": "Décisions et capacités réelles à établir par l’entreprise ; pas un travail de production du dossier restant."
+  },
+  {
+    "id": "EX81",
+    "required_work": "Rendre et lire chaque diapositive, réparer et revérifier",
+    "source_reference": "Demande utilisateur Sprint 8",
+    "source_slides": [],
+    "planned_response_slides": [],
+    "planned_artifact": "results/sprint8/visual_review.json ; results/validation_sprint8.json ; deliverables/soumission_finale/Kawkab_Assurances_Soumission_Final.pptx",
+    "planned_appendix": "Annexes et dossier de validation",
+    "acceptance_criterion": "Preuves réelles et limites explicites",
+    "completion_evidence": [
+      "results/sprint8/visual_review.json",
+      "results/validation_sprint8.json",
+      "deliverables/soumission_finale/Kawkab_Assurances_Soumission_Final.pptx"
+    ],
+    "status": "Réalisé ; vérification documentaire et numérique, réserves matérielles explicites",
+    "remaining_work": "Décisions et capacités réelles à établir par l’entreprise ; pas un travail de production du dossier restant."
+  },
+  {
+    "id": "EX82",
+    "required_work": "Vérifier quatre voix, vingt minutes et contre-examen",
+    "source_reference": "Demande utilisateur Sprint 8",
+    "source_slides": [],
+    "planned_response_slides": [],
+    "planned_artifact": "deliverables/soumission_finale/Preparation_orale_et_QA.md",
+    "planned_appendix": "Annexes et dossier de validation",
+    "acceptance_criterion": "Preuves réelles et limites explicites",
+    "completion_evidence": [
+      "deliverables/soumission_finale/Preparation_orale_et_QA.md"
+    ],
+    "status": "Réalisé ; vérification documentaire et numérique, réserves matérielles explicites",
+    "remaining_work": "Décisions et capacités réelles à établir par l’entreprise ; pas un travail de production du dossier restant."
+  },
+  {
+    "id": "EX83",
+    "required_work": "Livrer le paquet complet et clôturer le suivi",
+    "source_reference": "Demande utilisateur Sprint 8",
+    "source_slides": [],
+    "planned_response_slides": [],
+    "planned_artifact": "README.md ; PROJECT_STATE.md ; deliverables/Kawkab_Dossier_Complet_Sprint8.zip",
+    "planned_appendix": "Annexes et dossier de validation",
+    "acceptance_criterion": "Preuves réelles et limites explicites",
+    "completion_evidence": [
+      "README.md",
+      "PROJECT_STATE.md",
+      "deliverables/Kawkab_Dossier_Complet_Sprint8.zip"
+    ],
+    "status": "Réalisé ; vérification documentaire et numérique, réserves matérielles explicites",
+    "remaining_work": "Décisions et capacités réelles à établir par l’entreprise ; pas un travail de production du dossier restant."
+  }
+]

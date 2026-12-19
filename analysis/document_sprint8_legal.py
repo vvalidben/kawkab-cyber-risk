@@ -1,0 +1,46 @@
+"""Journal des lectures effectivement réalisées le 19 décembre 2026."""
+from pathlib import Path
+import json
+ROOT=Path(__file__).resolve().parents[1]
+legal=json.loads((ROOT/'data/legal_register.json').read_text(encoding='utf-8'))
+downloads=json.loads((ROOT/'sources/sprint8/download_manifest.json').read_text(encoding='utf-8'))
+details={
+'SJ01':('Art.12,14–15,21–23,43–44,67 ; pp.10–15,23,29 PDF','Dahir 18/02/2009, BO5714 du 05/03/2009 ; ancien régime transitoire art.67, pas délai nouveau en 2026.','Loi contraignante ; qualification du traitement, régime santé et voie de transfert à établir. Aucun délai général de violation à 72 h identifié dans ce texte seul.'),
+'SJ02':('Art.239-2, pp.53–54 PDF','Compilation officielle : couverture citant 2024, datation interne 24/05/2020 ; exhaustivité à novembre 2026 non certifiée.','Contrôle interne, audit et gouvernance applicables à l’assureur ; conformité réelle non constatée.'),
+'SJ03':('Art.93, p.46 PDF, page imprimée 45, rendu inspecté','Copie incluant AS/01/23 du 15/03/2023, BO7208 du 29/06/2023 ; date d’effet propre à art.93 non reconstituée.','Manuel des procédures ; ancien lien bloqué par écran de vérification remplacé par PDF officiel. Consolidation exhaustive 2026 non certifiée.'),
+'SJ04':('Art.1,3–10,12–18,20,22 ; six pages lues visuellement','Signée 20/12/2023 ; art.22 : effet au 01/01/2024.','Instruction sectorielle contraignante pour assureur art.1 ; art.10 audit externe triennal, substitution interne seulement avec accord de l’Autorité, rapport 15 jours après validation Conseil ; art.16 test au moins annuel ; art.17 pas délai numérique universel.'),
+'SJ05':('Art.1–2,8–11,14–17,26–27,29–30,32–33,50 dernier alinéa,53','Art.53 : publication et textes nécessaires. Décret 2-21-406, BO arabe7011 du 09/08/2021, français7028 du 07/10/2021.','Champ public/IIV et branches opérateurs distincts. Notifications selon rôle. Statut Kawkab et directives individuelles non prouvés ; pas application universelle aux assureurs.'),
+'SJ06':('Art.1–2,4,17–19 du PDF officiel','Décret 22/10/2024 ; BO arabe7352 du 14/11/2024, français7380 du 20/02/2025 ; art.19 effet lié à arrêté art.4 publié le 21/08/2025.','Cloud sensible des entités/IIV visées seulement. Art.17 voie transitoire documentée si offre qualifiée similaire indisponible ; art.18 24 mois pour recours existants visés, pas dispense générale de 05-20.'),
+'SJ07':('Arrêté 3-17-25 art.1–2 ; BO français p.2343, arabe p.6593','Arrêté 01/08/2025 ; éditions arabe et française BO7432 du 21/08/2025 confirmées. Transition art.18 décret : repère conditionnel 21/08/2027.','Date générale vérifiée ; classification des SI/données, champ et date du recours Kawkab non établis. La liste actuelle des prestataires ne reconstitue pas celle de l’arrêté du cas.'),
+'SJ08':('Page officielle DGSSI, champ et présentation circulaire 2/2023 du 12/01/2023','Page mentionnant six mois pour fixer un calendrier de réalisation, pas conformité intégrale sous six mois.','Référentiel dans champ public/IIV ; aucune mesure technique numérotée ni date Kawkab inventée. PDF scanné de la circulaire ouvert mais non relu visuellement au Sprint 8 : contrôle limité à la page officielle et aux affirmations de champ.'),
+'SJ09':('Orientations SBR pilier2, présentation et statut du document officiel, 62 pages disponibles','URL officielle publiée dans répertoire 2026-02 ; ce chemin ne prouve pas une date d’effet légale.','Orientations, pas obligation autonome ajoutée au décompte J. Aucun acte rendant ce document opposable identifié dans la recherche ciblée ; pas conclusion générale d’absence de toute obligation SBR.'),
+'SJ10':('Page « notifier un traitement » et formulaire F118, pp.1–5, art.43–44 en couverture','Procédure et formulaire actuels relus ; date du chemin URL non utilisée comme date d’effet juridique.','Aide procédurale, ne remplace pas art.43–44. Pays, destinataire, finalités et voie de transfert doivent être établis ; pas autorisation uniforme présumée.'),
+'SJ11':('Loi 64-12, art.2–3 et19 dans recueil officiel','Texte institutionnel et amendements de la compilation, pas source d’une nouvelle date de conformité cyber Kawkab.','Base des compétences et actes ACAPS ; pas obligation cyber autonome ajoutée à J01–J12.')}
+rows=[]
+for s in legal['sources']:
+    provisions,dates,reserve=details[s['id']]
+    files=[d for d in downloads if d['id'].split('_')[0]==s['id'] and d.get('path')]
+    rows.append({'id':s['id'],'official_url':s['url'],'review_date':'2026-12-19','status':'VERIFIE_CIBLE_AVEC_RESERVES','method':'Lecture texte officiel via outil web ; PDF local également exploité quand disponible. SJ04 : six rendus locaux affichés et lus. SJ03 : page46 rendue et lue.','provisions_read':provisions,'effective_date_review':dates,'applicability_and_limits':reserve,'local_copies':files})
+extra=next(s for s in legal['sources'] if s['id']=='SJ05')['sprint8_effective_date_evidence']
+rows.append({'id':'SJ12','official_url':extra['source'],'review_date':'2026-12-19','status':'VERIFIE_CIBLE_AVEC_RESERVES','method':'PDF officiel du ministère de la Justice, texte via outil web.','provisions_read':'Décret 2-21-406 : annexe secteurs et autorités de coordination ; assurances et prévoyance sociale / ACAPS.','effective_date_review':extra['arabic_publication']+' ; '+extra['french_publication'],'applicability_and_limits':'Inscription sectorielle ne prouve pas désignation individuelle IIV ; art.16 loi05-20 reste déterminant.'})
+report={'date':'2026-12-19','global_status':'VERIFICATION_CIBLEE_REALISEE_AVEC_RESERVES','compliance_certified':False,'kawkab_IIV_status_verified':False,'exhaustive_2026_consolidation_certified':False,'sources':rows,'additional_official_links':[next(s for s in legal['sources'] if s['id']=='SJ07')['sprint8_publication_evidence']['arabic_url'],'https://www.cndp.ma/wp-content/uploads/2025/09/CNDP-Transfert-Etranger-F118.pdf'],'archive_limit':'Des téléchargements directs DGSSI ont échoué sur la chaîne TLS locale ; contenu relu via outil web, sans désactiver TLS. Le manifeste conserve les échecs. Téléchargement et lecture sont deux statuts différents.'}
+(ROOT/'results/sprint8/legal_verification.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+md=['# Revue juridique ciblée Sprint 8','', '**Textes cités relus avec réserves ; conformité de Kawkab non certifiée.** Recherche du 19 décembre 2026, faits arrêtés au 30 novembre 2026. Les dates futures ne sont pas appliquées rétroactivement.','', '| Source officielle | Dispositions relues | Effet et champ / limites |','|---|---|---|']
+for r in rows:md.append('| ['+r['id']+']('+r['official_url']+') | '+r['provisions_read']+' | '+r['effective_date_review']+' '+r['applicability_and_limits']+' |')
+md+=['','## Portée et preuve de lecture','',report['archive_limit'],'','L’instruction ACAPS a été relue sur les six images rendues du PDF officiel téléchargé au Sprint 8. L’article93 a été confirmé sur la page46 PDF, portant le numéro imprimé45. La page officielle DNSSI suffit aux seules affirmations de champ retenues ; les contrôles techniques de son PDF scanné ne sont pas marqués vérifiés.','', 'Publication générale arabe de l’arrêté cloud : ['+report['additional_official_links'][0]+']('+report['additional_official_links'][0]+'). Formulaire CNDP : [F118]('+report['additional_official_links'][1]+').','', 'Les douze obligations retenues restent sourcées individuellement dans le registre et les notes des annexes A25–A30. Les branches JC01–JC04 et NL02–NL05 gardent leurs conditions. Les contrats, notifications individuelles, délégations, récépissés et autorisations manquent ; aucune absence de pièce n’est transformée en infraction établie.']
+(ROOT/'analysis/revue_juridique_sprint8.md').write_text('\n'.join(md)+'\n',encoding='utf-8')
+current=['# Registre juridique courant — Sprint 8','', 'Relecture du 19 décembre 2026, faits arrêtés au 30 novembre 2026. Douze obligations retenues, sans constat automatique de manquement. La revue ciblée ne certifie ni consolidation exhaustive 2026 ni conformité de Kawkab. L’ancien registre est conservé dans results/historique/avant_sprint8/.','', '## Obligations et sources précises','']
+for j in legal['retained_obligations']:
+    current += ['### '+j['id']+' — '+j.get('topic',j.get('requirement','Obligation')),'',j['exact_provision']+' — [Texte officiel]('+j['official_url']+')','']
+    for key,value in j.items():
+        if key not in {'id','topic','exact_provision','official_url'}:current += ['- **'+key+'** : '+str(value)]
+    current+=['']
+current+=['## Champs conditionnels','']
+for rule in legal['conditional_rules']:
+    current+=['### '+rule['id']+' — '+rule['topic'],'']
+    for key,value in rule.items():
+        if key not in {'id','topic'}:current+=['- **'+key+'** : '+str(value)]
+    current+=['']
+current+=['## Sources et limites','', '\n'.join(md[2:]),'', 'Les orientations SBR restent distinguées des obligations contraignantes. Les règles de notification de rôle figurent dans data/notification_legal_register.json ; aucun délai universel de violation de 72h n’est importé.']
+(ROOT/'analysis/registre_juridique.md').write_text('\n'.join(current)+'\n',encoding='utf-8')
+print('Douze sources officielles consignées, sans certification de conformité ni consolidation exhaustive.')

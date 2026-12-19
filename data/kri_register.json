@@ -1,0 +1,467 @@
+{
+  "date": "2026-12-18",
+  "indicators": [
+    {
+      "id": "K01",
+      "indicator": "Correctifs critiques cœur échus",
+      "risk_ids": [
+        "R02",
+        "R04",
+        "R12"
+      ],
+      "formula": "Nombre de correctifs critiques du cœur arrivés àéchéance et sans preuve de correction, dédupliqués par vulnérabilité/actif selon registre.",
+      "unit": "nombre",
+      "data_source": "Scan interne P05, inventaire et confirmations éditeur ; M04 prévu",
+      "frequency": "Quotidienne et après changement",
+      "owner": "DSI/gestion vulnérabilités",
+      "warning_threshold": {
+        "operator": ">=",
+        "value": 1
+      },
+      "critical_threshold": {
+        "operator": ">=",
+        "value": 5
+      },
+      "faceted_thresholds": [],
+      "critical_overrides": [
+        "Toute exploitation active confirmée ou chemin critique exploitable non compensé"
+      ],
+      "required_response": {
+        "warning": "Qualifier exposition/priorité, fixer fenêtre hors ouverture et compensation avecRSSI.",
+        "critical": "AlerterDG/RSSI, traiter/restrictre le chemin exposé selon avis métier, rescanner et revoir le risque ; ne pas attendreM6."
+      },
+      "threshold_origin": "Choix analyste àvalider avec propriétaire, pas seuil légal ou preuve d’appétence adoptée",
+      "baseline_at_cutoff": {
+        "value": 8,
+        "note": "Huit cœur en retard parmi41 P05, état rapporté11/2026 ; exploitabilité/exposition non établies, pas nouvelle mesure en direct.",
+        "date": "2026-11-30",
+        "live_measurement": false
+      },
+      "data_quality_rule": "Absence de donnée/dénominateur ou point propre non démontré⇒NON_MESURE, pas0/vert. Propriétaire reconstitue la mesure ; en incident ou source critique perdue, escalade immédiate ; sinon traiter le jour ouvré même et escalader si non résolu sous24 h, cible interne.",
+      "measurement_deployed_by_this_sprint": false,
+      "collection_status": "Source existante ou prévue àqualifier ; aucun collecteur/dashboard installé par ce dossier"
+    },
+    {
+      "id": "K02",
+      "indicator": "Comptes partagés àhaut risque sans propriétaire nominatif",
+      "risk_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R05",
+        "R12"
+      ],
+      "formula": "Nombre de comptes partagés encore utilisables sur portail/accès privilégiés, inventaire par système+compte ; ne pas additionner identités en double.",
+      "unit": "nombre",
+      "data_source": "ExportsIAM P02 et droits éditeurP05 ; contrôle manuel, puis PAM M02 si déployé",
+      "frequency": "Quotidienne privilégiés ; hebdomadaire portail",
+      "owner": "DSI/IAM avecDistribution",
+      "warning_threshold": {
+        "operator": ">=",
+        "value": 1
+      },
+      "critical_threshold": {
+        "operator": ">=",
+        "value": 10
+      },
+      "faceted_thresholds": [],
+      "critical_overrides": [
+        "Tout accès privilégié éditeur/admin partagé sans attribution ou contrôle compensatoire vérifié"
+      ],
+      "required_response": {
+        "warning": "Identifier titulaire/usage, supprimer partage ou proposer exception compensée àdurée limitée.",
+        "critical": "DG/RSSI et propriétaire, restreindre accès non attribuable, exiger compte nominatif/MFA/PAM ; préserver service nécessaire sous décision licite."
+      },
+      "threshold_origin": "Choix analyste àvalider avec propriétaire, pas seuil légal ou preuve d’appétence adoptée",
+      "baseline_at_cutoff": {
+        "value": null,
+        "note": "140 comptes partagés agents signalésP02, statut encore utilisable et déduplication àvérifier ; pas140 sessions compromises.",
+        "date": "2026-11-30",
+        "live_measurement": false
+      },
+      "data_quality_rule": "Absence de donnée/dénominateur ou point propre non démontré⇒NON_MESURE, pas0/vert. Propriétaire reconstitue la mesure ; en incident ou source critique perdue, escalade immédiate ; sinon traiter le jour ouvré même et escalader si non résolu sous24 h, cible interne.",
+      "measurement_deployed_by_this_sprint": false,
+      "collection_status": "Source existante ou prévue àqualifier ; aucun collecteur/dashboard installé par ce dossier"
+    },
+    {
+      "id": "K03",
+      "indicator": "Fraudes confirmées payées par type",
+      "risk_ids": [
+        "R05",
+        "R10"
+      ],
+      "formula": "Nombre de paiements/dossiers avérés payés àtort dans les30 jours glissants, stratifiésRIB/images ; un événement hybride reçoit une catégorie principale et n’est pas additionné deux fois.",
+      "unit": "cas/30 jours par type",
+      "data_source": "RapprochementsFinance/Sinistres, relevés et investigations antifraude ; canal et montant net justifiés",
+      "frequency": "Quotidienne, revue hebdomadaire",
+      "owner": "Sinistres/Finance etAntifraude",
+      "warning_threshold": {
+        "operator": ">=",
+        "value": 1
+      },
+      "critical_threshold": {
+        "operator": ">=",
+        "value": 2
+      },
+      "faceted_thresholds": [],
+      "critical_overrides": [
+        "Campagne liée ou défaillance de double contrôle confirmée"
+      ],
+      "required_response": {
+        "warning": "Bloquer la route/le lot suspect sous décision métier, confirmer bénéficiaire, contrôler doublons et récupérer selon procédure.",
+        "critical": "EscaladeDG/RSSI/antifraude, analyser campagne et étendue, suspendre fonction non vérifiable si nécessaire, revoirM03 ou traitementR10."
+      },
+      "threshold_origin": "Choix analyste àvalider avec propriétaire, pas seuil légal ou preuve d’appétence adoptée",
+      "baseline_at_cutoff": {
+        "value": null,
+        "note": "I02 fournit14 cas/520 kMAD sur12 mois, pas30 jours ; P07 donne1 900 suspects, pas fraudes payées.",
+        "date": "2026-11-30",
+        "live_measurement": false
+      },
+      "data_quality_rule": "Absence de donnée/dénominateur ou point propre non démontré⇒NON_MESURE, pas0/vert. Propriétaire reconstitue la mesure ; en incident ou source critique perdue, escalade immédiate ; sinon traiter le jour ouvré même et escalader si non résolu sous24 h, cible interne.",
+      "measurement_deployed_by_this_sprint": false,
+      "collection_status": "Source existante ou prévue àqualifier ; aucun collecteur/dashboard installé par ce dossier"
+    },
+    {
+      "id": "K04",
+      "indicator": "Espaces GED publics non autorisés",
+      "risk_ids": [
+        "R07"
+      ],
+      "formula": "Nombre d’espaces GED accessibles publiquement sans exception légitime approuvée ; vérification des permissions et de l’accès réel sans divulguer le contenu.",
+      "unit": "espaces",
+      "data_source": "Inventaire/console cloud et revues P04 ; CSPM M07 prévu, pas intégrationSOC présumée",
+      "frequency": "Quotidienne et après changement de permission",
+      "owner": "DSI/cloud avecRSSI etSinistres",
+      "warning_threshold": {
+        "operator": ">=",
+        "value": 1
+      },
+      "critical_threshold": {
+        "operator": ">=",
+        "value": 2
+      },
+      "faceted_thresholds": [],
+      "critical_overrides": [
+        "Au moins un espace public non autorisé contenant des données personnelles ou sensibles"
+      ],
+      "required_response": {
+        "warning": "Vérifier et fermer la permission erronée sous procédure, préserver logs et qualifier les données/personnes.",
+        "critical": "RSSI/DG/conformité immédiatement, contenir et évaluer les communications requises ; ne pas déclarer vol sans preuve."
+      },
+      "threshold_origin": "Choix analyste àvalider avec propriétaire, pas seuil légal ou preuve d’appétence adoptée",
+      "baseline_at_cutoff": {
+        "value": null,
+        "note": "Une exposition corrigée P04/I04 ne prouve pas zéro autre espace public.",
+        "date": "2026-11-30",
+        "live_measurement": false
+      },
+      "data_quality_rule": "Absence de donnée/dénominateur ou point propre non démontré⇒NON_MESURE, pas0/vert. Propriétaire reconstitue la mesure ; en incident ou source critique perdue, escalade immédiate ; sinon traiter le jour ouvré même et escalader si non résolu sous24 h, cible interne.",
+      "measurement_deployed_by_this_sprint": false,
+      "collection_status": "Source existante ou prévue àqualifier ; aucun collecteur/dashboard installé par ce dossier"
+    },
+    {
+      "id": "K05",
+      "indicator": "Âge du dernier point propre vérifié",
+      "risk_ids": [
+        "R02",
+        "R04",
+        "R11",
+        "R12"
+      ],
+      "formula": "minutes(heure courante−dernière transaction propre cohérente effectivement récupérable), par jeu de données critique ; job terminé ou cadence nominale ne suffit pas.",
+      "unit": "minutes par données/service",
+      "data_source": "Catalogue sauvegardes, restauration et intégrité vérifiées, clés/identités ; M09 prévu",
+      "frequency": "Chaque cycle disponible, suivi quotidien ; continu en crise",
+      "owner": "DSI/sauvegardes et propriétaires données",
+      "warning_threshold": {
+        "operator": ">",
+        "value": 15
+      },
+      "critical_threshold": {
+        "operator": ">",
+        "value": 30
+      },
+      "faceted_thresholds": [
+        {
+          "scope": "SV01",
+          "warning_minutes": 15,
+          "critical_minutes": 30,
+          "operators": ">"
+        },
+        {
+          "scope": "SV02",
+          "warning_minutes": 30,
+          "critical_minutes": 60,
+          "operators": ">"
+        },
+        {
+          "scope": "SV03",
+          "warning_minutes": 120,
+          "critical_minutes": 240,
+          "operators": ">"
+        }
+      ],
+      "critical_overrides": [
+        "Échec de contrôle d’immutabilité, suppression autorisée par compte compromis ou clé non récupérable"
+      ],
+      "required_response": {
+        "warning": "Vérifier cause du vieillissement, intégrité et capacité de reprise ; corriger sans écraser la dernière copie fiable.",
+        "critical": "EscaladeRSSI/DG, protéger les copies et suspendre crédit de reprise ; qualifier perte métier et ressources immédiates."
+      },
+      "threshold_origin": "Choix analyste àvalider avec propriétaire, pas seuil légal ou preuve d’appétence adoptée",
+      "baseline_at_cutoff": {
+        "value": null,
+        "note": "P11 cadence30 min et P13 perte60 min ne sont pas l’âge actuel d’un point propre prouvé.",
+        "date": "2026-11-30",
+        "live_measurement": false
+      },
+      "data_quality_rule": "Absence de donnée/dénominateur ou point propre non démontré⇒NON_MESURE, pas0/vert. Propriétaire reconstitue la mesure ; en incident ou source critique perdue, escalade immédiate ; sinon traiter le jour ouvré même et escalader si non résolu sous24 h, cible interne.",
+      "measurement_deployed_by_this_sprint": false,
+      "collection_status": "Source existante ou prévue àqualifier ; aucun collecteur/dashboard installé par ce dossier"
+    },
+    {
+      "id": "K06",
+      "indicator": "Ratio de reprise sûre mesurée au maximum tolérable",
+      "risk_ids": [
+        "R02",
+        "R04",
+        "R11",
+        "R12"
+      ],
+      "formula": "RTO métier complet d’un test cyber représentatif / maximum d’interruption P14, par sous-fonction ; prendre le ratio le plus haut du périmètre validé.",
+      "unit": "ratio",
+      "data_source": "PV d’exercice représentatif et chronologie métier, pas simple test de bascule ; EX02 prévu non financé",
+      "frequency": "Àchaque test et changement majeur ; revue mensuelle de disponibilité de la preuve",
+      "owner": "DSI/PRA avecSinistres/Distribution",
+      "warning_threshold": {
+        "operator": ">",
+        "value": 0.75
+      },
+      "critical_threshold": {
+        "operator": ">",
+        "value": 1
+      },
+      "faceted_thresholds": [],
+      "critical_overrides": [
+        "Test échoué avec corruption/paiement incohérent ou capacité de sécurité indispensable perdue"
+      ],
+      "required_response": {
+        "warning": "Analyser le chemin critique et la réserve consommée ; proposer capacité/correction, tester avant tout crédit.",
+        "critical": "DG/Conseil, refuser la déclaration de capacité conforme, chiffrer et retester ; aucun abaissementI5 sur papier."
+      },
+      "threshold_origin": "Choix analyste àvalider avec propriétaire, pas seuil légal ou preuve d’appétence adoptée",
+      "baseline_at_cutoff": {
+        "value": null,
+        "note": "P13 mesure12 h techniques et nonRTO cyber métier ; aucune valeur de ceKRI prouvée.",
+        "date": "2026-11-30",
+        "live_measurement": false
+      },
+      "data_quality_rule": "Absence de donnée/dénominateur ou point propre non démontré⇒NON_MESURE, pas0/vert. Propriétaire reconstitue la mesure ; en incident ou source critique perdue, escalade immédiate ; sinon traiter le jour ouvré même et escalader si non résolu sous24 h, cible interne.",
+      "measurement_deployed_by_this_sprint": false,
+      "collection_status": "Source existante ou prévue àqualifier ; aucun collecteur/dashboard installé par ce dossier"
+    },
+    {
+      "id": "K07",
+      "indicator": "Sources critiques sans traces fiables collectables",
+      "risk_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R06",
+        "R07",
+        "R09",
+        "R11",
+        "R12"
+      ],
+      "formula": "100×sources critiques attendues sans journal fiable/collectable au délai de contrôle / toutes sources critiques attendues ; inventaire nécessaire, pas périmètre réduit pour améliorer le taux.",
+      "unit": "%",
+      "data_source": "ÉtatSOC P09, inventaire de sources et collecte locale vérifiée ; M01 non retenu, sourcesM02/M07 non automatiquement intégrées",
+      "frequency": "Quotidienne et contrôle àchaque incident",
+      "owner": "RSSI/SOC etDSI",
+      "warning_threshold": {
+        "operator": ">",
+        "value": 0
+      },
+      "critical_threshold": {
+        "operator": ">=",
+        "value": 10
+      },
+      "faceted_thresholds": [],
+      "critical_overrides": [
+        "Perte de traces IAM/cœur/sauvegardes pendant un incident"
+      ],
+      "required_response": {
+        "warning": "Rétablir collecte ou collecte manuelle sûre, identifier la couverture exclue et son responsable.",
+        "critical": "EscaladeDG/RSSI, compenser/réduire accès et qualifier budgetM01 ; ne pas annoncer détection24/7 sur les sources absentes."
+      },
+      "threshold_origin": "Choix analyste àvalider avec propriétaire, pas seuil légal ou preuve d’appétence adoptée",
+      "baseline_at_cutoff": {
+        "value": null,
+        "note": "Cloud et portail non intégrésP09 ; total des sources critiques absent, pourcentage non calculable.",
+        "date": "2026-11-30",
+        "live_measurement": false
+      },
+      "data_quality_rule": "Absence de donnée/dénominateur ou point propre non démontré⇒NON_MESURE, pas0/vert. Propriétaire reconstitue la mesure ; en incident ou source critique perdue, escalade immédiate ; sinon traiter le jour ouvré même et escalader si non résolu sous24 h, cible interne.",
+      "measurement_deployed_by_this_sprint": false,
+      "collection_status": "Source existante ou prévue àqualifier ; aucun collecteur/dashboard installé par ce dossier"
+    },
+    {
+      "id": "K08",
+      "indicator": "Âge de défaut d’autorisation API sans preuve de clôture",
+      "risk_ids": [
+        "R06"
+      ],
+      "formula": "Maximum des jours depuis constat d’un défaut d’autorisation inter-banques encore sans retest concluant ; zéro seulement avec inventaire complet et preuve de clôture.",
+      "unit": "jours",
+      "data_source": "RapportP06, registre des défauts, versions et retestsM05",
+      "frequency": "Hebdomadaire et àchaque version/retest",
+      "owner": "DSI/API etDistribution",
+      "warning_threshold": {
+        "operator": ">",
+        "value": 7
+      },
+      "critical_threshold": {
+        "operator": ">",
+        "value": 30
+      },
+      "faceted_thresholds": [],
+      "critical_overrides": [
+        "Lecture inter-banques réelle ou nouvel échec de test critique confirmé"
+      ],
+      "required_response": {
+        "warning": "Prioriser correctif, définir matrice3 banques et retest indépendant, vérifier les journaux disponibles.",
+        "critical": "DG/RSSI/partenaires, proposer restriction du chemin en attente de correction/retest ; qualifier exposition et communications, pas exploitation supposée."
+      },
+      "threshold_origin": "Choix analyste àvalider avec propriétaire, pas seuil légal ou preuve d’appétence adoptée",
+      "baseline_at_cutoff": {
+        "value": 153,
+        "note": "Borne minimale àl’arrêté : constat daté06/2026, au plus tard30/06, puis30/11=153 jours ; manque de preuve de retest, pas preuve de faille toujours exploitable.",
+        "date": "2026-11-30",
+        "live_measurement": false
+      },
+      "data_quality_rule": "Absence de donnée/dénominateur ou point propre non démontré⇒NON_MESURE, pas0/vert. Propriétaire reconstitue la mesure ; en incident ou source critique perdue, escalade immédiate ; sinon traiter le jour ouvré même et escalader si non résolu sous24 h, cible interne.",
+      "measurement_deployed_by_this_sprint": false,
+      "collection_status": "Source existante ou prévue àqualifier ; aucun collecteur/dashboard installé par ce dossier"
+    },
+    {
+      "id": "K09",
+      "indicator": "Durée d’indisponibilité de l’épisode en cours",
+      "risk_ids": [
+        "R02",
+        "R04",
+        "R09",
+        "R11"
+      ],
+      "formula": "minutes(maintenant−début de perte de la fonction), par service/canal ; arrêter seulement àvalidation du minimum utilisable, pas àun ping réussi.",
+      "unit": "minutes par épisode et service",
+      "data_source": "Supervision fonctionnelle si disponible et signalement opérateur horodaté ; chronologie incident ; outils de mesure àqualifier",
+      "frequency": "Continue en incident, synthèse quotidienne",
+      "owner": "DSI/exploitation avec propriétaires de service",
+      "warning_threshold": {
+        "operator": ">=",
+        "value": 30
+      },
+      "critical_threshold": {
+        "operator": ">=",
+        "value": 120
+      },
+      "faceted_thresholds": [
+        {
+          "scope": "mobile/portail/GED",
+          "warning_minutes": 30,
+          "critical_minutes": 120,
+          "basis": "Alarmes internes proposées, pas tolérance métier source"
+        },
+        {
+          "scope": "SV01",
+          "warning_minutes": 180,
+          "critical_minutes": 360,
+          "basis": "MoitiéRTO proposé / RTO proposé ; pas remplacementMTD"
+        },
+        {
+          "scope": "SV02",
+          "warning_minutes": 540,
+          "critical_minutes": 1080,
+          "basis": "MoitiéRTO proposé / RTO proposé ; pas remplacementMTD"
+        },
+        {
+          "scope": "SV03",
+          "warning_minutes": 1080,
+          "critical_minutes": 2160,
+          "basis": "MoitiéRTO proposé / RTO proposé ; pas remplacementMTD"
+        }
+      ],
+      "critical_overrides": [
+        "Dépassement prévu du maximum tolérable ou incident compromettant confiance des identités/copies"
+      ],
+      "required_response": {
+        "warning": "Qualifier impact, prévenir métier/SOC et prévoir activation sans attendreMTD.",
+        "critical": "DG/RSSI active la gestion de crise etPRA si pertinent, informer les personnes selon plan, maintenir sécurité des portes de reprise."
+      },
+      "threshold_origin": "Choix analyste àvalider avec propriétaire, pas seuil légal ou preuve d’appétence adoptée",
+      "baseline_at_cutoff": {
+        "value": null,
+        "note": "I03 est un épisode passé3 h/45 kMAD ; aucune indisponibilité courante ou mesure en direct fournie.",
+        "date": "2026-11-30",
+        "live_measurement": false
+      },
+      "data_quality_rule": "Absence de donnée/dénominateur ou point propre non démontré⇒NON_MESURE, pas0/vert. Propriétaire reconstitue la mesure ; en incident ou source critique perdue, escalade immédiate ; sinon traiter le jour ouvré même et escalader si non résolu sous24 h, cible interne.",
+      "measurement_deployed_by_this_sprint": false,
+      "collection_status": "Source existante ou prévue àqualifier ; aucun collecteur/dashboard installé par ce dossier"
+    },
+    {
+      "id": "K10",
+      "indicator": "Flux externes àhaut risque sans preuves suffisantes",
+      "risk_ids": [
+        "R03",
+        "R07",
+        "R08",
+        "R11"
+      ],
+      "formula": "Nombre de flux actifs àhaut risque dont voie légale, garanties ou clauses nécessaires ne sont pas établies par pièces ; dédupliquer par flux/finalité/destinataire.",
+      "unit": "flux en attente de preuve",
+      "data_source": "Conformité/contrats P08/P10/P11 et inventaire M12 prévu ; avis juridique documenté",
+      "frequency": "Mensuelle, et avant tout changement/incident",
+      "owner": "Conformité/juridique et propriétaire de flux",
+      "warning_threshold": {
+        "operator": ">=",
+        "value": 1
+      },
+      "critical_threshold": {
+        "operator": ">=",
+        "value": 3
+      },
+      "faceted_thresholds": [],
+      "critical_overrides": [
+        "Manquement impératif effectivement applicable confirmé ou échéance opposable dépassée"
+      ],
+      "required_response": {
+        "warning": "Obtenir pièces, pays et rôles, examiner la base de transfert et clauses ; aucune infraction affirmée sur absence de pièce seule.",
+        "critical": "DG/conformité, régulariser ou restreindre la pratique selon avis juridique, saisirConseil si continuité affectée ; pas dispense budgétaire."
+      },
+      "threshold_origin": "Choix analyste àvalider avec propriétaire, pas seuil légal ou preuve d’appétence adoptée",
+      "baseline_at_cutoff": {
+        "value": null,
+        "note": "P10 pièce non retrouvée pour centre étranger ; nombre exhaustif de flux et voies non fourni.",
+        "date": "2026-11-30",
+        "live_measurement": false
+      },
+      "data_quality_rule": "Absence de donnée/dénominateur ou point propre non démontré⇒NON_MESURE, pas0/vert. Propriétaire reconstitue la mesure ; en incident ou source critique perdue, escalade immédiate ; sinon traiter le jour ouvré même et escalader si non résolu sous24 h, cible interne.",
+      "measurement_deployed_by_this_sprint": false,
+      "collection_status": "Source existante ou prévue àqualifier ; aucun collecteur/dashboard installé par ce dossier"
+    }
+  ],
+  "count": 10,
+  "status": "Indicateurs conçus, non instrumentés ; baselines source ne sont pas mesures en direct",
+  "not_project_milestones": [
+    "Pourcentage de déploiementM02",
+    "Date de livraisonM09",
+    "Budget consommé",
+    "Nombre de lots achetés"
+  ],
+  "rate_data_rule": "Si dénominateur inconnu ou zéro/non pertinent, résultat NON_MESURE/NA motivé, jamais0 % de risque par défaut.",
+  "facets_rule": "K05/K09 ont seuils par service ; ne pas utiliser30/120 du canal pour la déclaration ou le paiement. Jeux partagés utilisent la contrainte la plus stricte.",
+  "actual_monitoring_started": false
+}

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "M01",
+    "source_slide": 10,
+    "label_verbatim": "EDR et SOC étendus (cloud, portail)",
+    "cost_year_one_kmad": 380,
+    "status": "Mesure candidate, non sélectionnée, non mise en œuvre",
+    "cost_scope": "CAPEX + OPEX année 1 ; coût pédagogique",
+    "unit": "kMAD",
+    "year": 1
+  },
+  {
+    "id": "M02",
+    "source_slide": 10,
+    "label_verbatim": "MFA portail intermédiaires et PAM",
+    "cost_year_one_kmad": 450,
+    "status": "Mesure candidate, non sélectionnée, non mise en œuvre",
+    "cost_scope": "CAPEX + OPEX année 1 ; coût pédagogique",
+    "unit": "kMAD",
+    "year": 1
+  },
+  {
+    "id": "M03",
+    "source_slide": 10,
+    "label_verbatim": "Double validation règlements / RIB",
+    "cost_year_one_kmad": 160,
+    "status": "Mesure candidate, non sélectionnée, non mise en œuvre",
+    "cost_scope": "CAPEX + OPEX année 1 ; coût pédagogique",
+    "unit": "kMAD",
+    "year": 1
+  },
+  {
+    "id": "M04",
+    "source_slide": 10,
+    "label_verbatim": "Durcissement et gestion des correctifs",
+    "cost_year_one_kmad": 260,
+    "status": "Mesure candidate, non sélectionnée, non mise en œuvre",
+    "cost_scope": "CAPEX + OPEX année 1 ; coût pédagogique",
+    "unit": "kMAD",
+    "year": 1
+  },
+  {
+    "id": "M05",
+    "source_slide": 10,
+    "label_verbatim": "Sécurité API bancassurance / retests",
+    "cost_year_one_kmad": 300,
+    "status": "Mesure candidate, non sélectionnée, non mise en œuvre",
+    "cost_scope": "CAPEX + OPEX année 1 ; coût pédagogique",
+    "unit": "kMAD",
+    "year": 1
+  },
+  {
+    "id": "M06",
+    "source_slide": 10,
+    "label_verbatim": "Antifraude sinistres (images, scoring)",
+    "cost_year_one_kmad": 600,
+    "status": "Mesure candidate, non sélectionnée, non mise en œuvre",
+    "cost_scope": "CAPEX + OPEX année 1 ; coût pédagogique",
+    "unit": "kMAD",
+    "year": 1
+  },
+  {
+    "id": "M07",
+    "source_slide": 10,
+    "label_verbatim": "Gestion de la posture cloud (CSPM)",
+    "cost_year_one_kmad": 250,
+    "status": "Mesure candidate, non sélectionnée, non mise en œuvre",
+    "cost_scope": "CAPEX + OPEX année 1 ; coût pédagogique",
+    "unit": "kMAD",
+    "year": 1
+  },
+  {
+    "id": "M08",
+    "source_slide": 10,
+    "label_verbatim": "Protection DDoS de l’appli mobile",
+    "cost_year_one_kmad": 200,
+    "status": "Mesure candidate, non sélectionnée, non mise en œuvre",
+    "cost_scope": "CAPEX + OPEX année 1 ; coût pédagogique",
+    "unit": "kMAD",
+    "year": 1
+  },
+  {
+    "id": "M09",
+    "source_slide": 10,
+    "label_verbatim": "Sauvegardes immuables / test restauration",
+    "cost_year_one_kmad": 520,
+    "status": "Mesure candidate, non sélectionnée, non mise en œuvre",
+    "cost_scope": "CAPEX + OPEX année 1 ; coût pédagogique",
+    "unit": "kMAD",
+    "year": 1
+  },
+  {
+    "id": "M10",
+    "source_slide": 10,
+    "label_verbatim": "Exercice de crise cyber et PRA",
+    "cost_year_one_kmad": 150,
+    "status": "Mesure candidate, non sélectionnée, non mise en œuvre",
+    "cost_scope": "CAPEX + OPEX année 1 ; coût pédagogique",
+    "unit": "kMAD",
+    "year": 1
+  },
+  {
+    "id": "M11",
+    "source_slide": 10,
+    "label_verbatim": "Sécurité des intermédiaires (charte, postes)",
+    "cost_year_one_kmad": 220,
+    "status": "Mesure candidate, non sélectionnée, non mise en œuvre",
+    "cost_scope": "CAPEX + OPEX année 1 ; coût pédagogique",
+    "unit": "kMAD",
+    "year": 1
+  },
+  {
+    "id": "M12",
+    "source_slide": 10,
+    "label_verbatim": "Audit tiers, contrats et conformité CNDP",
+    "cost_year_one_kmad": 180,
+    "status": "Mesure candidate, non sélectionnée, non mise en œuvre",
+    "cost_scope": "CAPEX + OPEX année 1 ; coût pédagogique",
+    "unit": "kMAD",
+    "year": 1
+  }
+]

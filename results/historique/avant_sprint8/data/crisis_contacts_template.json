@@ -1,0 +1,117 @@
+{
+  "status": "Annuaire àconstituer, aucun contact compagnie inventé",
+  "cards": [
+    {
+      "role": "Directeur de crise",
+      "function": "DG ou délégataire formel",
+      "named_person": null,
+      "alternate": null,
+      "out_of_band_phone": null,
+      "secure_channel": null,
+      "mandate_reference": null,
+      "verified_at": null,
+      "collection_owner": "DG/DSI/conformité ou propriétaire de contrat selon rôle"
+    },
+    {
+      "role": "Responsable sécurité",
+      "function": "RSSI",
+      "named_person": null,
+      "alternate": null,
+      "out_of_band_phone": null,
+      "secure_channel": null,
+      "mandate_reference": null,
+      "verified_at": null,
+      "collection_owner": "DG/DSI/conformité ou propriétaire de contrat selon rôle"
+    },
+    {
+      "role": "Responsable restauration",
+      "function": "DSI/exploitation",
+      "named_person": null,
+      "alternate": null,
+      "out_of_band_phone": null,
+      "secure_channel": null,
+      "mandate_reference": null,
+      "verified_at": null,
+      "collection_owner": "DG/DSI/conformité ou propriétaire de contrat selon rôle"
+    },
+    {
+      "role": "Détection et investigation",
+      "function": "SOC et intervenants habilités",
+      "named_person": null,
+      "alternate": null,
+      "out_of_band_phone": null,
+      "secure_channel": null,
+      "mandate_reference": null,
+      "verified_at": null,
+      "collection_owner": "DG/DSI/conformité ou propriétaire de contrat selon rôle"
+    },
+    {
+      "role": "Propriétaire déclarations/paiements",
+      "function": "Direction Sinistres avec Finance",
+      "named_person": null,
+      "alternate": null,
+      "out_of_band_phone": null,
+      "secure_channel": null,
+      "mandate_reference": null,
+      "verified_at": null,
+      "collection_owner": "DG/DSI/conformité ou propriétaire de contrat selon rôle"
+    },
+    {
+      "role": "Propriétaire émission/canaux",
+      "function": "Direction Distribution",
+      "named_person": null,
+      "alternate": null,
+      "out_of_band_phone": null,
+      "secure_channel": null,
+      "mandate_reference": null,
+      "verified_at": null,
+      "collection_owner": "DG/DSI/conformité ou propriétaire de contrat selon rôle"
+    },
+    {
+      "role": "Conformité et notifications",
+      "function": "Conformité/juridique",
+      "named_person": null,
+      "alternate": null,
+      "out_of_band_phone": null,
+      "secure_channel": null,
+      "mandate_reference": null,
+      "verified_at": null,
+      "collection_owner": "DG/DSI/conformité ou propriétaire de contrat selon rôle"
+    },
+    {
+      "role": "Porte-parole",
+      "function": "Communication sousDG",
+      "named_person": null,
+      "alternate": null,
+      "out_of_band_phone": null,
+      "secure_channel": null,
+      "mandate_reference": null,
+      "verified_at": null,
+      "collection_owner": "DG/DSI/conformité ou propriétaire de contrat selon rôle"
+    },
+    {
+      "role": "Autorité stratégique",
+      "function": "Conseil et comité des risques",
+      "named_person": null,
+      "alternate": null,
+      "out_of_band_phone": null,
+      "secure_channel": null,
+      "mandate_reference": null,
+      "verified_at": null,
+      "collection_owner": "DG/DSI/conformité ou propriétaire de contrat selon rôle"
+    },
+    {
+      "role": "Prestataires et tiers",
+      "function": "ÉditeurPR02, cloudPR03, SOCPR05, DNSPR09, banques exécutantesPR11",
+      "named_person": null,
+      "alternate": null,
+      "out_of_band_phone": null,
+      "secure_channel": null,
+      "mandate_reference": null,
+      "verified_at": null,
+      "collection_owner": "DG/DSI/conformité ou propriétaire de contrat selon rôle"
+    }
+  ],
+  "authority_channel_reference": "https://www.dgssi.gov.ma/fr/declaration-dincidents/",
+  "reference_note": "Page actuelle consultée, vérifier au moment d’utiliser ; pas preuve de coordonnées historiques ou de champ applicable."
+}

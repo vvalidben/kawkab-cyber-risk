@@ -1,0 +1,166 @@
+[
+  {
+    "risk_id": "R02",
+    "driver": "Probabilité annuelle du cœur",
+    "parameter": "p_at_least_one",
+    "low_input": 0.1,
+    "high_input": 0.7,
+    "source": "AF02",
+    "confidence": "C",
+    "low_ale_kmad": 602.1285675724923,
+    "central_ale_kmad": 2565.2710819649,
+    "high_ale_kmad": 7923.0754924466955,
+    "ale_span_kmad": 7320.946924874203,
+    "method": "Un facteur à la fois, autres paramètres inchangés ; variantes pas probabilités de scénarios."
+  },
+  {
+    "risk_id": "R02",
+    "driver": "Taux effectif du cœur",
+    "parameter": "hourly_cost_kmad",
+    "low_input": 90,
+    "high_input": 150,
+    "source": "AF06",
+    "confidence": "C",
+    "low_ale_kmad": 1923.9533114736753,
+    "central_ale_kmad": 2565.2710819649,
+    "high_ale_kmad": 3206.588852456125,
+    "ale_span_kmad": 1282.6355409824498,
+    "method": "Un facteur à la fois, autres paramètres inchangés ; variantes pas probabilités de scénarios."
+  },
+  {
+    "risk_id": "R02",
+    "driver": "Probabilité de reprise dégradée",
+    "parameter": "q_mean",
+    "low_input": 0.1,
+    "high_input": 0.5,
+    "source": "AF04",
+    "confidence": "C",
+    "low_ale_kmad": 1943.0563939989456,
+    "central_ale_kmad": 2565.2710819649,
+    "high_ale_kmad": 3602.2955619081577,
+    "ale_span_kmad": 1659.239167909212,
+    "method": "Un facteur à la fois, autres paramètres inchangés ; variantes pas probabilités de scénarios."
+  },
+  {
+    "risk_id": "R02",
+    "driver": "Durée normale",
+    "parameter": "normal_duration_hours",
+    "low_input": [
+      12,
+      18,
+      36
+    ],
+    "high_input": [
+      24,
+      48,
+      72
+    ],
+    "source": "AF03",
+    "confidence": "C",
+    "low_ale_kmad": 2319.6600209257076,
+    "central_ale_kmad": 2565.2710819649,
+    "high_ale_kmad": 3383.9746187622086,
+    "ale_span_kmad": 1064.314597836501,
+    "method": "Un facteur à la fois, autres paramètres inchangés ; variantes pas probabilités de scénarios."
+  },
+  {
+    "risk_id": "R02",
+    "driver": "Durée totale si reprise dégradée",
+    "parameter": "degraded_duration_hours",
+    "low_input": [
+      36,
+      60,
+      96
+    ],
+    "high_input": [
+      72,
+      120,
+      168
+    ],
+    "source": "AF05",
+    "confidence": "C",
+    "low_ale_kmad": 2019.4687241000279,
+    "central_ale_kmad": 2565.2710819649,
+    "high_ale_kmad": 2783.592025110849,
+    "ale_span_kmad": 764.1233010108213,
+    "method": "Un facteur à la fois, autres paramètres inchangés ; variantes pas probabilités de scénarios."
+  },
+  {
+    "risk_id": "R02",
+    "driver": "F03 réellement supplémentaire",
+    "parameter": "incremental_response_fraction",
+    "low_input": 0,
+    "high_input": 1,
+    "source": "AF07, conditionnel",
+    "confidence": "C",
+    "low_ale_kmad": 2565.2710819649,
+    "central_ale_kmad": 2565.2710819649,
+    "high_ale_kmad": 2807.849907682621,
+    "ale_span_kmad": 242.57882571772097,
+    "method": "Un facteur à la fois, autres paramètres inchangés ; variantes pas probabilités de scénarios."
+  },
+  {
+    "risk_id": "R02",
+    "driver": "Profil de charge économique",
+    "parameter": "hourly_cost_factor",
+    "low_input": 0.5,
+    "high_input": 1,
+    "source": "AF15",
+    "confidence": "C",
+    "low_ale_kmad": 1282.63554098245,
+    "central_ale_kmad": 2565.2710819649,
+    "high_ale_kmad": 2565.2710819649,
+    "ale_span_kmad": 1282.63554098245,
+    "method": "Un facteur à la fois, autres paramètres inchangés ; variantes pas probabilités de scénarios."
+  },
+  {
+    "risk_id": "R05",
+    "driver": "Taux annuel des cas",
+    "parameter": "annual_case_rate_mean",
+    "low_input": 8,
+    "high_input": 21,
+    "source": "AF08",
+    "confidence": "C",
+    "low_ale_kmad": 339.04761904761904,
+    "central_ale_kmad": 542.4761904761905,
+    "high_ale_kmad": 890.0,
+    "ale_span_kmad": 550.952380952381,
+    "method": "Un facteur à la fois, autres paramètres inchangés ; variantes pas probabilités de scénarios."
+  },
+  {
+    "risk_id": "R05",
+    "driver": "Moyenne annuelle de gravité",
+    "parameter": "annual_mean_severity_kmad",
+    "low_input": [
+      20,
+      25,
+      35
+    ],
+    "high_input": [
+      40,
+      55,
+      70
+    ],
+    "source": "AF10",
+    "confidence": "C",
+    "low_ale_kmad": 341.33333333333337,
+    "central_ale_kmad": 542.4761904761905,
+    "high_ale_kmad": 704.0,
+    "ale_span_kmad": 362.66666666666663,
+    "method": "Un facteur à la fois, autres paramètres inchangés ; variantes pas probabilités de scénarios."
+  },
+  {
+    "risk_id": "R05",
+    "driver": "Poids du prior de fréquence",
+    "parameter": "prior_exposure_years",
+    "low_input": 0,
+    "high_input": 0.5,
+    "source": "AF08 : prior moyen8, poids0/0,5 an",
+    "confidence": "C",
+    "low_ale_kmad": 593.3333333333333,
+    "central_ale_kmad": 542.4761904761905,
+    "high_ale_kmad": 508.57142857142856,
+    "ale_span_kmad": 84.7619047619047,
+    "method": "Un facteur à la fois, autres paramètres inchangés ; variantes pas probabilités de scénarios."
+  }
+]

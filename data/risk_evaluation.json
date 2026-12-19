@@ -1,0 +1,1108 @@
+{
+  "date": "2026-12-18",
+  "criteria_version": "1.0 conservée",
+  "acceptable_current_risk_ids": [],
+  "treatment_required_risk_ids": [
+    "R01",
+    "R02",
+    "R03",
+    "R04",
+    "R05",
+    "R06",
+    "R07",
+    "R08",
+    "R09",
+    "R10",
+    "R11",
+    "R12"
+  ],
+  "escalation_required_risk_ids": [
+    "R01",
+    "R02",
+    "R03",
+    "R04",
+    "R05",
+    "R06",
+    "R07",
+    "R08",
+    "R09",
+    "R10",
+    "R11",
+    "R12"
+  ],
+  "priority_order": [
+    "R06",
+    "R07",
+    "R12",
+    "R02",
+    "R04",
+    "R01",
+    "R05",
+    "R08",
+    "R03",
+    "R11",
+    "R09",
+    "R10"
+  ],
+  "ranking_rule": [
+    "Bande de décision centrale décroissante (planchers I4/I5 inclus)",
+    "S actuel central décroissant",
+    "Urgence de vérification juridique de départage décroissante",
+    "Dépendance métier partagée décroissante",
+    "ID croissant"
+  ],
+  "evaluations": [
+    {
+      "risk_id": "R06",
+      "priority_rank": 1,
+      "title": "Lecture inter-banques via l’autorisation défaillante des API",
+      "current_central": {
+        "score": 16,
+        "impact": 4,
+        "raw_band": "Critique",
+        "decision_band": "Critique",
+        "confidence": "C",
+        "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+      },
+      "current_upper": {
+        "score": 20,
+        "impact": 4,
+        "raw_band": "Critique",
+        "decision_band": "Critique",
+        "confidence": "C",
+        "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+      },
+      "route": {
+        "central_band": "Critique",
+        "upper_working_band": "Critique",
+        "authority": "Conseil",
+        "ordinary_acceptance_allowed": false,
+        "temporary_max_days": 30,
+        "first_review_max_days": 7,
+        "escalation_due": "Alerte DG/RSSI immédiate, saisine Conseil sous24 h",
+        "quality_gate": "ConfianceC ; pas acceptation ordinaire. Décision provisoire seulement sous autorité, bornes et conditions.",
+        "legal_gate": "Aucun manquement impératif confirmé par le dossier ; tout écart applicable confirmé impose régularisation, sans dérogation par score.",
+        "legal_restrictions": "Les délais sont plafonds proposés à compter d’une vraie signatureD, pas accord donné ni autorisation de pratiquer un acte illicite.",
+        "implementation_horizon_is_not_acceptance_duration": true
+      },
+      "acceptable_ordinary": false,
+      "requires_treatment": true,
+      "requires_escalation": true,
+      "proposed_disposition": "Réduction financée et exposition restante à escalader",
+      "legal_obligation_ids": [
+        "J01",
+        "J08",
+        "J10"
+      ],
+      "options": {
+        "reduction": {
+          "funded_measures": [
+            "M05"
+          ],
+          "unfunded_candidates": [],
+          "status": "Recommandée ; limites et cible conditionnelle documentées"
+        },
+        "avoidance": {
+          "option": "Suspendre la fonction API vulnérable ou son accès croisé jusqu’au retest si correction indisponible ; accord partenaires/métier et coût d’interruption à instruire.",
+          "status": "Option sélective à arbitrer ; coûts/capacité et effets métier à établir, non mise en œuvre"
+        },
+        "sharing": {
+          "option": "Examiner assurance cyber/fraude, responsabilités et indemnisation contractuelles avec franchises, exclusions, plafonds, pays, couverture des prestataires et capacité de paiement.",
+          "status": "Non choisi sans police/devis ; aucun coût, gain V/I ou transfert d’obligation présumé. Clauses M12 ne remplacent pas les contrôles."
+        },
+        "retention": {
+          "option": "Maintien temporaire explicite seulement, avec conditions, date d’expiration et revue ; jamais silence ni acceptation12 mois par le plan.",
+          "status": "Non approuvée ; circuit de borne haute et licéité impérative. Aucun risque actuel acceptable ordinairement."
+        }
+      },
+      "target_central": {
+        "score": 8,
+        "impact": 4,
+        "raw_band": "Modéré",
+        "decision_band": "Élevé",
+        "confidence": "C",
+        "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+      },
+      "target_upper": {
+        "score": 16,
+        "impact": 4,
+        "raw_band": "Critique",
+        "decision_band": "Critique",
+        "confidence": "C",
+        "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+      },
+      "target_ordinary_acceptable_now": false,
+      "additional_treatment_need": "Compléter les preuves/périmètres et limiter la gravité avant toute acceptation",
+      "risk_owner": "Distribution"
+    },
+    {
+      "risk_id": "R07",
+      "priority_rank": 2,
+      "title": "Nouvelle exposition publique d’un espace GED cloud",
+      "current_central": {
+        "score": 16,
+        "impact": 4,
+        "raw_band": "Critique",
+        "decision_band": "Critique",
+        "confidence": "C",
+        "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+      },
+      "current_upper": {
+        "score": 25,
+        "impact": 5,
+        "raw_band": "Critique",
+        "decision_band": "Critique",
+        "confidence": "C",
+        "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+      },
+      "route": {
+        "central_band": "Critique",
+        "upper_working_band": "Critique",
+        "authority": "Conseil",
+        "ordinary_acceptance_allowed": false,
+        "temporary_max_days": 30,
+        "first_review_max_days": 7,
+        "escalation_due": "Alerte DG/RSSI immédiate, saisine Conseil sous24 h",
+        "quality_gate": "ConfianceC ; pas acceptation ordinaire. Décision provisoire seulement sous autorité, bornes et conditions.",
+        "legal_gate": "Aucun manquement impératif confirmé par le dossier ; tout écart applicable confirmé impose régularisation, sans dérogation par score.",
+        "legal_restrictions": "Les délais sont plafonds proposés à compter d’une vraie signatureD, pas accord donné ni autorisation de pratiquer un acte illicite.",
+        "implementation_horizon_is_not_acceptance_duration": true
+      },
+      "acceptable_ordinary": false,
+      "requires_treatment": true,
+      "requires_escalation": true,
+      "proposed_disposition": "Réduction financée et exposition restante à escalader",
+      "legal_obligation_ids": [
+        "J01",
+        "J02",
+        "J03",
+        "J08",
+        "J10",
+        "J11"
+      ],
+      "options": {
+        "reduction": {
+          "funded_measures": [
+            "M02",
+            "M07",
+            "M12"
+          ],
+          "unfunded_candidates": [
+            "M01",
+            "M10"
+          ],
+          "status": "Recommandée ; limites et cible conditionnelle documentées"
+        },
+        "avoidance": {
+          "option": "Interdire toute publication GED publique et révoquer une exception non justifiée ; ne pas présumer que toute GED est déjà privée.",
+          "status": "Option sélective à arbitrer ; coûts/capacité et effets métier à établir, non mise en œuvre"
+        },
+        "sharing": {
+          "option": "Examiner assurance cyber/fraude, responsabilités et indemnisation contractuelles avec franchises, exclusions, plafonds, pays, couverture des prestataires et capacité de paiement.",
+          "status": "Non choisi sans police/devis ; aucun coût, gain V/I ou transfert d’obligation présumé. Clauses M12 ne remplacent pas les contrôles."
+        },
+        "retention": {
+          "option": "Maintien temporaire explicite seulement, avec conditions, date d’expiration et revue ; jamais silence ni acceptation12 mois par le plan.",
+          "status": "Non approuvée ; circuit de borne haute et licéité impérative. Aucun risque actuel acceptable ordinairement."
+        }
+      },
+      "target_central": {
+        "score": 8,
+        "impact": 4,
+        "raw_band": "Modéré",
+        "decision_band": "Élevé",
+        "confidence": "C",
+        "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+      },
+      "target_upper": {
+        "score": 20,
+        "impact": 5,
+        "raw_band": "Critique",
+        "decision_band": "Critique",
+        "confidence": "C",
+        "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+      },
+      "target_ordinary_acceptable_now": false,
+      "additional_treatment_need": "M01, M10",
+      "risk_owner": "Sinistres"
+    },
+    {
+      "risk_id": "R12",
+      "priority_rank": 3,
+      "title": "Compromission des copies et de l’identité de reprise",
+      "current_central": {
+        "score": 15,
+        "impact": 5,
+        "raw_band": "Élevé",
+        "decision_band": "Critique",
+        "confidence": "C",
+        "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+      },
+      "current_upper": {
+        "score": 20,
+        "impact": 5,
+        "raw_band": "Critique",
+        "decision_band": "Critique",
+        "confidence": "C",
+        "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+      },
+      "route": {
+        "central_band": "Critique",
+        "upper_working_band": "Critique",
+        "authority": "Conseil",
+        "ordinary_acceptance_allowed": false,
+        "temporary_max_days": 30,
+        "first_review_max_days": 7,
+        "escalation_due": "Alerte DG/RSSI immédiate, saisine Conseil sous24 h",
+        "quality_gate": "ConfianceC ; pas acceptation ordinaire. Décision provisoire seulement sous autorité, bornes et conditions.",
+        "legal_gate": "Aucun manquement impératif confirmé par le dossier ; tout écart applicable confirmé impose régularisation, sans dérogation par score.",
+        "legal_restrictions": "Les délais sont plafonds proposés à compter d’une vraie signatureD, pas accord donné ni autorisation de pratiquer un acte illicite.",
+        "implementation_horizon_is_not_acceptance_duration": true
+      },
+      "acceptable_ordinary": false,
+      "requires_treatment": true,
+      "requires_escalation": true,
+      "proposed_disposition": "Réduction financée et exposition restante à escalader",
+      "legal_obligation_ids": [
+        "J01",
+        "J08",
+        "J09",
+        "J10",
+        "J11"
+      ],
+      "options": {
+        "reduction": {
+          "funded_measures": [
+            "M02",
+            "M04",
+            "M07",
+            "M09",
+            "M12"
+          ],
+          "unfunded_candidates": [
+            "M01",
+            "M10"
+          ],
+          "status": "Recommandée ; limites et cible conditionnelle documentées"
+        },
+        "avoidance": {
+          "option": "Empêcher toute réplication d’une corruption et tout usage d’une copie non fiable en crise ; dépend du diagnostic et d’une décision autorisée.",
+          "status": "Option sélective à arbitrer ; coûts/capacité et effets métier à établir, non mise en œuvre"
+        },
+        "sharing": {
+          "option": "Examiner assurance cyber/fraude, responsabilités et indemnisation contractuelles avec franchises, exclusions, plafonds, pays, couverture des prestataires et capacité de paiement.",
+          "status": "Non choisi sans police/devis ; aucun coût, gain V/I ou transfert d’obligation présumé. Clauses M12 ne remplacent pas les contrôles."
+        },
+        "retention": {
+          "option": "Maintien temporaire explicite seulement, avec conditions, date d’expiration et revue ; jamais silence ni acceptation12 mois par le plan.",
+          "status": "Non approuvée ; circuit de borne haute et licéité impérative. Aucun risque actuel acceptable ordinairement."
+        }
+      },
+      "target_central": {
+        "score": 10,
+        "impact": 5,
+        "raw_band": "Élevé",
+        "decision_band": "Critique",
+        "confidence": "C",
+        "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+      },
+      "target_upper": {
+        "score": 15,
+        "impact": 5,
+        "raw_band": "Élevé",
+        "decision_band": "Critique",
+        "confidence": "C",
+        "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+      },
+      "target_ordinary_acceptable_now": false,
+      "additional_treatment_need": "M01, M10",
+      "risk_owner": "Sinistres ; coordination DG des services partagés"
+    },
+    {
+      "risk_id": "R02",
+      "priority_rank": 4,
+      "title": "Rançongiciel sur le cœur métier à Casablanca",
+      "current_central": {
+        "score": 15,
+        "impact": 5,
+        "raw_band": "Élevé",
+        "decision_band": "Critique",
+        "confidence": "C",
+        "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+      },
+      "current_upper": {
+        "score": 20,
+        "impact": 5,
+        "raw_band": "Critique",
+        "decision_band": "Critique",
+        "confidence": "C",
+        "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+      },
+      "route": {
+        "central_band": "Critique",
+        "upper_working_band": "Critique",
+        "authority": "Conseil",
+        "ordinary_acceptance_allowed": false,
+        "temporary_max_days": 30,
+        "first_review_max_days": 7,
+        "escalation_due": "Alerte DG/RSSI immédiate, saisine Conseil sous24 h",
+        "quality_gate": "ConfianceC ; pas acceptation ordinaire. Décision provisoire seulement sous autorité, bornes et conditions.",
+        "legal_gate": "Aucun manquement impératif confirmé par le dossier ; tout écart applicable confirmé impose régularisation, sans dérogation par score.",
+        "legal_restrictions": "Les délais sont plafonds proposés à compter d’une vraie signatureD, pas accord donné ni autorisation de pratiquer un acte illicite.",
+        "implementation_horizon_is_not_acceptance_duration": true
+      },
+      "acceptable_ordinary": false,
+      "requires_treatment": true,
+      "requires_escalation": true,
+      "proposed_disposition": "Réduction financée et exposition restante à escalader",
+      "legal_obligation_ids": [
+        "J01",
+        "J05",
+        "J07",
+        "J08",
+        "J09",
+        "J10"
+      ],
+      "options": {
+        "reduction": {
+          "funded_measures": [
+            "M02",
+            "M04",
+            "M09"
+          ],
+          "unfunded_candidates": [
+            "M01",
+            "M10",
+            "M11"
+          ],
+          "status": "Recommandée ; limites et cible conditionnelle documentées"
+        },
+        "avoidance": {
+          "option": "Arrêt du cœur ne supprime pas les obligations de service ; comparer continuité et isolement en crise, pas abandon de l’assurance.",
+          "status": "Option sélective à arbitrer ; coûts/capacité et effets métier à établir, non mise en œuvre"
+        },
+        "sharing": {
+          "option": "Examiner assurance cyber/fraude, responsabilités et indemnisation contractuelles avec franchises, exclusions, plafonds, pays, couverture des prestataires et capacité de paiement.",
+          "status": "Non choisi sans police/devis ; aucun coût, gain V/I ou transfert d’obligation présumé. Clauses M12 ne remplacent pas les contrôles."
+        },
+        "retention": {
+          "option": "Maintien temporaire explicite seulement, avec conditions, date d’expiration et revue ; jamais silence ni acceptation12 mois par le plan.",
+          "status": "Non approuvée ; circuit de borne haute et licéité impérative. Aucun risque actuel acceptable ordinairement."
+        }
+      },
+      "target_central": {
+        "score": 10,
+        "impact": 5,
+        "raw_band": "Élevé",
+        "decision_band": "Critique",
+        "confidence": "C",
+        "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+      },
+      "target_upper": {
+        "score": 15,
+        "impact": 5,
+        "raw_band": "Élevé",
+        "decision_band": "Critique",
+        "confidence": "C",
+        "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+      },
+      "target_ordinary_acceptable_now": false,
+      "additional_treatment_need": "M01, M10, M11",
+      "risk_owner": "Sinistres ; coordination DG des services partagés"
+    },
+    {
+      "risk_id": "R04",
+      "priority_rank": 5,
+      "title": "Panne du cœur par exploitation d’un correctif critique en retard",
+      "current_central": {
+        "score": 15,
+        "impact": 5,
+        "raw_band": "Élevé",
+        "decision_band": "Critique",
+        "confidence": "C",
+        "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+      },
+      "current_upper": {
+        "score": 20,
+        "impact": 5,
+        "raw_band": "Critique",
+        "decision_band": "Critique",
+        "confidence": "C",
+        "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+      },
+      "route": {
+        "central_band": "Critique",
+        "upper_working_band": "Critique",
+        "authority": "Conseil",
+        "ordinary_acceptance_allowed": false,
+        "temporary_max_days": 30,
+        "first_review_max_days": 7,
+        "escalation_due": "Alerte DG/RSSI immédiate, saisine Conseil sous24 h",
+        "quality_gate": "ConfianceC ; pas acceptation ordinaire. Décision provisoire seulement sous autorité, bornes et conditions.",
+        "legal_gate": "Aucun manquement impératif confirmé par le dossier ; tout écart applicable confirmé impose régularisation, sans dérogation par score.",
+        "legal_restrictions": "Les délais sont plafonds proposés à compter d’une vraie signatureD, pas accord donné ni autorisation de pratiquer un acte illicite.",
+        "implementation_horizon_is_not_acceptance_duration": true
+      },
+      "acceptable_ordinary": false,
+      "requires_treatment": true,
+      "requires_escalation": true,
+      "proposed_disposition": "Réduction financée et exposition restante à escalader",
+      "legal_obligation_ids": [
+        "J01",
+        "J08",
+        "J09",
+        "J11"
+      ],
+      "options": {
+        "reduction": {
+          "funded_measures": [
+            "M04",
+            "M09"
+          ],
+          "unfunded_candidates": [
+            "M01",
+            "M10"
+          ],
+          "status": "Recommandée ; limites et cible conditionnelle documentées"
+        },
+        "avoidance": {
+          "option": "Restreindre le chemin exposé non corrigeable jusqu’à fenêtre sûre ; compatibilité et effets métier à approuver.",
+          "status": "Option sélective à arbitrer ; coûts/capacité et effets métier à établir, non mise en œuvre"
+        },
+        "sharing": {
+          "option": "Examiner assurance cyber/fraude, responsabilités et indemnisation contractuelles avec franchises, exclusions, plafonds, pays, couverture des prestataires et capacité de paiement.",
+          "status": "Non choisi sans police/devis ; aucun coût, gain V/I ou transfert d’obligation présumé. Clauses M12 ne remplacent pas les contrôles."
+        },
+        "retention": {
+          "option": "Maintien temporaire explicite seulement, avec conditions, date d’expiration et revue ; jamais silence ni acceptation12 mois par le plan.",
+          "status": "Non approuvée ; circuit de borne haute et licéité impérative. Aucun risque actuel acceptable ordinairement."
+        }
+      },
+      "target_central": {
+        "score": 10,
+        "impact": 5,
+        "raw_band": "Élevé",
+        "decision_band": "Critique",
+        "confidence": "C",
+        "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+      },
+      "target_upper": {
+        "score": 15,
+        "impact": 5,
+        "raw_band": "Élevé",
+        "decision_band": "Critique",
+        "confidence": "C",
+        "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+      },
+      "target_ordinary_acceptable_now": false,
+      "additional_treatment_need": "M01, M10",
+      "risk_owner": "Sinistres ; coordination DG des services partagés"
+    },
+    {
+      "risk_id": "R01",
+      "priority_rank": 6,
+      "title": "Consultation illicite par un compte intermédiaire compromis",
+      "current_central": {
+        "score": 15,
+        "impact": 3,
+        "raw_band": "Élevé",
+        "decision_band": "Élevé",
+        "confidence": "C",
+        "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+      },
+      "current_upper": {
+        "score": 20,
+        "impact": 4,
+        "raw_band": "Critique",
+        "decision_band": "Critique",
+        "confidence": "C",
+        "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+      },
+      "route": {
+        "central_band": "Élevé",
+        "upper_working_band": "Critique",
+        "authority": "Conseil",
+        "ordinary_acceptance_allowed": false,
+        "temporary_max_days": 30,
+        "first_review_max_days": 7,
+        "escalation_due": "Alerte DG/RSSI immédiate, saisine Conseil sous24 h",
+        "quality_gate": "ConfianceC ; pas acceptation ordinaire. Décision provisoire seulement sous autorité, bornes et conditions.",
+        "legal_gate": "Aucun manquement impératif confirmé par le dossier ; tout écart applicable confirmé impose régularisation, sans dérogation par score.",
+        "legal_restrictions": "Les délais sont plafonds proposés à compter d’une vraie signatureD, pas accord donné ni autorisation de pratiquer un acte illicite.",
+        "implementation_horizon_is_not_acceptance_duration": true
+      },
+      "acceptable_ordinary": false,
+      "requires_treatment": true,
+      "requires_escalation": true,
+      "proposed_disposition": "Réduction financée et exposition restante à escalader",
+      "legal_obligation_ids": [
+        "J01",
+        "J08",
+        "J10"
+      ],
+      "options": {
+        "reduction": {
+          "funded_measures": [
+            "M02"
+          ],
+          "unfunded_candidates": [
+            "M01",
+            "M11"
+          ],
+          "status": "Recommandée ; limites et cible conditionnelle documentées"
+        },
+        "avoidance": {
+          "option": "Suspendre un compte compromis ou partagé sans identité fiable, sous décision Distribution et solution d’accès nominatif validée.",
+          "status": "Option sélective à arbitrer ; coûts/capacité et effets métier à établir, non mise en œuvre"
+        },
+        "sharing": {
+          "option": "Examiner assurance cyber/fraude, responsabilités et indemnisation contractuelles avec franchises, exclusions, plafonds, pays, couverture des prestataires et capacité de paiement.",
+          "status": "Non choisi sans police/devis ; aucun coût, gain V/I ou transfert d’obligation présumé. Clauses M12 ne remplacent pas les contrôles."
+        },
+        "retention": {
+          "option": "Maintien temporaire explicite seulement, avec conditions, date d’expiration et revue ; jamais silence ni acceptation12 mois par le plan.",
+          "status": "Non approuvée ; circuit de borne haute et licéité impérative. Aucun risque actuel acceptable ordinairement."
+        }
+      },
+      "target_central": {
+        "score": 9,
+        "impact": 3,
+        "raw_band": "Modéré",
+        "decision_band": "Modéré",
+        "confidence": "C",
+        "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+      },
+      "target_upper": {
+        "score": 16,
+        "impact": 4,
+        "raw_band": "Critique",
+        "decision_band": "Critique",
+        "confidence": "C",
+        "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+      },
+      "target_ordinary_acceptable_now": false,
+      "additional_treatment_need": "M01, M11",
+      "risk_owner": "Distribution"
+    },
+    {
+      "risk_id": "R05",
+      "priority_rank": 7,
+      "title": "Détournement d’un paiement par changement frauduleux de RIB",
+      "current_central": {
+        "score": 15,
+        "impact": 3,
+        "raw_band": "Élevé",
+        "decision_band": "Élevé",
+        "confidence": "C",
+        "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+      },
+      "current_upper": {
+        "score": 15,
+        "impact": 3,
+        "raw_band": "Élevé",
+        "decision_band": "Élevé",
+        "confidence": "C",
+        "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+      },
+      "route": {
+        "central_band": "Élevé",
+        "upper_working_band": "Élevé",
+        "authority": "DG sous délégation Conseil",
+        "ordinary_acceptance_allowed": false,
+        "temporary_max_days": 90,
+        "first_review_max_days": 30,
+        "escalation_due": "DG sous2 jours ouvrés ; comité/Conseil informé sous10 jours ouvrés",
+        "quality_gate": "ConfianceC ; pas acceptation ordinaire. Décision provisoire seulement sous autorité, bornes et conditions.",
+        "legal_gate": "Aucun manquement impératif confirmé par le dossier ; tout écart applicable confirmé impose régularisation, sans dérogation par score.",
+        "legal_restrictions": "Les délais sont plafonds proposés à compter d’une vraie signatureD, pas accord donné ni autorisation de pratiquer un acte illicite.",
+        "implementation_horizon_is_not_acceptance_duration": true
+      },
+      "acceptable_ordinary": false,
+      "requires_treatment": true,
+      "requires_escalation": true,
+      "proposed_disposition": "Réduction financée et exposition restante à escalader",
+      "legal_obligation_ids": [
+        "J01",
+        "J05",
+        "J06",
+        "J08",
+        "J11"
+      ],
+      "options": {
+        "reduction": {
+          "funded_measures": [
+            "M02",
+            "M03",
+            "M12"
+          ],
+          "unfunded_candidates": [],
+          "status": "Recommandée ; limites et cible conditionnelle documentées"
+        },
+        "avoidance": {
+          "option": "Suspendre les changements RIB non vérifiables ou route défaillante, sans imposer un arrêt complet des règlements ; capacité manuelle à établir.",
+          "status": "Option sélective à arbitrer ; coûts/capacité et effets métier à établir, non mise en œuvre"
+        },
+        "sharing": {
+          "option": "Examiner assurance cyber/fraude, responsabilités et indemnisation contractuelles avec franchises, exclusions, plafonds, pays, couverture des prestataires et capacité de paiement.",
+          "status": "Non choisi sans police/devis ; aucun coût, gain V/I ou transfert d’obligation présumé. Clauses M12 ne remplacent pas les contrôles."
+        },
+        "retention": {
+          "option": "Maintien temporaire explicite seulement, avec conditions, date d’expiration et revue ; jamais silence ni acceptation12 mois par le plan.",
+          "status": "Non approuvée ; circuit de borne haute et licéité impérative. Aucun risque actuel acceptable ordinairement."
+        }
+      },
+      "target_central": {
+        "score": 15,
+        "impact": 3,
+        "raw_band": "Élevé",
+        "decision_band": "Élevé",
+        "confidence": "C",
+        "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+      },
+      "target_upper": {
+        "score": 15,
+        "impact": 3,
+        "raw_band": "Élevé",
+        "decision_band": "Élevé",
+        "confidence": "C",
+        "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+      },
+      "target_ordinary_acceptable_now": false,
+      "additional_treatment_need": "Compléter les preuves/périmètres et limiter la gravité avant toute acceptation",
+      "risk_owner": "Sinistres"
+    },
+    {
+      "risk_id": "R08",
+      "priority_rank": 8,
+      "title": "Réutilisation indue de données par le centre d’appels étranger",
+      "current_central": {
+        "score": 12,
+        "impact": 4,
+        "raw_band": "Élevé",
+        "decision_band": "Élevé",
+        "confidence": "C",
+        "acceptance": "Suspendue pour la pratique dépendant de la vérification juridique"
+      },
+      "current_upper": {
+        "score": 20,
+        "impact": 5,
+        "raw_band": "Critique",
+        "decision_band": "Critique",
+        "confidence": "C",
+        "acceptance": "Suspendue pour la pratique dépendant de la vérification juridique"
+      },
+      "route": {
+        "central_band": "Élevé",
+        "upper_working_band": "Critique",
+        "authority": "Conseil",
+        "ordinary_acceptance_allowed": false,
+        "temporary_max_days": 30,
+        "first_review_max_days": 7,
+        "escalation_due": "Alerte DG/RSSI immédiate, saisine Conseil sous24 h",
+        "quality_gate": "ConfianceC ; pas acceptation ordinaire. Décision provisoire seulement sous autorité, bornes et conditions.",
+        "legal_gate": "Pratique juridiquement non résolue : acceptation suspendue jusqu’à avis conformité.",
+        "legal_restrictions": "Les délais sont plafonds proposés à compter d’une vraie signatureD, pas accord donné ni autorisation de pratiquer un acte illicite.",
+        "implementation_horizon_is_not_acceptance_duration": true
+      },
+      "acceptable_ordinary": false,
+      "requires_treatment": true,
+      "requires_escalation": true,
+      "proposed_disposition": "Réduction financée et exposition restante à escalader",
+      "legal_obligation_ids": [
+        "J01",
+        "J02",
+        "J03",
+        "J04",
+        "J10",
+        "J11"
+      ],
+      "options": {
+        "reduction": {
+          "funded_measures": [
+            "M12"
+          ],
+          "unfunded_candidates": [
+            "M10"
+          ],
+          "status": "Recommandée ; limites et cible conditionnelle documentées"
+        },
+        "avoidance": {
+          "option": "Restreindre les flux/écritures dont la licéité et les garanties ne peuvent être établies après instruction conformité ; absence de pièce seule ne prouve pas l’illégalité.",
+          "status": "Option sélective à arbitrer ; coûts/capacité et effets métier à établir, non mise en œuvre"
+        },
+        "sharing": {
+          "option": "Examiner assurance cyber/fraude, responsabilités et indemnisation contractuelles avec franchises, exclusions, plafonds, pays, couverture des prestataires et capacité de paiement.",
+          "status": "Non choisi sans police/devis ; aucun coût, gain V/I ou transfert d’obligation présumé. Clauses M12 ne remplacent pas les contrôles."
+        },
+        "retention": {
+          "option": "Maintien temporaire explicite seulement, avec conditions, date d’expiration et revue ; jamais silence ni acceptation12 mois par le plan.",
+          "status": "Non approuvée ; circuit de borne haute et licéité impérative. Aucun risque actuel acceptable ordinairement."
+        }
+      },
+      "target_central": {
+        "score": 12,
+        "impact": 4,
+        "raw_band": "Élevé",
+        "decision_band": "Élevé",
+        "confidence": "C",
+        "acceptance": "Suspendue pour la pratique dépendant de la vérification juridique"
+      },
+      "target_upper": {
+        "score": 20,
+        "impact": 5,
+        "raw_band": "Critique",
+        "decision_band": "Critique",
+        "confidence": "C",
+        "acceptance": "Suspendue pour la pratique dépendant de la vérification juridique"
+      },
+      "target_ordinary_acceptable_now": false,
+      "additional_treatment_need": "M10",
+      "risk_owner": "Distribution ; Sinistres associé pour les données RIB"
+    },
+    {
+      "risk_id": "R03",
+      "priority_rank": 9,
+      "title": "Altération de garanties via un accès privilégié éditeur",
+      "current_central": {
+        "score": 12,
+        "impact": 4,
+        "raw_band": "Élevé",
+        "decision_band": "Élevé",
+        "confidence": "C",
+        "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+      },
+      "current_upper": {
+        "score": 16,
+        "impact": 4,
+        "raw_band": "Critique",
+        "decision_band": "Critique",
+        "confidence": "C",
+        "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+      },
+      "route": {
+        "central_band": "Élevé",
+        "upper_working_band": "Critique",
+        "authority": "Conseil",
+        "ordinary_acceptance_allowed": false,
+        "temporary_max_days": 30,
+        "first_review_max_days": 7,
+        "escalation_due": "Alerte DG/RSSI immédiate, saisine Conseil sous24 h",
+        "quality_gate": "ConfianceC ; pas acceptation ordinaire. Décision provisoire seulement sous autorité, bornes et conditions.",
+        "legal_gate": "Aucun manquement impératif confirmé par le dossier ; tout écart applicable confirmé impose régularisation, sans dérogation par score.",
+        "legal_restrictions": "Les délais sont plafonds proposés à compter d’une vraie signatureD, pas accord donné ni autorisation de pratiquer un acte illicite.",
+        "implementation_horizon_is_not_acceptance_duration": true
+      },
+      "acceptable_ordinary": false,
+      "requires_treatment": true,
+      "requires_escalation": true,
+      "proposed_disposition": "Réduction financée et exposition restante à escalader",
+      "legal_obligation_ids": [
+        "J01",
+        "J05",
+        "J06",
+        "J08",
+        "J11"
+      ],
+      "options": {
+        "reduction": {
+          "funded_measures": [
+            "M02",
+            "M04",
+            "M12"
+          ],
+          "unfunded_candidates": [
+            "M01"
+          ],
+          "status": "Recommandée ; limites et cible conditionnelle documentées"
+        },
+        "avoidance": {
+          "option": "Suspendre les sessions éditeur non nominatives/non supervisées ; organiser une maintenance compatible, après validation du métier.",
+          "status": "Option sélective à arbitrer ; coûts/capacité et effets métier à établir, non mise en œuvre"
+        },
+        "sharing": {
+          "option": "Examiner assurance cyber/fraude, responsabilités et indemnisation contractuelles avec franchises, exclusions, plafonds, pays, couverture des prestataires et capacité de paiement.",
+          "status": "Non choisi sans police/devis ; aucun coût, gain V/I ou transfert d’obligation présumé. Clauses M12 ne remplacent pas les contrôles."
+        },
+        "retention": {
+          "option": "Maintien temporaire explicite seulement, avec conditions, date d’expiration et revue ; jamais silence ni acceptation12 mois par le plan.",
+          "status": "Non approuvée ; circuit de borne haute et licéité impérative. Aucun risque actuel acceptable ordinairement."
+        }
+      },
+      "target_central": {
+        "score": 8,
+        "impact": 4,
+        "raw_band": "Modéré",
+        "decision_band": "Élevé",
+        "confidence": "C",
+        "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+      },
+      "target_upper": {
+        "score": 16,
+        "impact": 4,
+        "raw_band": "Critique",
+        "decision_band": "Critique",
+        "confidence": "C",
+        "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+      },
+      "target_ordinary_acceptable_now": false,
+      "additional_treatment_need": "M01",
+      "risk_owner": "Distribution"
+    },
+    {
+      "risk_id": "R11",
+      "priority_rank": 10,
+      "title": "Panne du fournisseur cloud ou d’une dépendance d’accès",
+      "current_central": {
+        "score": 12,
+        "impact": 4,
+        "raw_band": "Élevé",
+        "decision_band": "Élevé",
+        "confidence": "C",
+        "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+      },
+      "current_upper": {
+        "score": 20,
+        "impact": 5,
+        "raw_band": "Critique",
+        "decision_band": "Critique",
+        "confidence": "C",
+        "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+      },
+      "route": {
+        "central_band": "Élevé",
+        "upper_working_band": "Critique",
+        "authority": "Conseil",
+        "ordinary_acceptance_allowed": false,
+        "temporary_max_days": 30,
+        "first_review_max_days": 7,
+        "escalation_due": "Alerte DG/RSSI immédiate, saisine Conseil sous24 h",
+        "quality_gate": "ConfianceC ; pas acceptation ordinaire. Décision provisoire seulement sous autorité, bornes et conditions.",
+        "legal_gate": "Aucun manquement impératif confirmé par le dossier ; tout écart applicable confirmé impose régularisation, sans dérogation par score.",
+        "legal_restrictions": "Les délais sont plafonds proposés à compter d’une vraie signatureD, pas accord donné ni autorisation de pratiquer un acte illicite.",
+        "implementation_horizon_is_not_acceptance_duration": true
+      },
+      "acceptable_ordinary": false,
+      "requires_treatment": true,
+      "requires_escalation": true,
+      "proposed_disposition": "Réduction financée et exposition restante à escalader",
+      "legal_obligation_ids": [
+        "J02",
+        "J08",
+        "J09",
+        "J11"
+      ],
+      "options": {
+        "reduction": {
+          "funded_measures": [
+            "M09",
+            "M12"
+          ],
+          "unfunded_candidates": [
+            "M01",
+            "M10"
+          ],
+          "status": "Recommandée ; limites et cible conditionnelle documentées"
+        },
+        "avoidance": {
+          "option": "Réversibilité ou autre fournisseur seulement après devis et preuve de capacité ; aucune migration de remplacement financée implicitement.",
+          "status": "Option sélective à arbitrer ; coûts/capacité et effets métier à établir, non mise en œuvre"
+        },
+        "sharing": {
+          "option": "Examiner assurance cyber/fraude, responsabilités et indemnisation contractuelles avec franchises, exclusions, plafonds, pays, couverture des prestataires et capacité de paiement.",
+          "status": "Non choisi sans police/devis ; aucun coût, gain V/I ou transfert d’obligation présumé. Clauses M12 ne remplacent pas les contrôles."
+        },
+        "retention": {
+          "option": "Maintien temporaire explicite seulement, avec conditions, date d’expiration et revue ; jamais silence ni acceptation12 mois par le plan.",
+          "status": "Non approuvée ; circuit de borne haute et licéité impérative. Aucun risque actuel acceptable ordinairement."
+        }
+      },
+      "target_central": {
+        "score": 12,
+        "impact": 4,
+        "raw_band": "Élevé",
+        "decision_band": "Élevé",
+        "confidence": "C",
+        "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+      },
+      "target_upper": {
+        "score": 20,
+        "impact": 5,
+        "raw_band": "Critique",
+        "decision_band": "Critique",
+        "confidence": "C",
+        "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+      },
+      "target_ordinary_acceptable_now": false,
+      "additional_treatment_need": "M01, M10",
+      "risk_owner": "Sinistres ; Distribution associée et coordination DG"
+    },
+    {
+      "risk_id": "R09",
+      "priority_rank": 11,
+      "title": "Saturation malveillante du service mobile",
+      "current_central": {
+        "score": 12,
+        "impact": 3,
+        "raw_band": "Élevé",
+        "decision_band": "Élevé",
+        "confidence": "C",
+        "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+      },
+      "current_upper": {
+        "score": 20,
+        "impact": 4,
+        "raw_band": "Critique",
+        "decision_band": "Critique",
+        "confidence": "C",
+        "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+      },
+      "route": {
+        "central_band": "Élevé",
+        "upper_working_band": "Critique",
+        "authority": "Conseil",
+        "ordinary_acceptance_allowed": false,
+        "temporary_max_days": 30,
+        "first_review_max_days": 7,
+        "escalation_due": "Alerte DG/RSSI immédiate, saisine Conseil sous24 h",
+        "quality_gate": "ConfianceC ; pas acceptation ordinaire. Décision provisoire seulement sous autorité, bornes et conditions.",
+        "legal_gate": "Aucun manquement impératif confirmé par le dossier ; tout écart applicable confirmé impose régularisation, sans dérogation par score.",
+        "legal_restrictions": "Les délais sont plafonds proposés à compter d’une vraie signatureD, pas accord donné ni autorisation de pratiquer un acte illicite.",
+        "implementation_horizon_is_not_acceptance_duration": true
+      },
+      "acceptable_ordinary": false,
+      "requires_treatment": true,
+      "requires_escalation": true,
+      "proposed_disposition": "Réduction différée non financée ; maintien temporaire à demander ou évitement ciblé à instruire",
+      "legal_obligation_ids": [
+        "J08",
+        "J09",
+        "J10"
+      ],
+      "options": {
+        "reduction": {
+          "funded_measures": [],
+          "unfunded_candidates": [
+            "M01",
+            "M08",
+            "M10"
+          ],
+          "status": "Recommandée ; limites et cible conditionnelle documentées"
+        },
+        "avoidance": {
+          "option": "Suspendre temporairement une fonction attaquée si cela réduit les dommages et qu’une capacité alternative est démontrée ; pas déviation gratuite présumée.",
+          "status": "Option sélective à arbitrer ; coûts/capacité et effets métier à établir, non mise en œuvre"
+        },
+        "sharing": {
+          "option": "Examiner assurance cyber/fraude, responsabilités et indemnisation contractuelles avec franchises, exclusions, plafonds, pays, couverture des prestataires et capacité de paiement.",
+          "status": "Non choisi sans police/devis ; aucun coût, gain V/I ou transfert d’obligation présumé. Clauses M12 ne remplacent pas les contrôles."
+        },
+        "retention": {
+          "option": "Maintien temporaire explicite seulement, avec conditions, date d’expiration et revue ; jamais silence ni acceptation12 mois par le plan.",
+          "status": "Non approuvée ; circuit de borne haute et licéité impérative. Aucun risque actuel acceptable ordinairement."
+        }
+      },
+      "target_central": {
+        "score": 12,
+        "impact": 3,
+        "raw_band": "Élevé",
+        "decision_band": "Élevé",
+        "confidence": "C",
+        "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+      },
+      "target_upper": {
+        "score": 20,
+        "impact": 4,
+        "raw_band": "Critique",
+        "decision_band": "Critique",
+        "confidence": "C",
+        "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+      },
+      "target_ordinary_acceptable_now": false,
+      "additional_treatment_need": "M01, M08, M10",
+      "risk_owner": "Distribution"
+    },
+    {
+      "risk_id": "R10",
+      "priority_rank": 12,
+      "title": "Indemnisation d’un faux sinistre à partir d’images manipulées",
+      "current_central": {
+        "score": 12,
+        "impact": 3,
+        "raw_band": "Élevé",
+        "decision_band": "Élevé",
+        "confidence": "C",
+        "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+      },
+      "current_upper": {
+        "score": 15,
+        "impact": 3,
+        "raw_band": "Élevé",
+        "decision_band": "Élevé",
+        "confidence": "C",
+        "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+      },
+      "route": {
+        "central_band": "Élevé",
+        "upper_working_band": "Élevé",
+        "authority": "DG sous délégation Conseil",
+        "ordinary_acceptance_allowed": false,
+        "temporary_max_days": 90,
+        "first_review_max_days": 30,
+        "escalation_due": "DG sous2 jours ouvrés ; comité/Conseil informé sous10 jours ouvrés",
+        "quality_gate": "ConfianceC ; pas acceptation ordinaire. Décision provisoire seulement sous autorité, bornes et conditions.",
+        "legal_gate": "Aucun manquement impératif confirmé par le dossier ; tout écart applicable confirmé impose régularisation, sans dérogation par score.",
+        "legal_restrictions": "Les délais sont plafonds proposés à compter d’une vraie signatureD, pas accord donné ni autorisation de pratiquer un acte illicite.",
+        "implementation_horizon_is_not_acceptance_duration": true
+      },
+      "acceptable_ordinary": false,
+      "requires_treatment": true,
+      "requires_escalation": true,
+      "proposed_disposition": "Réduction différée non financée ; maintien temporaire à demander ou évitement ciblé à instruire",
+      "legal_obligation_ids": [
+        "J05",
+        "J06",
+        "J08"
+      ],
+      "options": {
+        "reduction": {
+          "funded_measures": [],
+          "unfunded_candidates": [
+            "M06"
+          ],
+          "status": "Recommandée ; limites et cible conditionnelle documentées"
+        },
+        "avoidance": {
+          "option": "Refuser l’approbation automatique d’un dossier non étayé après avis métier/juridique ; charge d’expertise et droits de l’assuré à chiffrer.",
+          "status": "Option sélective à arbitrer ; coûts/capacité et effets métier à établir, non mise en œuvre"
+        },
+        "sharing": {
+          "option": "Examiner assurance cyber/fraude, responsabilités et indemnisation contractuelles avec franchises, exclusions, plafonds, pays, couverture des prestataires et capacité de paiement.",
+          "status": "Non choisi sans police/devis ; aucun coût, gain V/I ou transfert d’obligation présumé. Clauses M12 ne remplacent pas les contrôles."
+        },
+        "retention": {
+          "option": "Maintien temporaire explicite seulement, avec conditions, date d’expiration et revue ; jamais silence ni acceptation12 mois par le plan.",
+          "status": "Non approuvée ; circuit de borne haute et licéité impérative. Aucun risque actuel acceptable ordinairement."
+        }
+      },
+      "target_central": {
+        "score": 12,
+        "impact": 3,
+        "raw_band": "Élevé",
+        "decision_band": "Élevé",
+        "confidence": "C",
+        "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+      },
+      "target_upper": {
+        "score": 15,
+        "impact": 3,
+        "raw_band": "Élevé",
+        "decision_band": "Élevé",
+        "confidence": "C",
+        "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+      },
+      "target_ordinary_acceptable_now": false,
+      "additional_treatment_need": "M06",
+      "risk_owner": "Antifraude ; Sinistres responsable du paiement"
+    }
+  ]
+}

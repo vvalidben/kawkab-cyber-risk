@@ -1,0 +1,28 @@
+{
+  "source_slide": 7,
+  "business_tolerances": [
+    {
+      "service": "Déclaration de sinistre",
+      "maximum_interruption_hours": 8,
+      "tolerated_data_loss_minutes": 30
+    },
+    {
+      "service": "Règlements",
+      "maximum_interruption_hours": 24,
+      "tolerated_data_loss_minutes": 60
+    },
+    {
+      "service": "Émission de contrats",
+      "maximum_interruption_hours": 48,
+      "tolerated_data_loss_minutes": 240
+    }
+  ],
+  "test_march_2026": {
+    "core_failover_hours": 12,
+    "core_measured_loss_minutes": 60,
+    "ged_host_test_report_provided": true,
+    "mobile_tested": false
+  },
+  "replication_core_minutes": 30,
+  "caution": "Ces tolérances métier ne sont pas des RTO/RPO approuvés. La bascule ne démontre pas une restauration sûre après compromission."
+}

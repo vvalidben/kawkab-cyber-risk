@@ -1,0 +1,3644 @@
+{
+  "date": "2026-12-19",
+  "sprint": 8,
+  "checks_passed": 725,
+  "checks_total": 725,
+  "status": "PASS",
+  "pptx": "C:\\projet magement des risques\\kawkab-cyber-risk\\deliverables\\soumission_finale\\Kawkab_Assurances_Soumission_Final.pptx",
+  "pptx_sha256": "70d17f2941c7afcaa57e0cbf2503b1cc8c485f37f68fd379ddb5670ea412532d",
+  "main_slides": 22,
+  "appendix_slides": 62,
+  "planned_presentation_seconds": 1200,
+  "checks": [
+    {
+      "check": "Le fichier PowerPoint final existe et dépasse 100 ko",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Archive PPTX intègre",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Ordre et nombre : 22 principales et 62 annexes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Format 16:9, 960 par 540 points",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "01 : titre et contenu présents",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "01 : statut principale / annexe correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "01 : tableau éditable requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "01 : graphique natif requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "01 : diapositive non aplatie",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "01 : notes substantielles et sources conservées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "01 : titres de notes gras et puces natives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "01 : intervenant et durée dans les notes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "02 : titre et contenu présents",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "02 : statut principale / annexe correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "02 : tableau éditable requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "02 : graphique natif requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "02 : diapositive non aplatie",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "02 : notes substantielles et sources conservées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "02 : titres de notes gras et puces natives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "02 : intervenant et durée dans les notes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "03 : titre et contenu présents",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "03 : statut principale / annexe correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "03 : tableau éditable requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "03 : graphique natif requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "03 : diapositive non aplatie",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "03 : notes substantielles et sources conservées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "03 : titres de notes gras et puces natives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "03 : intervenant et durée dans les notes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "04 : titre et contenu présents",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "04 : statut principale / annexe correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "04 : tableau éditable requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "04 : graphique natif requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "04 : diapositive non aplatie",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "04 : notes substantielles et sources conservées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "04 : titres de notes gras et puces natives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "04 : intervenant et durée dans les notes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "05 : titre et contenu présents",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "05 : statut principale / annexe correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "05 : tableau éditable requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "05 : graphique natif requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "05 : diapositive non aplatie",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "05 : notes substantielles et sources conservées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "05 : titres de notes gras et puces natives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "05 : intervenant et durée dans les notes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "06 : titre et contenu présents",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "06 : statut principale / annexe correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "06 : tableau éditable requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "06 : graphique natif requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "06 : diapositive non aplatie",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "06 : notes substantielles et sources conservées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "06 : titres de notes gras et puces natives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "06 : intervenant et durée dans les notes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "07 : titre et contenu présents",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "07 : statut principale / annexe correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "07 : tableau éditable requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "07 : graphique natif requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "07 : diapositive non aplatie",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "07 : notes substantielles et sources conservées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "07 : titres de notes gras et puces natives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "07 : intervenant et durée dans les notes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "08 : titre et contenu présents",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "08 : statut principale / annexe correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "08 : tableau éditable requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "08 : graphique natif requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "08 : diapositive non aplatie",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "08 : notes substantielles et sources conservées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "08 : titres de notes gras et puces natives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "08 : intervenant et durée dans les notes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "09 : titre et contenu présents",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "09 : statut principale / annexe correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "09 : tableau éditable requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "09 : graphique natif requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "09 : diapositive non aplatie",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "09 : notes substantielles et sources conservées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "09 : titres de notes gras et puces natives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "09 : intervenant et durée dans les notes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "10 : titre et contenu présents",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "10 : statut principale / annexe correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "10 : tableau éditable requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "10 : graphique natif requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "10 : diapositive non aplatie",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "10 : notes substantielles et sources conservées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "10 : titres de notes gras et puces natives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "10 : intervenant et durée dans les notes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "11 : titre et contenu présents",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "11 : statut principale / annexe correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "11 : tableau éditable requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "11 : graphique natif requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "11 : valeurs tracées, catégories et cellules sources concordantes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "11 : diapositive non aplatie",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "11 : notes substantielles et sources conservées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "11 : titres de notes gras et puces natives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "11 : intervenant et durée dans les notes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "12 : titre et contenu présents",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "12 : statut principale / annexe correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "12 : tableau éditable requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "12 : graphique natif requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "12 : valeurs tracées, catégories et cellules sources concordantes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "12 : diapositive non aplatie",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "12 : notes substantielles et sources conservées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "12 : titres de notes gras et puces natives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "12 : intervenant et durée dans les notes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "13 : titre et contenu présents",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "13 : statut principale / annexe correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "13 : tableau éditable requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "13 : graphique natif requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "13 : diapositive non aplatie",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "13 : notes substantielles et sources conservées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "13 : titres de notes gras et puces natives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "13 : intervenant et durée dans les notes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "14 : titre et contenu présents",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "14 : statut principale / annexe correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "14 : tableau éditable requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "14 : graphique natif requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "14 : diapositive non aplatie",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "14 : notes substantielles et sources conservées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "14 : titres de notes gras et puces natives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "14 : intervenant et durée dans les notes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "15 : titre et contenu présents",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "15 : statut principale / annexe correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "15 : tableau éditable requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "15 : graphique natif requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "15 : diapositive non aplatie",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "15 : notes substantielles et sources conservées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "15 : titres de notes gras et puces natives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "15 : intervenant et durée dans les notes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "16 : titre et contenu présents",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "16 : statut principale / annexe correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "16 : tableau éditable requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "16 : graphique natif requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "16 : diapositive non aplatie",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "16 : notes substantielles et sources conservées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "16 : titres de notes gras et puces natives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "16 : intervenant et durée dans les notes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "17 : titre et contenu présents",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "17 : statut principale / annexe correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "17 : tableau éditable requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "17 : graphique natif requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "17 : diapositive non aplatie",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "17 : notes substantielles et sources conservées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "17 : titres de notes gras et puces natives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "17 : intervenant et durée dans les notes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "18 : titre et contenu présents",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "18 : statut principale / annexe correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "18 : tableau éditable requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "18 : graphique natif requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "18 : diapositive non aplatie",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "18 : notes substantielles et sources conservées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "18 : titres de notes gras et puces natives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "18 : intervenant et durée dans les notes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "19 : titre et contenu présents",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "19 : statut principale / annexe correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "19 : tableau éditable requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "19 : graphique natif requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "19 : diapositive non aplatie",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "19 : notes substantielles et sources conservées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "19 : titres de notes gras et puces natives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "19 : intervenant et durée dans les notes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "20 : titre et contenu présents",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "20 : statut principale / annexe correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "20 : tableau éditable requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "20 : graphique natif requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "20 : diapositive non aplatie",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "20 : notes substantielles et sources conservées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "20 : titres de notes gras et puces natives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "20 : intervenant et durée dans les notes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "21 : titre et contenu présents",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "21 : statut principale / annexe correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "21 : tableau éditable requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "21 : graphique natif requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "21 : diapositive non aplatie",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "21 : notes substantielles et sources conservées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "21 : titres de notes gras et puces natives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "21 : intervenant et durée dans les notes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "22 : titre et contenu présents",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "22 : statut principale / annexe correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "22 : tableau éditable requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "22 : graphique natif requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "22 : diapositive non aplatie",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "22 : notes substantielles et sources conservées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "22 : titres de notes gras et puces natives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "22 : intervenant et durée dans les notes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "23 : titre et contenu présents",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "23 : statut principale / annexe correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "23 : tableau éditable requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "23 : graphique natif requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "23 : diapositive non aplatie",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "23 : notes substantielles et sources conservées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "23 : titres de notes gras et puces natives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "24 : titre et contenu présents",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "24 : statut principale / annexe correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "24 : tableau éditable requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "24 : graphique natif requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "24 : diapositive non aplatie",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "24 : notes substantielles et sources conservées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "24 : titres de notes gras et puces natives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "25 : titre et contenu présents",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "25 : statut principale / annexe correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "25 : tableau éditable requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "25 : graphique natif requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "25 : diapositive non aplatie",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "25 : notes substantielles et sources conservées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "25 : titres de notes gras et puces natives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "26 : titre et contenu présents",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "26 : statut principale / annexe correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "26 : tableau éditable requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "26 : graphique natif requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "26 : diapositive non aplatie",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "26 : notes substantielles et sources conservées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "26 : titres de notes gras et puces natives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "27 : titre et contenu présents",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "27 : statut principale / annexe correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "27 : tableau éditable requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "27 : graphique natif requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "27 : diapositive non aplatie",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "27 : notes substantielles et sources conservées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "27 : titres de notes gras et puces natives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "28 : titre et contenu présents",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "28 : statut principale / annexe correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "28 : tableau éditable requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "28 : graphique natif requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "28 : diapositive non aplatie",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "28 : notes substantielles et sources conservées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "28 : titres de notes gras et puces natives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "29 : titre et contenu présents",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "29 : statut principale / annexe correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "29 : tableau éditable requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "29 : graphique natif requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "29 : diapositive non aplatie",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "29 : notes substantielles et sources conservées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "29 : titres de notes gras et puces natives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "30 : titre et contenu présents",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "30 : statut principale / annexe correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "30 : tableau éditable requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "30 : graphique natif requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "30 : diapositive non aplatie",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "30 : notes substantielles et sources conservées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "30 : titres de notes gras et puces natives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "31 : titre et contenu présents",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "31 : statut principale / annexe correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "31 : tableau éditable requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "31 : graphique natif requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "31 : diapositive non aplatie",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "31 : notes substantielles et sources conservées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "31 : titres de notes gras et puces natives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "32 : titre et contenu présents",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "32 : statut principale / annexe correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "32 : tableau éditable requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "32 : graphique natif requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "32 : diapositive non aplatie",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "32 : notes substantielles et sources conservées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "32 : titres de notes gras et puces natives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "33 : titre et contenu présents",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "33 : statut principale / annexe correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "33 : tableau éditable requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "33 : graphique natif requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "33 : diapositive non aplatie",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "33 : notes substantielles et sources conservées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "33 : titres de notes gras et puces natives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "34 : titre et contenu présents",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "34 : statut principale / annexe correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "34 : tableau éditable requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "34 : graphique natif requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "34 : diapositive non aplatie",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "34 : notes substantielles et sources conservées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "34 : titres de notes gras et puces natives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "35 : titre et contenu présents",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "35 : statut principale / annexe correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "35 : tableau éditable requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "35 : graphique natif requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "35 : diapositive non aplatie",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "35 : notes substantielles et sources conservées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "35 : titres de notes gras et puces natives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "36 : titre et contenu présents",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "36 : statut principale / annexe correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "36 : tableau éditable requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "36 : graphique natif requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "36 : diapositive non aplatie",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "36 : notes substantielles et sources conservées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "36 : titres de notes gras et puces natives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "37 : titre et contenu présents",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "37 : statut principale / annexe correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "37 : tableau éditable requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "37 : graphique natif requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "37 : diapositive non aplatie",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "37 : notes substantielles et sources conservées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "37 : titres de notes gras et puces natives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "38 : titre et contenu présents",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "38 : statut principale / annexe correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "38 : tableau éditable requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "38 : graphique natif requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "38 : diapositive non aplatie",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "38 : notes substantielles et sources conservées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "38 : titres de notes gras et puces natives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "39 : titre et contenu présents",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "39 : statut principale / annexe correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "39 : tableau éditable requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "39 : graphique natif requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "39 : diapositive non aplatie",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "39 : notes substantielles et sources conservées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "39 : titres de notes gras et puces natives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "40 : titre et contenu présents",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "40 : statut principale / annexe correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "40 : tableau éditable requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "40 : graphique natif requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "40 : diapositive non aplatie",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "40 : notes substantielles et sources conservées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "40 : titres de notes gras et puces natives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "41 : titre et contenu présents",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "41 : statut principale / annexe correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "41 : tableau éditable requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "41 : graphique natif requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "41 : diapositive non aplatie",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "41 : notes substantielles et sources conservées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "41 : titres de notes gras et puces natives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "42 : titre et contenu présents",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "42 : statut principale / annexe correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "42 : tableau éditable requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "42 : graphique natif requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "42 : diapositive non aplatie",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "42 : notes substantielles et sources conservées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "42 : titres de notes gras et puces natives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "43 : titre et contenu présents",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "43 : statut principale / annexe correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "43 : tableau éditable requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "43 : graphique natif requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "43 : diapositive non aplatie",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "43 : notes substantielles et sources conservées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "43 : titres de notes gras et puces natives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "44 : titre et contenu présents",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "44 : statut principale / annexe correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "44 : tableau éditable requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "44 : graphique natif requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "44 : diapositive non aplatie",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "44 : notes substantielles et sources conservées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "44 : titres de notes gras et puces natives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "45 : titre et contenu présents",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "45 : statut principale / annexe correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "45 : tableau éditable requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "45 : graphique natif requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "45 : diapositive non aplatie",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "45 : notes substantielles et sources conservées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "45 : titres de notes gras et puces natives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "46 : titre et contenu présents",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "46 : statut principale / annexe correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "46 : tableau éditable requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "46 : graphique natif requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "46 : diapositive non aplatie",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "46 : notes substantielles et sources conservées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "46 : titres de notes gras et puces natives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "47 : titre et contenu présents",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "47 : statut principale / annexe correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "47 : tableau éditable requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "47 : graphique natif requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "47 : diapositive non aplatie",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "47 : notes substantielles et sources conservées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "47 : titres de notes gras et puces natives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "48 : titre et contenu présents",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "48 : statut principale / annexe correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "48 : tableau éditable requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "48 : graphique natif requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "48 : diapositive non aplatie",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "48 : notes substantielles et sources conservées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "48 : titres de notes gras et puces natives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "49 : titre et contenu présents",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "49 : statut principale / annexe correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "49 : tableau éditable requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "49 : graphique natif requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "49 : diapositive non aplatie",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "49 : notes substantielles et sources conservées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "49 : titres de notes gras et puces natives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "50 : titre et contenu présents",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "50 : statut principale / annexe correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "50 : tableau éditable requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "50 : graphique natif requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "50 : diapositive non aplatie",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "50 : notes substantielles et sources conservées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "50 : titres de notes gras et puces natives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "51 : titre et contenu présents",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "51 : statut principale / annexe correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "51 : tableau éditable requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "51 : graphique natif requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "51 : diapositive non aplatie",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "51 : notes substantielles et sources conservées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "51 : titres de notes gras et puces natives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "52 : titre et contenu présents",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "52 : statut principale / annexe correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "52 : tableau éditable requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "52 : graphique natif requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "52 : diapositive non aplatie",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "52 : notes substantielles et sources conservées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "52 : titres de notes gras et puces natives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "53 : titre et contenu présents",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "53 : statut principale / annexe correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "53 : tableau éditable requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "53 : graphique natif requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "53 : diapositive non aplatie",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "53 : notes substantielles et sources conservées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "53 : titres de notes gras et puces natives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "54 : titre et contenu présents",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "54 : statut principale / annexe correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "54 : tableau éditable requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "54 : graphique natif requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "54 : diapositive non aplatie",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "54 : notes substantielles et sources conservées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "54 : titres de notes gras et puces natives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "55 : titre et contenu présents",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "55 : statut principale / annexe correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "55 : tableau éditable requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "55 : graphique natif requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "55 : diapositive non aplatie",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "55 : notes substantielles et sources conservées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "55 : titres de notes gras et puces natives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "56 : titre et contenu présents",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "56 : statut principale / annexe correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "56 : tableau éditable requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "56 : graphique natif requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "56 : diapositive non aplatie",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "56 : notes substantielles et sources conservées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "56 : titres de notes gras et puces natives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "57 : titre et contenu présents",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "57 : statut principale / annexe correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "57 : tableau éditable requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "57 : graphique natif requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "57 : diapositive non aplatie",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "57 : notes substantielles et sources conservées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "57 : titres de notes gras et puces natives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "58 : titre et contenu présents",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "58 : statut principale / annexe correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "58 : tableau éditable requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "58 : graphique natif requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "58 : diapositive non aplatie",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "58 : notes substantielles et sources conservées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "58 : titres de notes gras et puces natives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "59 : titre et contenu présents",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "59 : statut principale / annexe correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "59 : tableau éditable requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "59 : graphique natif requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "59 : diapositive non aplatie",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "59 : notes substantielles et sources conservées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "59 : titres de notes gras et puces natives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "60 : titre et contenu présents",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "60 : statut principale / annexe correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "60 : tableau éditable requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "60 : graphique natif requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "60 : diapositive non aplatie",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "60 : notes substantielles et sources conservées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "60 : titres de notes gras et puces natives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "61 : titre et contenu présents",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "61 : statut principale / annexe correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "61 : tableau éditable requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "61 : graphique natif requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "61 : diapositive non aplatie",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "61 : notes substantielles et sources conservées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "61 : titres de notes gras et puces natives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "62 : titre et contenu présents",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "62 : statut principale / annexe correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "62 : tableau éditable requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "62 : graphique natif requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "62 : diapositive non aplatie",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "62 : notes substantielles et sources conservées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "62 : titres de notes gras et puces natives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "63 : titre et contenu présents",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "63 : statut principale / annexe correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "63 : tableau éditable requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "63 : graphique natif requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "63 : valeurs tracées, catégories et cellules sources concordantes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "63 : diapositive non aplatie",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "63 : notes substantielles et sources conservées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "63 : titres de notes gras et puces natives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "64 : titre et contenu présents",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "64 : statut principale / annexe correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "64 : tableau éditable requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "64 : graphique natif requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "64 : valeurs tracées, catégories et cellules sources concordantes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "64 : diapositive non aplatie",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "64 : notes substantielles et sources conservées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "64 : titres de notes gras et puces natives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "65 : titre et contenu présents",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "65 : statut principale / annexe correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "65 : tableau éditable requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "65 : graphique natif requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "65 : diapositive non aplatie",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "65 : notes substantielles et sources conservées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "65 : titres de notes gras et puces natives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "66 : titre et contenu présents",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "66 : statut principale / annexe correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "66 : tableau éditable requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "66 : graphique natif requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "66 : diapositive non aplatie",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "66 : notes substantielles et sources conservées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "66 : titres de notes gras et puces natives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "67 : titre et contenu présents",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "67 : statut principale / annexe correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "67 : tableau éditable requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "67 : graphique natif requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "67 : diapositive non aplatie",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "67 : notes substantielles et sources conservées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "67 : titres de notes gras et puces natives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "68 : titre et contenu présents",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "68 : statut principale / annexe correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "68 : tableau éditable requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "68 : graphique natif requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "68 : diapositive non aplatie",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "68 : notes substantielles et sources conservées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "68 : titres de notes gras et puces natives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "69 : titre et contenu présents",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "69 : statut principale / annexe correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "69 : tableau éditable requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "69 : graphique natif requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "69 : diapositive non aplatie",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "69 : notes substantielles et sources conservées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "69 : titres de notes gras et puces natives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "70 : titre et contenu présents",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "70 : statut principale / annexe correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "70 : tableau éditable requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "70 : graphique natif requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "70 : diapositive non aplatie",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "70 : notes substantielles et sources conservées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "70 : titres de notes gras et puces natives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "71 : titre et contenu présents",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "71 : statut principale / annexe correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "71 : tableau éditable requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "71 : graphique natif requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "71 : diapositive non aplatie",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "71 : notes substantielles et sources conservées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "71 : titres de notes gras et puces natives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "72 : titre et contenu présents",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "72 : statut principale / annexe correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "72 : tableau éditable requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "72 : graphique natif requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "72 : diapositive non aplatie",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "72 : notes substantielles et sources conservées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "72 : titres de notes gras et puces natives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "73 : titre et contenu présents",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "73 : statut principale / annexe correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "73 : tableau éditable requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "73 : graphique natif requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "73 : diapositive non aplatie",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "73 : notes substantielles et sources conservées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "73 : titres de notes gras et puces natives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "74 : titre et contenu présents",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "74 : statut principale / annexe correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "74 : tableau éditable requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "74 : graphique natif requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "74 : diapositive non aplatie",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "74 : notes substantielles et sources conservées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "74 : titres de notes gras et puces natives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "75 : titre et contenu présents",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "75 : statut principale / annexe correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "75 : tableau éditable requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "75 : graphique natif requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "75 : diapositive non aplatie",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "75 : notes substantielles et sources conservées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "75 : titres de notes gras et puces natives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "76 : titre et contenu présents",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "76 : statut principale / annexe correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "76 : tableau éditable requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "76 : graphique natif requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "76 : diapositive non aplatie",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "76 : notes substantielles et sources conservées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "76 : titres de notes gras et puces natives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "77 : titre et contenu présents",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "77 : statut principale / annexe correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "77 : tableau éditable requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "77 : graphique natif requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "77 : diapositive non aplatie",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "77 : notes substantielles et sources conservées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "77 : titres de notes gras et puces natives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "78 : titre et contenu présents",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "78 : statut principale / annexe correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "78 : tableau éditable requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "78 : graphique natif requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "78 : diapositive non aplatie",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "78 : notes substantielles et sources conservées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "78 : titres de notes gras et puces natives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "79 : titre et contenu présents",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "79 : statut principale / annexe correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "79 : tableau éditable requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "79 : graphique natif requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "79 : diapositive non aplatie",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "79 : notes substantielles et sources conservées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "79 : titres de notes gras et puces natives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "80 : titre et contenu présents",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "80 : statut principale / annexe correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "80 : tableau éditable requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "80 : graphique natif requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "80 : diapositive non aplatie",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "80 : notes substantielles et sources conservées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "80 : titres de notes gras et puces natives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "81 : titre et contenu présents",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "81 : statut principale / annexe correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "81 : tableau éditable requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "81 : graphique natif requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "81 : diapositive non aplatie",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "81 : notes substantielles et sources conservées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "81 : titres de notes gras et puces natives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "82 : titre et contenu présents",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "82 : statut principale / annexe correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "82 : tableau éditable requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "82 : graphique natif requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "82 : diapositive non aplatie",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "82 : notes substantielles et sources conservées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "82 : titres de notes gras et puces natives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "83 : titre et contenu présents",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "83 : statut principale / annexe correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "83 : tableau éditable requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "83 : graphique natif requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "83 : diapositive non aplatie",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "83 : notes substantielles et sources conservées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "83 : titres de notes gras et puces natives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "84 : titre et contenu présents",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "84 : statut principale / annexe correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "84 : tableau éditable requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "84 : graphique natif requis présent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "84 : diapositive non aplatie",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "84 : notes substantielles et sources conservées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "84 : titres de notes gras et puces natives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Aucun texte de substitution non résolu",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Tailles de texte en points entiers ou demi-points",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "Famille éditable cohérente Arial",
+      "passed": true,
+      "detail": "{'Arial'}"
+    },
+    {
+      "check": "Douze fiches de risque accessibles dans les annexes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "P01–P15 et I01–I05 couverts dans les annexes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Chaque obligation J01–J12 possède sa source précise dans les notes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Les champs conditionnels 05-20/DNSSI/cloud restent visibles",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Décisions non autorisées et cibles conditionnelles visibles",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Budget, marge et non-financement M10 visibles",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R02 : statistiques principales conformes aux résultats sauvegardés",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R05 : statistiques principales conformes aux résultats sauvegardés",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Quatre graphiques natifs livrés",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Chaque graphique dispose d’un classeur incorporé",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Données et source incorporées : ppt/embeddings/Microsoft_Excel_Worksheet2.xlsx",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Données et source incorporées : ppt/embeddings/Microsoft_Excel_Worksheet1.xlsx",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Données et source incorporées : ppt/embeddings/Microsoft_Excel_Worksheet.xlsx",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Données et source incorporées : ppt/embeddings/Microsoft_Excel_Worksheet3.xlsx",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "04 : cellules du tableau fidèles au contenu figé",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "05 : cellules du tableau fidèles au contenu figé",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "06 : cellules du tableau fidèles au contenu figé",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "07 : cellules du tableau fidèles au contenu figé",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "09 : cellules du tableau fidèles au contenu figé",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "10 : cellules du tableau fidèles au contenu figé",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "11 : cellules du tableau fidèles au contenu figé",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "12 : cellules du tableau fidèles au contenu figé",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "15 : cellules du tableau fidèles au contenu figé",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "17 : cellules du tableau fidèles au contenu figé",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "18 : cellules du tableau fidèles au contenu figé",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "19 : cellules du tableau fidèles au contenu figé",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "21 : cellules du tableau fidèles au contenu figé",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "23 : cellules du tableau fidèles au contenu figé",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "24 : cellules du tableau fidèles au contenu figé",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "25 : cellules du tableau fidèles au contenu figé",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "26 : cellules du tableau fidèles au contenu figé",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "27 : cellules du tableau fidèles au contenu figé",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "28 : cellules du tableau fidèles au contenu figé",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "29 : cellules du tableau fidèles au contenu figé",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "30 : cellules du tableau fidèles au contenu figé",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "31 : cellules du tableau fidèles au contenu figé",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "32 : cellules du tableau fidèles au contenu figé",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "33 : cellules du tableau fidèles au contenu figé",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "34 : cellules du tableau fidèles au contenu figé",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "35 : cellules du tableau fidèles au contenu figé",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "36 : cellules du tableau fidèles au contenu figé",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "37 : cellules du tableau fidèles au contenu figé",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "38 : cellules du tableau fidèles au contenu figé",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "39 : cellules du tableau fidèles au contenu figé",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "40 : cellules du tableau fidèles au contenu figé",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "41 : cellules du tableau fidèles au contenu figé",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "42 : cellules du tableau fidèles au contenu figé",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "43 : cellules du tableau fidèles au contenu figé",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "44 : cellules du tableau fidèles au contenu figé",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "45 : cellules du tableau fidèles au contenu figé",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "46 : cellules du tableau fidèles au contenu figé",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "47 : cellules du tableau fidèles au contenu figé",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "48 : cellules du tableau fidèles au contenu figé",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "49 : cellules du tableau fidèles au contenu figé",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "50 : cellules du tableau fidèles au contenu figé",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "51 : cellules du tableau fidèles au contenu figé",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "52 : cellules du tableau fidèles au contenu figé",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "57 : cellules du tableau fidèles au contenu figé",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "58 : cellules du tableau fidèles au contenu figé",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "59 : cellules du tableau fidèles au contenu figé",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "60 : cellules du tableau fidèles au contenu figé",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "61 : cellules du tableau fidèles au contenu figé",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "62 : cellules du tableau fidèles au contenu figé",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "65 : cellules du tableau fidèles au contenu figé",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "66 : cellules du tableau fidèles au contenu figé",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "67 : cellules du tableau fidèles au contenu figé",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "68 : cellules du tableau fidèles au contenu figé",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "69 : cellules du tableau fidèles au contenu figé",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "70 : cellules du tableau fidèles au contenu figé",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "71 : cellules du tableau fidèles au contenu figé",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "72 : cellules du tableau fidèles au contenu figé",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "73 : cellules du tableau fidèles au contenu figé",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "74 : cellules du tableau fidèles au contenu figé",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "75 : cellules du tableau fidèles au contenu figé",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "76 : cellules du tableau fidèles au contenu figé",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "77 : cellules du tableau fidèles au contenu figé",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "78 : cellules du tableau fidèles au contenu figé",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "79 : cellules du tableau fidèles au contenu figé",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "82 : cellules du tableau fidèles au contenu figé",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "83 : cellules du tableau fidèles au contenu figé",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Vingt minutes exactes, couverture comprise",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Quatre personnes, cinq minutes chacune",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Vingt-quatre questions préparées, sélection pour dix minutes et répétition croisée",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Aucun débordement détecté par PowerPoint",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "Scores et résultats gelés égaux aux registres courants",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Modifications du socle uniquement déclarées et originals archivés",
+      "passed": true,
+      "detail": "['analysis/journal_decisions.md', 'analysis/matrice_exigences_validation.md', 'analysis/registre_hypotheses.md', 'analysis/registre_juridique.md', 'data/legal_register.json', 'data/requirements_matrix.json', 'data/risk_assumptions.json', 'data/risk_register.json', 'PROJECT_STATE.md', 'README.md', 'slides/build_content.py', 'slides/build_powerpoint.ps1', 'slides/check_editability.ps1', 'slides/deck_content.json', 'slides/frozen_results.json']"
+    },
+    {
+      "check": "Archive avant Sprint 8 intacte",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Socle numérique inchangé : data/scoring_framework.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Socle numérique inchangé : data/treatment_budget.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Socle numérique inchangé : data/financial_model_inputs.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Socle numérique inchangé : models/financial_models.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Résultats financiers identiques au gel avant Sprint 8",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Audit indépendant numérique et chaîne complète",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Huit sorties réellement reproduites identiques",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Checklist complète : 83 exigences et Sprint 8 explicite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Toutes les cotations et cibles numériques préservées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Revue juridique ciblée réalisée et réserves conservées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Anciennes hypothèses R01/R05/R07 remplacées dans notes actives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Unité visible de sensibilité",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Pas de réduction déjà réalisée suggérée par la synthèse",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Légende de matrice complète",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Fréquences arrondies à zéro explicitement expliquées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Chaque rendu final a été affiché et inspecté",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Édition sur copie de test, sauvegarde et réouverture vérifiées",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "limits": [
+    "Contrôles de restitution, pas tests de contrôles de sécurité ni acceptations réelles.",
+    "Reproduction complète exécutée au Sprint 8 ; paramètres non validés empiriquement.",
+    "Édition/rendu PowerPoint vérifiés via API, compatibilité Google Slides non testée."
+  ]
+}

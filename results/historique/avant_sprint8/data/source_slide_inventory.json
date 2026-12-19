@@ -1,0 +1,191 @@
+[
+  {
+    "source_slide": 1,
+    "title": "Kawkab Assurances : évaluer et réduire l’exposition aux risques cyber",
+    "content_accounted_for": "Cadre académique, quatre consultants, ISO/NIST, PRA/fraude/réglementation.",
+    "extracted_to": "analysis/comprehension_projet.md",
+    "notes_substantive_count": 0,
+    "status": "Texte et données inspectés",
+    "visual_review_path": null
+  },
+  {
+    "source_slide": 2,
+    "title": "Le comité des risques vous mandate",
+    "content_accounted_for": "Mandat, périmètre/exclusions, budget 2,2 MMAD et interdiction d’arrêt en ouverture.",
+    "extracted_to": "analysis/comprehension_projet.md",
+    "notes_substantive_count": 0,
+    "status": "Texte et données inspectés",
+    "visual_review_path": null
+  },
+  {
+    "source_slide": 3,
+    "title": "Un assureur multibranche en transformation",
+    "content_accounted_for": "1,1 M assurés ; 300 000 utilisateurs ; 55 % primes auto ; 420 intermédiaires ; 900 salariés ; trois banques ; 1 200 déclarations/jour ; 70 % santé ; deux sites + cloud.",
+    "extracted_to": "analysis/comprehension_projet.md",
+    "notes_substantive_count": 0,
+    "status": "Texte et données inspectés",
+    "visual_review_path": null
+  },
+  {
+    "source_slide": 4,
+    "title": "Architecture fonctionnelle simplifiée",
+    "content_accounted_for": "Neuf blocs ; six flèches ; sept dépendances transversales ; architecture non technique.",
+    "extracted_to": "analysis/architecture_dependances.md",
+    "notes_substantive_count": 0,
+    "status": "Texte et sens du schéma inspectés",
+    "visual_review_path": "sources/lecture_formes/source_04.png"
+  },
+  {
+    "source_slide": 5,
+    "title": "Éléments d’audit : postes, identité et cloud",
+    "content_accounted_for": "P01–P05 : EDR, IAM, droits, GED et correctifs.",
+    "extracted_to": "data/audit_evidence.json",
+    "notes_substantive_count": 0,
+    "status": "Texte et données inspectés",
+    "visual_review_path": null
+  },
+  {
+    "source_slide": 6,
+    "title": "Éléments d’audit : canaux digitaux et tiers",
+    "content_accounted_for": "P06–P10 : API, signaux antifraude, centre d’appels, SOC et formalités.",
+    "extracted_to": "data/audit_evidence.json",
+    "notes_substantive_count": 0,
+    "status": "Texte et données inspectés",
+    "visual_review_path": null
+  },
+  {
+    "source_slide": 7,
+    "title": "Sauvegardes et reprise",
+    "content_accounted_for": "P11–P15 : réplication, sauvegardes, tests, tolérances métier et crise.",
+    "extracted_to": "data/audit_evidence.json",
+    "notes_substantive_count": 0,
+    "status": "Texte et données inspectés",
+    "visual_review_path": null
+  },
+  {
+    "source_slide": 8,
+    "title": "Incidents et signaux sur les 12 derniers mois",
+    "content_accounted_for": "I01–I05 : incidents avérés et signaux distingués ; pertes et populations.",
+    "extracted_to": "data/incidents.json",
+    "notes_substantive_count": 0,
+    "status": "Texte et données inspectés",
+    "visual_review_path": null
+  },
+  {
+    "source_slide": 9,
+    "title": "Chiffrer deux risques cyber majeurs",
+    "content_accounted_for": "Cinq paramètres de coût indicatifs, unités et précautions ; fréquences à justifier.",
+    "extracted_to": "data/financial_inputs.json",
+    "notes_substantive_count": 0,
+    "status": "Texte et données inspectés",
+    "visual_review_path": null
+  },
+  {
+    "source_slide": 10,
+    "title": "Catalogue de mesures envisageables",
+    "content_accounted_for": "Douze mesures en deux colonnes ; coûts CAPEX + OPEX année 1 ; 2 200 kMAD disponibles.",
+    "extracted_to": "data/candidate_measures.json",
+    "notes_substantive_count": 0,
+    "status": "Texte et tableau de coûts inspectés",
+    "visual_review_path": "sources/lecture_formes/source_10.png"
+  },
+  {
+    "source_slide": 11,
+    "title": "Réglementation et référentiels à investiguer",
+    "content_accounted_for": "ISO, NIST, CNDP/DGSSI et ACAPS ; textes et champs à vérifier.",
+    "extracted_to": "data/references_extraites.json",
+    "notes_substantive_count": 0,
+    "status": "Texte et données inspectés",
+    "visual_review_path": null
+  },
+  {
+    "source_slide": 12,
+    "title": "La démarche à suivre",
+    "content_accounted_for": "Une démarche ; appréciation 2–4 ; deux décisions ; activités transversales.",
+    "extracted_to": "analysis/architecture_dependances.md",
+    "notes_substantive_count": 0,
+    "status": "Texte et sens du schéma inspectés",
+    "visual_review_path": "sources/lecture_formes/source_12.png"
+  },
+  {
+    "source_slide": 13,
+    "title": "Établir le contexte de l’étude",
+    "content_accounted_for": "Contexte et critères, au moins quatre obligations ; réponse 03–05.",
+    "extracted_to": "analysis/matrice_exigences_validation.md",
+    "notes_substantive_count": 0,
+    "status": "Texte et données inspectés",
+    "visual_review_path": null
+  },
+  {
+    "source_slide": 14,
+    "title": "Identifier les risques cyber",
+    "content_accounted_for": "Actifs/CID, dépendances, 10–12 scénarios, traçabilité ; réponse 06–08.",
+    "extracted_to": "analysis/matrice_exigences_validation.md",
+    "notes_substantive_count": 0,
+    "status": "Texte et données inspectés",
+    "visual_review_path": null
+  },
+  {
+    "source_slide": 15,
+    "title": "Analyser les risques",
+    "content_accounted_for": "Inhérent/actuel, V/I, A/B/C, deux SLE/ARO/ALE, Monte-Carlo ; réponse 09–12.",
+    "extracted_to": "analysis/matrice_exigences_validation.md",
+    "notes_substantive_count": 0,
+    "status": "Texte et données inspectés",
+    "visual_review_path": null
+  },
+  {
+    "source_slide": 16,
+    "title": "Évaluer et prioriser les risques",
+    "content_accounted_for": "Matrices, seuils, priorités, décision de qualité et itération ; réponse 13–14.",
+    "extracted_to": "analysis/matrice_exigences_validation.md",
+    "notes_substantive_count": 0,
+    "status": "Texte et données inspectés",
+    "visual_review_path": null
+  },
+  {
+    "source_slide": 17,
+    "title": "Traiter les risques et arbitrer",
+    "content_accounted_for": "Alternatives, coûts, 12 mois, PRA et cible ; réponse 15–18.",
+    "extracted_to": "analysis/matrice_exigences_validation.md",
+    "notes_substantive_count": 0,
+    "status": "Texte et données inspectés",
+    "visual_review_path": null
+  },
+  {
+    "source_slide": 18,
+    "title": "Soumettre les risques à acceptation",
+    "content_accounted_for": "Propriétaires, autorité, conditions et réexamen ; réponse 19.",
+    "extracted_to": "analysis/matrice_exigences_validation.md",
+    "notes_substantive_count": 0,
+    "status": "Texte et données inspectés",
+    "visual_review_path": null
+  },
+  {
+    "source_slide": 19,
+    "title": "Maintenir la maîtrise des risques",
+    "content_accounted_for": "Communication, consultation, KRI et revue ; réponse 20–21.",
+    "extracted_to": "analysis/matrice_exigences_validation.md",
+    "notes_substantive_count": 0,
+    "status": "Texte et données inspectés",
+    "visual_review_path": null
+  },
+  {
+    "source_slide": 20,
+    "title": "Le travail à rendre",
+    "content_accounted_for": "22 slides hors annexes ; 20 min + 10 min de questions ; quatre membres ; aucun Word.",
+    "extracted_to": "slides/structure_proposee_22_slides.md",
+    "notes_substantive_count": 0,
+    "status": "Texte et données inspectés",
+    "visual_review_path": null
+  },
+  {
+    "source_slide": 21,
+    "title": "Critères d’évaluation",
+    "content_accounted_for": "Huit critères ; points 2 + 3 + 4 + 3 + 4 + 1 + 1 + 2 = 20.",
+    "extracted_to": "data/grading_rubric.json",
+    "notes_substantive_count": 0,
+    "status": "Texte et données inspectés",
+    "visual_review_path": null
+  }
+]

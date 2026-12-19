@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-18",
+  "method": "Quatre PNG réellement affichés avec view_image et inspectés. Trois ont été revus après correction des libellés et de l’affichage des probabilités très faibles ; le PNG sensibilité ALE est resté identique.",
+  "scope": "Axes, unités, titres, légendes, valeurs moyennes/P95, zéros, queues, barres et absence de texte tronqué. Les SVG proviennent des mêmes calculs ; leur ouverture native n’est pas revendiquée.",
+  "images": [
+    {"file": "results/finance/charts/distribution_pertes_annuelles.png", "sha256": "ad7a71d5da6b2c4dc91c3cbabdd9cada3400f2b7e892e64eb9d2a4d0c357a20d", "inspected": true, "result": "Lisible ; toutes les pertes simulées, zéros et queues inclus ; très petites probabilités non arrondies à zéro."},
+    {"file": "results/finance/charts/depassement_annuel.png", "sha256": "e4ebd49be307b29736c5b7ab9f13e7f2a716398d319cf63295c97b013667fbbe", "inspected": true, "result": "Courbes décroissantes lisibles, P(L>x), seuil5 %, masse nulle conservée ; aucune probabilité arrondie à une certitude."},
+    {"file": "results/finance/charts/sensibilite_ale.png", "sha256": "8f7997c12d58b157013b32c24a229f486c25ffbf4bea78c2f6f561d0f744dd67", "inspected": true, "result": "Deux tornades lisibles ; écarts d’ALE et unités explicites ; frais F03 conditionnels en note."},
+    {"file": "results/finance/charts/sensibilite_p95.png", "sha256": "622931bbc946b0093507de5d4289637fe71352e4e5b450f70befaa78df3aac62", "inspected": true, "result": "Treize variantes présentées sans débordement ; campagnes et dépendance positive distinctes ; bruit numérique signalé."}
+  ]
+}

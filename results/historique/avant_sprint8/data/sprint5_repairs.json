@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-18",
+  "criteria_changed": false,
+  "repairs": [
+    {
+      "id": "IR01",
+      "risk_id": "R01",
+      "control_id": "C03",
+      "issue": "Crédit de probabilité non calibré au Sprint3",
+      "before_probability": {
+        "low": 0.2,
+        "central": 0.6,
+        "high": 0.95
+      },
+      "after_probability": {
+        "low": 0.5,
+        "central": 0.85,
+        "high": 0.99
+      },
+      "before_score": 12,
+      "rationale": "Révision Sprint5 : contrôle constaté mais aucune ampleur de réduction annuelle démontrée. Retrait du crédit numérique de jugement ; valeurs de travail de l’inhérent conservées par prudence, non preuve d’absence d’effet. Le mot de passe existe, sans efficacité mesurée contre secrets volés et comptes partagés.",
+      "source": [
+        "P02",
+        "I05"
+      ],
+      "after_score": 15
+    },
+    {
+      "id": "IR02",
+      "risk_id": "R07",
+      "control_id": "C05",
+      "issue": "Crédit de probabilité non calibré au Sprint3",
+      "before_probability": {
+        "low": 0.15,
+        "central": 0.4,
+        "high": 0.75
+      },
+      "after_probability": {
+        "low": 0.35,
+        "central": 0.65,
+        "high": 0.9
+      },
+      "before_score": 12,
+      "rationale": "Révision Sprint5 : contrôle constaté mais aucune ampleur de réduction annuelle démontrée. Retrait du crédit numérique de jugement ; valeurs de travail de l’inhérent conservées par prudence, non preuve d’absence d’effet. La correction ferme le seul espace connu ; elle ne mesure pas la récurrence des erreurs sur l’ensemble de la GED.",
+      "source": [
+        "P04",
+        "I04"
+      ],
+      "after_score": 16
+    },
+    {
+      "id": "IR03",
+      "risk_id": "R05",
+      "issue": "P annuel du registre90 % incompatible avec le point de modèle financier99,9918 %",
+      "before_probability": {
+        "low": 0.6,
+        "central": 0.9,
+        "high": 0.99
+      },
+      "after_probability": {
+        "low": 0.6,
+        "central": 0.9999176544910071,
+        "high": 0.999999
+      },
+      "before_score": 15,
+      "rationale": "Révision Sprint5 : point central aligné sur le Gamma-Poisson du Sprint4, sous stationnarité et prior subjectif. Ce n’est pas une mesure empirique de99,9918 %. Bas60 % conservé comme scénario de rupture de régime ; haut99,9999 % de précaution. Plage non statistique, V5 central inchangé.",
+      "source": [
+        "I02",
+        "results/finance/R05_results.json"
+      ],
+      "confidence_change": "V deB àC : p chiffré dépend d’hypothèses de modèle ; ne pas requalifier les14 cas eux-mêmes.",
+      "after_score": 15
+    },
+    {
+      "id": "IR04",
+      "issue": "Horizon cible après déploiement confondu avec horizon actuel",
+      "rationale": "Actuel :01/12/2026–30/11/2027. Cible : douze mois après vérification de la configuration finM12, date dépendant deT0 non fixé. Même échelle annuelle, pas le même calendrier ni une réduction de l’exposition pendant toute l’année1."
+    },
+    {
+      "id": "IR05",
+      "risk_id": "R12",
+      "issue": "Niveau réputation5 exige plus qu’une durée>90 jours",
+      "rationale": "La borne haute n’est retenue que sous hypothèse de défiance>90 jours ET départs/ruptures menaçant structurellement les services ; aucun tel fait établi."
+    },
+    {
+      "id": "IR06",
+      "issue": "Audit de tiers M12 confondu avec audit cyber indépendant J12",
+      "rationale": "M12 n’inclut pas automatiquement l’audit indépendant triennal. Dates/accord éventuel et devis à obtenir, coût non renseigné ; aucune échéance inventée."
+    }
+  ]
+}

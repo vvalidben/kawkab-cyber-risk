@@ -1,0 +1,144 @@
+"""Registre juridique du Sprint 2 : vérifications officielles et analyse du cas."""
+import hashlib
+import json
+import re
+from pathlib import Path
+ROOT=Path(__file__).resolve().parents[1]
+DATE='2026-12-18';CUTOFF='2026-11-30'
+CNDP='https://www.cndp.ma/wp-content/uploads/2023/11/Loi-09-08-Fr.pdf'
+CODE='https://www.acaps.ma/sites/default/files/2025-02/Loi_17-99_Code%20des%20assurances%20consolid%C3%A9_FR.pdf'
+CIRC='https://www.acaps.ma/fr/files/circulairegeneralesept2022'
+CYBER='https://acaps.ma/sites/default/files/publication_documents/acaps_instruction_p.in_.05_2023_du_20_decembre_2023_relative_a_la_gestion_des_risques_cyber.pdf'
+LAW05='https://www.dgssi.gov.ma/sites/default/files/legislative/brochure/2023-03/loi%2005-20.pdf'
+CLOUD='https://www.dgssi.gov.ma/sites/default/files/legislative/brochure/2025-04/DECREE%202.24.921%20FR%20.pdf'
+ARRETE='https://www.dgssi.gov.ma/fr/textes-legislatifs-et-reglementaires/arrete-du-chef-du-gouvernement-ndeg-3-17-25-du-7-safar-1447/'
+BOARRETE='https://www.dgssi.gov.ma/sites/default/files/legislative/brochure/2025-09/Arre%CC%82te%CC%81%20du%20Chef%20du%20gouvernement%20n%C2%B0%203-17-25%20du%207%20safar%201447%20(1er%20aou%CC%82t%202025)%20fixant%20le%20re%CC%81fe%CC%81rentiel%20des%20exigences%20de%20qualification%20des%20prestataires%20de%20services%20Cloud.pdf'
+DNSSI='https://www.dgssi.gov.ma/fr/publications/directive-nationale-de-la-securite-des-systemes-dinformation-dnssi/'
+SBR='https://acaps.ma/sites/default/files/2026-02/orientations%20aff%C3%A9rentes%20au%20syst%C3%A8me%20de%20gouvernance%20SBR%20pilier%202.pdf'
+LAW64='https://www.acaps.ma/sites/default/files/2025-03/ACAPS%20Loi%2064-12_Recueil%20complet.pdf'
+
+sources=[
+ {'id':'SJ01','title':'Loi n° 09-08 relative à la protection des personnes physiques à l’égard du traitement des données à caractère personnel','authority':'Législateur ; dahir n°1-09-15 ; publication officielle hébergée par la CNDP','url':CNDP,'local_file':'cndp_loi_09_08.pdf','text_date':'2009-02-18','publication_date':'2009-03-05','publication':'BO n°5714, édition française ; ne pas confondre promulgation et publication','effective_status_at_cutoff':'Texte en vigueur retenu à l’arrêté ; pas de nouvelle prise d’effet en 2026. Art.67 : ancien régime transitoire, non mobilisé comme dispense pour Kawkab.','verification':'Articles 1–2, 12–15, 21–24 et 43–44 lus sur le PDF officiel ; copie locale et extraction.'},
+ {'id':'SJ02','title':'Loi n°17-99 portant code des assurances, article 239-2','authority':'Législateur ; consolidation publiée par ACAPS','url':CODE,'local_file':'acaps_code_17_99.pdf','text_date':'2002-10-03','publication_date':'2002-11-07','publication':'BO n°5054 ; disposition remplacée par 59-13, BO6506 du 06/10/2016, puis modifiée par 87-18, BO6862 du 05/03/2020','effective_status_at_cutoff':'Disposition de contrôle interne/gouvernance/audit retenue en vigueur ; aucune abrogation identifiée dans la recherche ciblée.','verification':'Art.239-2 lu pp.53–54 PDF. La couverture mentionne des modifications jusqu’en 2024, mais une ligne interne indique mise à jour 2020 : ne pas certifier une consolidation exhaustive à novembre 2026.'},
+ {'id':'SJ03','title':'Circulaire ACAPS n°01/AS/19 du 2 janvier 2019, prise pour l’application de certaines dispositions de la loi n°17-99','authority':'Président de l’ACAPS','url':CIRC,'local_file':'acaps_circulaire_01_AS_19.pdf','text_date':'2019-01-02','publication_date':'2019-05-16','publication':'BO6778 ; version consultée mentionnant les modifications BO6862 du 05/03/2020 et BO7118 du 18/08/2022','effective_status_at_cutoff':'Disposition art.93 publiée et retenue ; version locale non revendiquée comme consolidation exhaustive 2026.','verification':'Art.93, p.41 PDF ; article35 p.17–18 comme contexte de procédures sinistres. Date d’effet distincte non identifiée pour art.93 dans l’extrait ; publication certaine, antérieure à l’arrêté.'},
+ {'id':'SJ04','title':'Instruction ACAPS P.IN.05/2023 du 20 décembre 2023 relative à la gestion des risques cyber','authority':'Président de l’ACAPS ; fondement visé : loi64-12 art.19 et instruction de gouvernance P.IN.02/2021','url':CYBER,'local_file':'acaps_instruction_cyber_2023.pdf','text_date':'2023-12-20','publication_date':None,'website_listing_date':'2024-01-15','publication':'Instruction signée consultée sur le site ACAPS ; aucun numéro de BO inventé ; date de mise en ligne distincte de l’effet','effective_date':'2024-01-01','effective_status_at_cutoff':'Instruction sectorielle applicable aux assureurs, art.1 ; prise d’effet explicite art.22. Ne pas la confondre avec les orientations SBR.','verification':'Six pages rendues et inspectées visuellement ; art.1, 3–18 et22 contrôlés ; p.6 entrée en vigueur.'},
+ {'id':'SJ05','title':'Loi n°05-20 relative à la cybersécurité','authority':'Législateur ; dahir n°1-20-69 ; DGSSI source officielle','url':LAW05,'local_file':None,'text_date':'2020-07-25','publication_date':'2020-08-06','publication':'BO6906, traduction française ; le PDF indique publication arabe BO6904 du30/07/2020','effective_status_at_cutoff':'Art.53 lie l’effet à la publication des textes d’application ; dispositif appliqué avec décret2-21-406 de2021, donc antérieur à l’arrêté. Date exacte de première publication du décret non reconstituée ici.','verification':'Art.1, 8–11,14–17,25–30,50 dernier alinéa et53 lus via outil web ; copie locale non obtenue (validation TLS), sans désactivation de contrôle.'},
+ {'id':'SJ06','title':'Décret n°2-24-921 du22 octobre2024 relatif au recours aux prestataires Cloud par les entités et IIV disposant de systèmes d’information ou données sensibles','authority':'Chef du gouvernement ; DGSSI source officielle','url':CLOUD,'local_file':None,'text_date':'2024-10-22','publication_date':'2025-02-20','publication':'BO7380, édition française ; la date de publication n’est pas celle d’entrée en vigueur','effective_status_at_cutoff':'Art.19 : effet à publication de l’arrêté art.4 ; arrêté3-17-25 publié au BO7432 du21/08/2025. Art.18 : 24 mois pour les recours existants à cette prise d’effet.','verification':'Art.1–2,17–19 lus sur PDF officiel via outil web ; copie locale non obtenue (TLS).'},
+ {'id':'SJ07','title':'Arrêté du Chef du gouvernement n°3-17-25 du1er août2025 et référentiel de qualification cloud','authority':'Chef du gouvernement ; DGSSI','url':BOARRETE,'additional_url':ARRETE,'local_file':None,'text_date':'2025-08-01','publication_date':'2025-08-21','publication':'BO7432 p.2343, articles1–2 ; annexe publiée à partir p.2344','effective_status_at_cutoff':'Publication vérifiée dans l’édition française ; base de la prise d’effet art.19 du décret cloud.','verification':'Arrêté et tête de l’annexe lus par web. L’échéance transitoire calculée21/08/2027 doit être confirmée avant usage juridique contraignant si l’édition générale opposable révèle une date différente ; aucune infraction Kawkab déduite.'},
+ {'id':'SJ08','title':'DNSSI et circulaire du Chef du gouvernement n°2/2023 du12 janvier2023','authority':'Chef du gouvernement / DGSSI','url':DNSSI,'additional_url':'https://www.dgssi.gov.ma/fr/textes-legislatifs-et-reglementaires/circulaire-du-chef-du-gouvernement-ndeg-22023-du-12-janvier/','local_file':None,'text_date':'2023-01-12','publication_date':None,'publication':'Champ et modalités présentés sur la page DGSSI ; date de publication sur site à distinguer de l’acte','effective_status_at_cutoff':'Référentiel obligatoire dans son champ public/IIV ; champ Kawkab non établi. Hors champ, usage volontaire possible.','verification':'Page officielle : champ, mise à jour2023 et délai de six mois pour fixer un calendrier ; pas de numéro de contrôle technique prétendument vérifié.'},
+ {'id':'SJ09','title':'Orientations afférentes au système de gouvernance SBR, Pilier2','authority':'ACAPS','url':SBR,'local_file':'acaps_orientations_SBR.pdf','text_date':None,'publication_date':None,'website_listing_date':'2026-02-04','publication':'Classement « Autre » sur le registre ACAPS ; date de page, pas d’entrée en vigueur opposable démontrée','effective_status_at_cutoff':'Orientations de bonne pratique ; ne sont pas comptées comme obligations autonomes.','verification':'Sommaire, p.5 références réglementaires non renseignées, sections PCA et sous-traitance repérées. Pas de transformation des formulations prescriptives en loi.'},
+ {'id':'SJ10','title':'Procédure CNDP de notification et formulaire F118 de transfert à l’étranger','authority':'CNDP','url':'https://www.cndp.ma/notifier-un-traitement/','additional_url':'https://www.cndp.ma/wp-content/uploads/2025/09/CNDP-Transfert-Etranger-F118.pdf','local_file':'cndp_transfert_F118.pdf','text_date':None,'publication_date':None,'publication':'Procédure administrative et formulaire ; date de mise en ligne ne crée pas une nouvelle loi','effective_status_at_cutoff':'Complément pratique aux articles43–44, pas source d’une sanction ou délai de notification d’incident inventé.','verification':'Rubrique demande de transfert et prérequis du traitement sous-jacent ; formulaire archivé.'},
+ {'id':'SJ11','title':'Loi n°64-12 portant création de l’ACAPS','authority':'Législateur ; publication ACAPS','url':LAW64,'local_file':None,'text_date':'2014-03-06','publication_date':'2014-03-20','publication':'BO6240 cité dans le code consolidé ; recueil officiel ACAPS','effective_status_at_cutoff':'Fondement institutionnel, art.2–3 et19. Ne pas le compter comme une obligation cyber supplémentaire de Kawkab.','verification':'Art.2,3 et19 lus ; article19 pouvoir de décision du président. Art.3 : régime des circulaires, distinct des instructions.'}]
+byid={s['id']:s for s in sources}
+for s in sources:
+    s['research_date']=DATE;s['assessment_cutoff']=CUTOFF
+    if s['local_file']:
+        p=ROOT/'sources/juridique'/s['local_file'];s['local_sha256']=hashlib.sha256(p.read_bytes()).hexdigest()
+
+rows=[
+ ('J01','SJ01','Sécurité des données personnelles','Art.23 §1, p.15 PDF','Déployer des protections techniques et organisationnelles proportionnées aux risques et à la nature des données.',
+  'Assureur traitant des données identifiantes dans ses opérations marocaines ; art.1–2.','P01','P04','P09','P12'),
+ ('J02','SJ01','Garanties et contrat de sous-traitance','Art.23 §2–4, p.15 PDF','Sélectionner et surveiller un sous-traitant offrant des garanties, avec instructions et exigences de sécurité consignées par écrit.',
+  'Cloud, centre d’appels et autres traitements effectués pour le compte de la compagnie.','P08','P10','P11'),
+ ('J03','SJ01','Formalités préalables et actualisation des traitements','Art.12,14–15,21–22, pp.10–15 PDF','Déclarer ou faire autoriser le traitement selon son régime ; notifier les changements pertinents. Les données de santé nécessitent l’examen des dérogations.',
+  'Données assurés, sinistres et nouveaux canaux ; le régime exact se détermine par finalité et données, pas par site seulement.','P10','P04'),
+ ('J04','SJ01','Encadrement des transferts étrangers','Art.43–44, p.23 PDF ; procédure SJ10','Établir un niveau de protection suffisant ou une dérogation admise et les formalités CNDP correspondantes avant le transfert.',
+  'Transfert vers le centre d’appels explicitement cité ; GED/application hébergées en Europe. Pays et régime à préciser.','P10','P08','P11'),
+ ('J05','SJ02','Contrôle interne, gouvernance et audit indépendant','Art.239-2, pp.53–54 PDF','Organiser le contrôle des risques, les responsabilités et l’audit interne rattaché au Conseil, avec rapport au moins annuel.',
+  'Kawkab est une entreprise d’assurances ; le cyber relève de ses risques opérationnels.','P03','P09','P15'),
+ ('J06','SJ03','Manuel des procédures de gestion interne','Art.93, p.41 PDF','Tenir un manuel décrivant les procédures de gestion interne dans le respect des textes applicables.',
+  'Assureur contrôlé par ACAPS ; procédures paiements et crise concernées.','P03','P15'),
+ ('J07','SJ04','Gouvernance et politique cyber','Art.1,3–9, pp.1–3 PDF','Intégrer le cyber à la gouvernance ; faire approuver stratégie/politique par le Conseil et organiser responsabilités et reporting.',
+  'Art.1 vise les assureurs indépendamment d’une désignation IIV ; art.22 effet01/01/2024.','P09','P15'),
+ ('J08','SJ04','Cartographie, contrôle et surveillance cyber','Art.12–15, pp.4–5 PDF','Classer actifs et dépendances, encadrer les accès, surveiller et éprouver le dispositif ; exploiter les tests pour corriger les faiblesses.',
+  'Progiciel, canaux, GED, IAM et tiers dans le périmètre métier.','P01','P02','P05','P06','P09'),
+ ('J09','SJ04','Réponse et rétablissement sûrs, tests annuels','Art.16, p.5 PDF','Intégrer réponse et rétablissement sûr au PCA, tester au moins annuellement et réviser si nécessaire.',
+  'Services critiques et reprise existante ; test de bascule ne prouve pas tous les critères cyber.','P11','P12','P13','P14'),
+ ('J10','SJ04','Communication en cas d’incident','Art.17, p.5 PDF','Prévoir une communication appropriée et opportune avec les parties prenantes internes et externes en cas d’incident.',
+  'Assurés, intermédiaires, prestataires et autorités concernés par les services de Kawkab.','P15','I04','I05'),
+ ('J11','SJ04','Clauses de sous-traitance SI','Art.18, pp.5–6 PDF','Encadrer contractuellement sécurité, service, continuité, incidents, réversibilité, chaîne de sous-traitance et modalités d’audit.',
+  'Gestion de systèmes confiée à des prestataires ; périmètres contractuels à qualifier.','P08','P11','P05'),
+ ('J12','SJ04','Audit cyber indépendant','Art.10, pp.3–4 PDF','Prévoir un audit externe indépendant au moins triennal ; transmettre son rapport à l’Autorité dans les quinze jours suivant validation du Conseil.',
+  'Entreprise d’assurances dans le champ art.1 ; substitution par audit interne possible seulement avec accord de l’Autorité.','P09','P13','P15')]
+actions={
+ 'J01':('RSSI et DSI, sous responsabilité du responsable de traitement','Cartographier les mesures et leur couverture, demander les preuves de fonctionnement, combler les écarts prioritaires.','Une couverture EDR partielle ou un incident ne suffit pas seul à conclure à la violation juridique ; proportionnalité à apprécier.'),
+ 'J02':('Conformité/juridique, achats et métiers contractants','Revoir les rôles et contrats, garanties, instructions, contrôle effectif et pièces écrites.','Absence de clause d’audit P08 ne démontre pas seule l’absence de toutes les stipulations de l’art.23 ; le contrat complet manque.'),
+ 'J03':('Conformité, propriétaires des traitements','Inventorier finalités/canaux/données, rapprocher récépissés/autorisations et changements ; valider le régime santé avant régularisation.','P10 dit pièces retrouvées pour siège seulement ; pas absence de toute formalité démontrée. Art.22 peut modifier le régime santé selon la finalité.'),
+ 'J04':('Conformité/juridique et DSI, propriétaires des flux','Identifier pays, destinataires, accès distants et copies ; rechercher le dossier CNDP, puis confirmer la voie43/44 et régulariser si nécessaire.','Europe n’est pas un pays précis ni une preuve de conformité ; autorisation non retrouvée ne vaut pas transfert illégal établi. Art.44 prévoit plusieurs voies, pas une exigence uniforme d’autorisation motivée pour tout cas.'),
+ 'J05':('Conseil, DG, risques et audit interne','Relier cyber au contrôle interne, formaliser propriétaires/limites, assurer le rattachement et le reporting d’audit.','Structure d’audit réelle et rapports non fournis ; ne pas déclarer leur inexistence. La consolidation consultée comporte une datation interne hétérogène.'),
+ 'J06':('DG, contrôle interne et propriétaires métier','Consolider les procédures de droits/paiements et de crise et leur traçabilité documentaire.','P15 décrit une procédure partielle, pas l’absence totale de manuel ; circulaire consultée consolidée jusqu’en2022, veille complémentaire à maintenir.'),
+ 'J07':('Conseil, DG et RSSI, avec risques','Soumettre politique/appétence, responsabilités, moyens et reporting aux organes compétents ; vérifier les documents existants.','Le RSSI est cité ; son mandat, indépendance, moyens et approbations ne sont pas documentés.'),
+ 'J08':('DSI/RSSI, métiers propriétaires','Valider cet inventaire, préciser les flux et couvertures, planifier correction et retests avec preuves.','Les extraits P ne donnent pas les rapports détaillés ; l’inventaire proposé n’est pas une preuve de conformité implémentée.'),
+ 'J09':('DSI et RSSI avec propriétaires sinistres/distribution','Vérifier couverture PCA, restauration saine et tests annuels incluant dépendances et critères métier.','Un test existe en mars2026 ; son périmètre cyber, l’intégration du mobile et les restaurations saines restent à établir. Ne pas affirmer absence de tout test annuel.'),
+ 'J10':('DG/crise, conformité et communication métier','Compléter destinataires, messages, canaux, porte-parole, procédures et délais applicables, puis les exercer.','Art.17 ne fixe pas un délai universel de72h. Les notifications à chaque autorité dépendent du texte et du champ ; aucune notification réelle faite ici.'),
+ 'J11':('Conformité/juridique, DSI et métiers contractants','Examiner les contrats complets et clauses opérationnelles ; obtenir preuves de continuité, auditabilité, incidents et réversibilité.','L’application de l’art.18 dépend aussi de l’objet exact de la prestation SI ; aucun contrat détaillé n’est joint.'),
+ 'J12':('Conseil, audit interne et RSSI','Obtenir la date/rapport du dernier audit, calendrier triennal, validation Conseil et preuve de transmission ; vérifier tout accord de substitution.','Ni date du dernier audit indépendant ni premier cycle documentés : ne pas calculer arbitrairement une échéance triennale depuis l’entrée en vigueur.')}
+obligations=[]
+for ident,src,title,provision,requirement,rationale,*evidence in rows:
+    owner,action,uncertainty=actions[ident];s=byid[src]
+    obligations.append({'id':ident,'title':title,'source_id':src,'official_text_title':s['title'],'issuing_authority':s['authority'],
+      'exact_provision':provision,'requirement_paraphrase':requirement,'official_url':s['url'],
+      'legal_status':'Instruction sectorielle contraignante' if src=='SJ04' else ('Circulaire publiée au BO' if src=='SJ03' else 'Loi'),
+      'publication_date':s.get('publication_date'),'effective_date':s.get('effective_date'),
+      'date_status':s['effective_status_at_cutoff'],'applicability':'Retenue : champ pertinent établi par le cas ; conformité de fait à instruire',
+      'applicability_rationale':rationale,'case_evidence':evidence,'required_action':action,'responsible_function':owner,
+      'uncertainty':uncertainty,'research_date':DATE,'cutoff':CUTOFF,'verification':'Disposition vérifiée sur source officielle ; pas de constat judiciaire de manquement'})
+
+conditional=[
+ {'id':'JC01','topic':'Champ 05-20 et règles entités/IIV','sources':['SJ05'],'provisions':'Art.1,14–17 ; art.8–11 pour obligations conditionnelles','status':'Conditionnel — non compté parmi les obligations retenues','trigger':'Statut d’entité publique au sens art.1, ou désignation IIV art.16 avec systèmes sensibles à qualifier.','case':'Aucune désignation ni statut public fourni ; activité assurance et données personnelles ne suffisent pas.','action':'DG/conformité vérifier statut et notifications de désignation auprès des interlocuteurs habilités ; ne pas chercher à publier une liste IIV tenue secrète.','uncertainty':'Ne pas affirmer non-applicabilité de toute la loi : sa branche opérateurs et certaines directives ont un champ différent.','dates':'Promulgation25/07/2020 ; BO FR06/08/2020 ; art.53 effet lié aux textes d’application de2021.','requirement':'Si champ établi, examiner notamment déclaration des incidents, PCA et localisation des données sensibles. Art.11 ne doit pas être ignoré au motif d’un délai de transition du décret cloud.'},
+ {'id':'JC02','topic':'DNSSI','sources':['SJ08','SJ05'],'provisions':'Circulaire2/2023 du12/01/2023 ; champ officiel DGSSI ; loi05-20 art.10 et14','status':'Conditionnel — obligatoire dans son champ, pas universel','trigger':'Champ public/IIV établi, puis version et prescriptions applicables confirmées.','case':'Statut Kawkab non établi ; aucun écart DNSSI déclaré comme infraction.','action':'RSSI/conformité obtenir le statut, le référentiel et les modalités applicables ; usage volontaire possible comme grille de progrès.','uncertainty':'Pas de numéro de mesure technique ou d’échéance de conformité Kawkab inventé.','dates':'Mise à jour2023 et circulaire12/01/2023 ; la page DGSSI indique six mois pour fixer un calendrier, pas six mois pour une conformité totale.','requirement':'Examiner les règles organisationnelles et techniques dans leur champ sans les confondre avec le caractère volontaire de NIST/ISO.'},
+ {'id':'JC03','topic':'Cloud qualifié et transition','sources':['SJ06','SJ07','SJ05'],'provisions':'Décret2-24-921 art.1–2,17–19 ; arrêté3-17-25 art.1–2','status':'Conditionnel — non compté comme obligation Kawkab établie','trigger':'Entité/IIV visée et usage cloud pour SI/données sensibles au sens du cadre05-20.','case':'GED/mobile Europe, données précises et classification à vérifier ; pas de désignation IIV établie.','action':'DSI/conformité qualifier champ, nature des données, date de recours existant, périmètre de qualification et éventuel régime transitoire ; ne pas ordonner une migration sur le seul constat « Europe ».','uncertainty':'La publication française de l’arrêté21/08/2025 est vérifiée ; confirmer la date opposable de l’édition générale avant utiliser juridiquement l’échéance calculée. Une liste actuelle de prestataires ne reconstitue pas celle au30/11/2026.','dates':'Décret22/10/2024 ; BO FR7380 du20/02/2025. Art.19 effet à publication de l’arrêté : repère vérifié21/08/2025 ; art.18 délai24mois pour recours déjà existants, repère calculé21/08/2027. Au30/11/2026, cette transition ne serait pas expirée.','requirement':'Niveau1 pour SI sensibles, niveau2 pour données sensibles selon art.2. Art.17 prévoit une voie transitoire documentée d’analyse de risque si service qualifié indisponible ; ce n’est pas une dérogation générale à la loi05-20.'},
+ {'id':'JC04','topic':'Branche opérateurs de la loi05-20','sources':['SJ05'],'provisions':'Art.1,26,29–30 ; art.50 dernier alinéa pour directive notifiée à une personne concernée','status':'Qualification à examiner — pas présumée exclue par absence d’IIV','trigger':'Qualification juridique de service numérique/éditeur de plateforme ou directive individuelle effectivement notifiée ; rôle territorial à examiner pour les fournisseurs.','case':'Cloud, SOC et canaux en ligne identifiés, mais qualification et règles de rattachement non documentées.','action':'Conformité/RSSI qualifier rôles de Kawkab et des prestataires, demander obligations contractuelles et processus d’alerte.','uncertainty':'Exploiter une appli d’assurance ne prouve pas à lui seul une qualification juridique d’opérateur pour chaque obligation.','dates':'Loi05-20 et textes d’application antérieurs à l’arrêté.','requirement':'Examiner les obligations propres à ces rôles ; ne pas importer automatiquement les obligations IIV vers un simple utilisateur de cloud.'}]
+
+data={'version':'1.0','research_date':DATE,'cutoff':CUTOFF,'sources':sources,'retained_obligations':obligations,
+      'conditional_rules':conditional,'guidance_not_counted':['SJ09 : orientations SBR','ISO27005 et NIST800-30 : méthode volontaire dans cette mission'],
+      'legal_assessment_limit':'Applicabilité générale analysée ; conformité des faits et pièces non certifiée ; aucune sanction chiffrée, aucun manquement définitivement établi par absence de pièce.'}
+(ROOT/'data/legal_register.json').write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+lines=['# Registre juridique — arrêté au30 novembre2026','',
+       'Recherche officielle réalisée le **18 décembre2026**. Douze obligations de portée pertinente sont retenues ; les règles conditionnelles ne sont pas incluses dans ce nombre. Chaque exigence est paraphrasée ; aucun extrait long ni sanction chiffrée. L’applicabilité d’un texte ne prouve pas un manquement de Kawkab.','',
+       '## Sources, statut et dates','',
+       'La date de signature, la publication, l’effet, la mise en ligne et la consultation sont distincts. Les documents postérieurs à l’arrêté ne fondent aucune obligation rétroactive. Les recherches ciblées n’équivalent pas à une certification exhaustive des consolidations.','']
+for s in sources:
+    lines += [f"### {s['id']} — {s['title']}",'',f"**Autorité :** {s['authority']}.",'',
+              f"**Source officielle :** [{s['id']}]({s['url']}).",'',
+              f"**Dates :** acte {s.get('text_date') or 'non indiqué'} ; publication {s.get('publication_date') or 'non identifiée'} ; effet explicite {s.get('effective_date') or 'voir statut ci-dessous'}.",'',
+              s['publication']+'.', '', '**Statut à l’arrêté :** '+s['effective_status_at_cutoff'],'',
+              '**Vérification effectuée :** '+s['verification'],'']
+    if s.get('website_listing_date'):lines += ['**Date affichée sur le site, distincte de l’effet :** '+s['website_listing_date']+'.','']
+    if s.get('local_file'):lines += ['**Copie locale :** `sources/juridique/'+s['local_file']+'` ; empreinte dans le JSON et manifeste de téléchargement.','']
+lines += ['## Obligations retenues','',
+          'Les actions et responsables sont des propositions opérationnelles de l’analyste. La compagnie reste responsable de ses traitements et de sa gouvernance ; une fonction de pilotage ne reçoit pas un transfert de responsabilité légale.','']
+for o in obligations:
+    lines += [f"### {o['id']} — {o['title']}",'',
+              f"**Exigence :** {o['requirement_paraphrase']}",'',
+              f"**Disposition précise :** {o['exact_provision']}. **Statut :** {o['legal_status']}.",'',
+              f"**Texte / URL :** [{o['official_text_title']}]({o['official_url']}). Dates et autorité : {o['source_id']} ci-dessus.",'',
+              '**Applicabilité :** '+o['applicability_rationale'],'',
+              '**Éléments du cas :** '+', '.join(o['case_evidence'])+'.','',
+              '**Action requise proposée :** '+o['required_action'],'',
+              '**Fonction pilote :** '+o['responsible_function']+'.','',
+              '**Incertitude :** '+o['uncertainty'],'']
+lines += ['## Applicabilité conditionnelle — ne pas présumer IIV','']
+for c in conditional:
+    urls=' ; '.join(f"[{i}]({byid[i]['url']})" for i in c['sources'])
+    lines += [f"### {c['id']} — {c['topic']}",'',f"**Statut :** {c['status']}.",'',
+              f"**Dispositions / sources :** {c['provisions']} ; {urls}.",'',
+              '**Déclencheur :** '+c['trigger'],'','**Cas :** '+c['case'],'',
+              '**Règle à examiner si déclencheur satisfait :** '+c['requirement'],'',
+              '**Dates :** '+c['dates'],'','**Action et pilote :** '+c['action'],'',
+              '**Incertitude :** '+c['uncertainty'],'']
+lines += ['## Conséquences pour les décisions','',
+          '- Les obligations retenues couvrent la protection des données et les exigences sectorielles d’assurance ; l’instruction cyber est applicable sans exiger une désignation IIV.',
+          '- Les orientations SBR restent des guides dans ce dossier. Les champs, versions et délais des obligations conditionnelles restent à confirmer avant constater un écart.',
+          '- Les formalités doivent être vérifiées par traitement et par transfert, pas par la seule adresse du siège. Une protection étrangère suffisante ne prouve pas à elle seule l’accomplissement des démarches.',
+          '- Le RGPD n’est pas ajouté comme obligation de Kawkab du seul fait d’un hébergeur européen ; son éventuel champ nécessite une analyse distincte si de nouveaux faits le justifient.',
+          '- Une obligation impérative applicable ne se négocie pas dans le barème ordinal ou l’enveloppe budgétaire. Une pièce manquante appelle une vérification, pas une condamnation juridique.',
+          '- Aucun délai universel de notification de72h n’est inventé. Les futurs plans de communication distingueront chaque destinataire, déclencheur et texte.',
+          '- Les anciennes décisions et constats sont analysés au30/11/2026 ; la veille postérieure reste distincte.']
+output='\n'.join(lines)+'\n'
+output=re.sub(r'\b(au|du|le|depuis|en|de|effet|publication|BO|loi)(?=\d)',r'\1 ',output)
+output=re.sub(r'(art\.|Art\.|n°)(?=\d)',r'\1 ',output)
+output=re.sub(r'\b(janvier|février|mars|avril|mai|juin|juillet|août|septembre|octobre|novembre|décembre)(?=\d)',r'\1 ',output)
+output=re.sub(r'(\d)(mois|jours|h)\b',r'\1 \2',output)
+(ROOT/'analysis/registre_juridique.md').write_text(output,encoding='utf-8')
+print(f'Registre : {len(obligations)} obligations retenues, {len(conditional)} branches conditionnelles, {len(sources)} sources officielles.')

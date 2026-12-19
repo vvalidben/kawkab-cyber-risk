@@ -1,0 +1,204 @@
+{
+  "sprint": 2,
+  "date": "2026-12-18",
+  "scope": "Contexte et critères avant cotation ; contrôles documentaires et essais abstraits",
+  "checks_passed": 38,
+  "checks_total": 38,
+  "checks": [
+    {
+      "check": "Original source préservé",
+      "passed": true,
+      "evidence": "Empreinte identique à Sprint1"
+    },
+    {
+      "check": "21 slides et registres P/I conservés",
+      "passed": true,
+      "evidence": "Aucune donnée source remplacée par une estimation"
+    },
+    {
+      "check": "Transcriptions P/I inchangées",
+      "passed": true,
+      "evidence": "Comparaison à l’extraction d’origine"
+    },
+    {
+      "check": "État et registres Sprint1 archivés",
+      "passed": true,
+      "evidence": "Copies antérieures conservées"
+    },
+    {
+      "check": "Arrêté et horizon séparés",
+      "passed": true,
+      "evidence": "Fenêtre de douze mois fixe ; lancement M1 distinct"
+    },
+    {
+      "check": "Critères explicitement antérieurs aux cotations",
+      "passed": true,
+      "evidence": "Aucun R01–R12 coté dans ce sprint"
+    },
+    {
+      "check": "Six services avec propriétaires et chaînes",
+      "passed": true,
+      "evidence": "Service → information → systèmes → dépendances"
+    },
+    {
+      "check": "Actifs métier et supports séparés",
+      "passed": true,
+      "evidence": "Six ensembles métier ; 21 supports dont un organisationnel"
+    },
+    {
+      "check": "Références de l’inventaire valides",
+      "passed": true,
+      "evidence": "Aucun ID de service-support/fournisseur orphelin"
+    },
+    {
+      "check": "Besoins C/I/D distincts de la cotation",
+      "passed": true,
+      "evidence": "Échelle de besoin1–3, justification et statut proposés"
+    },
+    {
+      "check": "Liens inférés identifiés",
+      "passed": true,
+      "evidence": "Pas de topologie technique déclarée auditée"
+    },
+    {
+      "check": "Tolérances métier conservées",
+      "passed": true,
+      "evidence": "P14 conservé ; pas de RTO inventé pour les autres services"
+    },
+    {
+      "check": "Tous les supports critiques du périmètre représentés",
+      "passed": true,
+      "evidence": "Cœur, mobile, portail, API, GED, IAM, secours, sauvegardes et tiers"
+    },
+    {
+      "check": "Au moins quatre obligations distinctes précisément sourcées",
+      "passed": true,
+      "evidence": "Douze fiches J01–J12 complètes, contre minimum quatre"
+    },
+    {
+      "check": "Sources officielles exclusivement",
+      "passed": true,
+      "evidence": "CNDP, ACAPS, DGSSI ; aucune piste non officielle retenue comme norme"
+    },
+    {
+      "check": "Dates de recherche et de droit distinctes",
+      "passed": true,
+      "evidence": "Pas d’application rétroactive d’une nouveauté postérieure à l’arrêté"
+    },
+    {
+      "check": "Obligations retenues avec dates publiées ou effet explicite",
+      "passed": true,
+      "evidence": "Dates certaines antérieures à l’arrêté ; réserves de consolidation explicites"
+    },
+    {
+      "check": "Instruction cyber distincte des orientations",
+      "passed": true,
+      "evidence": "Art.1 et22 vérifiés ; orientations non comptées"
+    },
+    {
+      "check": "Quatre branches conditionnelles maintenues",
+      "passed": true,
+      "evidence": "IIV/public, DNSSI, cloud et opérateurs ; aucune applicabilité universelle présumée"
+    },
+    {
+      "check": "Champ cloud et transition non confondus",
+      "passed": true,
+      "evidence": "Repère de transition calculé et date opposable à confirmer ; non retenu comme manquement"
+    },
+    {
+      "check": "Liens juridiques vers preuves existantes",
+      "passed": true,
+      "evidence": "Aucun P/I inventé dans le registre juridique"
+    },
+    {
+      "check": "Six PDF archivés avec empreintes vérifiées",
+      "passed": true,
+      "evidence": "CNDP/ACAPS ; trois échecs DGSSI conservés sans copie prétendue"
+    },
+    {
+      "check": "Six pages de l’instruction inspectées et tracées",
+      "passed": true,
+      "evidence": "Rendu PDF local, affichage réel des pages1–6 ; journal de lecture"
+    },
+    {
+      "check": "Bornes de vraisemblance sans trou",
+      "passed": true,
+      "evidence": "0/5/20/50/80/100 %, bornes supérieures cohérentes"
+    },
+    {
+      "check": "Bornes financières et unités",
+      "passed": true,
+      "evidence": "Par épisode et avant arrondi, en kMAD"
+    },
+    {
+      "check": "Rapports d’interruption cohérents",
+      "passed": true,
+      "evidence": "Tolérance8 h : niveaux et plancher de dommage grave"
+    },
+    {
+      "check": "Repli opérationnel documenté",
+      "passed": true,
+      "evidence": "1/4/8/24 h seulement si tolérance inconnue, confiance C prescrite au texte"
+    },
+    {
+      "check": "Population confidentialité distincte des documents",
+      "passed": true,
+      "evidence": "Deux catégories de personnes, critère grave5 et dénominateur explicite"
+    },
+    {
+      "check": "Entrées invalides non cotées en silence",
+      "passed": true,
+      "evidence": "Inconnues/valeurs invalides ne deviennent pas un niveau1"
+    },
+    {
+      "check": "25 combinaisons abstraites et calcul max",
+      "passed": true,
+      "evidence": "Essais de règles uniquement, aucun scénario de Kawkab"
+    },
+    {
+      "check": "Bandes exhaustives et planchers",
+      "passed": true,
+      "evidence": "V1/I4 brut4→Élevé ; V1/I5 brut5→Critique"
+    },
+    {
+      "check": "Confiance ne remplace pas V ni le score",
+      "passed": true,
+      "evidence": "Même V/I donne même9 ; seul circuit de preuve/acceptation change"
+    },
+    {
+      "check": "Droit et inconnues traités séparément",
+      "passed": true,
+      "evidence": "Écart impératif non accepté malgré score bas ; pas de score fabriqué"
+    },
+    {
+      "check": "Durées, revues et autorités cohérentes",
+      "passed": true,
+      "evidence": "H23 : délégations proposées, dates réelles et expiration obligatoire"
+    },
+    {
+      "check": "Aucune acceptation ni réalisation cible présumée",
+      "passed": true,
+      "evidence": "La cible ne réduit pas l’actuel avant réalisation/tests"
+    },
+    {
+      "check": "41 exigences et artefacts de preuve présents",
+      "passed": true,
+      "evidence": "EX01–EX36 conservés, EX37–EX41 ajoutés"
+    },
+    {
+      "check": "Documents de gouvernance sauvegardés",
+      "passed": true,
+      "evidence": "Contexte, inventaire, droit, critères et acceptation"
+    },
+    {
+      "check": "Aucun modèle financier ou deck commencé",
+      "passed": true,
+      "evidence": "Pas de quantification ou de présentation hors sprint"
+    }
+  ],
+  "limitations": [
+    "Contexte, besoins et délégations proposés, pas adoptés par les organes fictifs.",
+    "Applicabilité conditionnelle et preuves de conformité du cas ouvertes ; réserves de consolidation et de date opposable cloud explicites.",
+    "La réussite des essais de calcul n’est pas une validation juridique ni une appréciation des scénarios à venir."
+  ]
+}

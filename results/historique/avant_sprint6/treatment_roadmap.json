@@ -1,0 +1,688 @@
+{
+  "start": "T0 à approuver, aucune date d’exécution réelle inventée",
+  "duration_months": 12,
+  "milestones": [
+    {
+      "id": "G00",
+      "due_month": 1,
+      "description": "Visa T0, périmètres, ressources, devis all-in, autorités et fenêtres hors ouverture",
+      "depends_on": [],
+      "status": "Planifié, non réalisé"
+    },
+    {
+      "id": "G02",
+      "due_month": 1,
+      "description": "Vérifier dates d’audit J12, calendrier légal et devis si besoin",
+      "depends_on": [
+        "G00"
+      ],
+      "status": "Planifié, non réalisé"
+    },
+    {
+      "id": "M12-01",
+      "due_month": 1,
+      "description": "Qualifier pays, flux, rôle des tiers, pièces CNDP et contrats ; alerter si pratique ne peut être démontrée licite",
+      "depends_on": [
+        "G00"
+      ],
+      "status": "Planifié, non réalisé"
+    },
+    {
+      "id": "G03",
+      "due_month": 2,
+      "description": "Faire approuver destinataires/procédure de communication et besoins de crise ; charge à confirmer, sans prétendre réaliser M10",
+      "depends_on": [
+        "G00",
+        "M12-01"
+      ],
+      "status": "Planifié, non réalisé"
+    },
+    {
+      "id": "M02-01",
+      "due_month": 1,
+      "description": "Inventorier comptes partagés, accès portail/éditeur/cloud et comptes de secours",
+      "depends_on": [
+        "G00"
+      ],
+      "status": "Planifié, non réalisé"
+    },
+    {
+      "id": "M02-02",
+      "due_month": 2,
+      "description": "Rôles et comptes nominatifs validés ; pilote sans interruption",
+      "depends_on": [
+        "M02-01"
+      ],
+      "status": "Planifié, non réalisé"
+    },
+    {
+      "id": "M02-03",
+      "due_month": 4,
+      "description": "MFA portail généralisée, partage supprimé, secours et rôles de coffre isolés",
+      "depends_on": [
+        "M02-02"
+      ],
+      "status": "Planifié, non réalisé"
+    },
+    {
+      "id": "M02-04",
+      "due_month": 5,
+      "description": "PAM éditeur/cloud en production contrôlée et tests de contournement",
+      "depends_on": [
+        "M02-03",
+        "M12-02"
+      ],
+      "status": "Planifié, non réalisé"
+    },
+    {
+      "id": "M03-01",
+      "due_month": 2,
+      "description": "Définir tous canaux, droits nominatifs, deux validateurs et vérification RIB indépendante",
+      "depends_on": [
+        "G00",
+        "M12-01"
+      ],
+      "status": "Planifié, non réalisé"
+    },
+    {
+      "id": "M03-02",
+      "due_month": 3,
+      "description": "Piloter les workflows et tests adverses, y compris petits/gros montants et overrides",
+      "depends_on": [
+        "M03-01"
+      ],
+      "status": "Planifié, non réalisé"
+    },
+    {
+      "id": "M03-03",
+      "due_month": 4,
+      "description": "Déployer après validation Sinistres et tests, rapprocher routes des14 cas",
+      "depends_on": [
+        "M03-02"
+      ],
+      "status": "Planifié, non réalisé"
+    },
+    {
+      "id": "M04-01",
+      "due_month": 1,
+      "description": "Qualifier exposition/CVE et priorité des8 cœur ; compensations immédiates proposées si correction attend fenêtre",
+      "depends_on": [
+        "G00"
+      ],
+      "status": "Planifié, non réalisé"
+    },
+    {
+      "id": "M04-02",
+      "due_month": 2,
+      "description": "Corriger et rescanner les8 cœur sous compatibilité éditeur et fenêtre approuvée",
+      "depends_on": [
+        "M04-01"
+      ],
+      "status": "Planifié, non réalisé"
+    },
+    {
+      "id": "M04-03",
+      "due_month": 6,
+      "description": "Traiter les41 retards ou exceptions documentées, corriger images de reprise et pérenniser le suivi",
+      "depends_on": [
+        "M04-02"
+      ],
+      "status": "Planifié, non réalisé"
+    },
+    {
+      "id": "M05-01",
+      "due_month": 2,
+      "description": "Matrice d’autorisation et correctif pilote desAPI après accord partenaires",
+      "depends_on": [
+        "G00",
+        "M12-01"
+      ],
+      "status": "Planifié, non réalisé"
+    },
+    {
+      "id": "M05-02",
+      "due_month": 3,
+      "description": "Corriger le périmètre3 banques et tester droits légitimes et interdits",
+      "depends_on": [
+        "M05-01"
+      ],
+      "status": "Planifié, non réalisé"
+    },
+    {
+      "id": "M05-03",
+      "due_month": 4,
+      "description": "Retest indépendant satisfaisant, pas seule déclaration de correction",
+      "depends_on": [
+        "M05-02"
+      ],
+      "status": "Planifié, non réalisé"
+    },
+    {
+      "id": "M07-01",
+      "due_month": 2,
+      "description": "Inventaire complet des espaces et politique public par défaut interdit",
+      "depends_on": [
+        "G00",
+        "M12-01"
+      ],
+      "status": "Planifié, non réalisé"
+    },
+    {
+      "id": "M07-02",
+      "due_month": 4,
+      "description": "Pilote des garde-fous, exceptions approuvées et traitement local des alertes",
+      "depends_on": [
+        "M07-01"
+      ],
+      "status": "Planifié, non réalisé"
+    },
+    {
+      "id": "M07-03",
+      "due_month": 6,
+      "description": "Couverture et dérives testées, revues effectives avec preuve",
+      "depends_on": [
+        "M07-02",
+        "M02-04"
+      ],
+      "status": "Planifié, non réalisé"
+    },
+    {
+      "id": "M09-01",
+      "due_month": 3,
+      "description": "Périmètre données/volumes/rétention et architecture de copie isolée contractualisés",
+      "depends_on": [
+        "G00",
+        "M12-01"
+      ],
+      "status": "Planifié, non réalisé"
+    },
+    {
+      "id": "M09-02",
+      "due_month": 6,
+      "description": "Copie immuable administrée séparément et suppression adverse testée",
+      "depends_on": [
+        "M09-01",
+        "M02-04"
+      ],
+      "status": "Planifié, non réalisé"
+    },
+    {
+      "id": "M09-03",
+      "due_month": 8,
+      "description": "Restauration isolée et validation d’intégrité ; temps/RPO mesurés et écartsP14 escaladés",
+      "depends_on": [
+        "M09-02",
+        "M04-03"
+      ],
+      "status": "Planifié, non réalisé"
+    },
+    {
+      "id": "M12-02",
+      "due_month": 3,
+      "description": "Clauses, voie légale des flux et plan de régularisation justifiés ; sinon restriction soumise",
+      "depends_on": [
+        "M12-01"
+      ],
+      "status": "Planifié, non réalisé"
+    },
+    {
+      "id": "M12-03",
+      "due_month": 4,
+      "description": "Pièces et actions vérifiées, tiers auditables, besoins non couverts chiffrés/escaladés",
+      "depends_on": [
+        "M12-02"
+      ],
+      "status": "Planifié, non réalisé"
+    },
+    {
+      "id": "GTRIM1",
+      "due_month": 3,
+      "description": "Revue trimestrielle des risques et retards, même si un lot n’est pas achevé",
+      "depends_on": [
+        "G00"
+      ],
+      "status": "Planifié, non réalisé",
+      "review_occurs_even_if_inputs_missing": true,
+      "missing_evidence_blocks_credit_not_meeting": true,
+      "evidence_expected_from": []
+    },
+    {
+      "id": "GTRIM2",
+      "due_month": 6,
+      "description": "Revue trimestrielle des preuves, périmètres, dépenses et risques non traités",
+      "depends_on": [
+        "G00"
+      ],
+      "status": "Planifié, non réalisé",
+      "review_occurs_even_if_inputs_missing": true,
+      "missing_evidence_blocks_credit_not_meeting": true,
+      "evidence_expected_from": []
+    },
+    {
+      "id": "GREV",
+      "due_month": 9,
+      "description": "Challenge trimestriel du portefeuille et données d’exploitation, même si une mise en service a glissé",
+      "depends_on": [
+        "G00"
+      ],
+      "status": "Planifié, non réalisé",
+      "review_occurs_even_if_inputs_missing": true,
+      "missing_evidence_blocks_credit_not_meeting": true,
+      "evidence_expected_from": [
+        "M03-03",
+        "M05-03",
+        "M07-03",
+        "M09-03",
+        "M12-03",
+        "G03"
+      ]
+    },
+    {
+      "id": "GCIBLE",
+      "due_month": 12,
+      "description": "Revue des12 scénarios et demandes de décision ; pas de crédit cible si preuve/dépendance non vérifiée",
+      "depends_on": [
+        "G00"
+      ],
+      "status": "Planifié, non réalisé",
+      "review_occurs_even_if_inputs_missing": true,
+      "missing_evidence_blocks_credit_not_meeting": true,
+      "evidence_expected_from": [
+        "M03-03",
+        "M05-03",
+        "M07-03",
+        "M09-03",
+        "M12-03",
+        "G03"
+      ]
+    }
+  ],
+  "funded_actions": [
+    {
+      "id": "M02",
+      "measure": "MFA portail intermédiaires et PAM",
+      "risk_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R05",
+        "R07",
+        "R12"
+      ],
+      "legal_obligation_ids": [
+        "J01",
+        "J05",
+        "J08",
+        "J11"
+      ],
+      "responsible_owner_proposed": "DSI/RSSI",
+      "coowners": "Distribution ; métiers des comptes privilégiés",
+      "cost_year_one_kmad": 450,
+      "start_month": 1,
+      "end_month": 5,
+      "milestone_ids": [
+        "M02-01",
+        "M02-02",
+        "M02-03",
+        "M02-04"
+      ],
+      "dependencies": [
+        "G00",
+        "M12-02"
+      ],
+      "implementation_window": "Analyse/configuration sans effet sur disponibilité possible en exploitation. Toute bascule, redémarrage, test perturbant ou retour arrière dans une fenêtre approuvée hors ouverture des agences ET centre d’appels ; horaires inconnus à confirmer. Sans fenêtre compatible, ne pas provoquer l’arrêt : replanifier/escalader.",
+      "completion_evidence": "Refus mot de passe seul, accès de secours contrôlé, révocation jeton, compte éditeur partagé désactivé, sessions privilégiées attribuées ; couverture exhaustive du périmètre.",
+      "effectiveness_test_id": "T-M02",
+      "effectiveness_test": {
+        "criteria": "Refus mot de passe seul, accès de secours contrôlé, révocation jeton, compte éditeur partagé désactivé, sessions privilégiées attribuées ; couverture exhaustive du périmètre.",
+        "scope": "Comptes nominatifs, suppression du partage, MFA portail, PAM éditeur/cloud, compte de secours isolé ; dépend des contrats, du support et des fenêtres approuvées.",
+        "pass_requires": "Couverture complète du périmètre approuvé, tests positifs/négatifs sans écart bloquant, traces conservées et visa métier/RSSI ; exceptions limitent tout crédit.",
+        "limitation": "Un test technique réussi ne prouve pas à lui seul une probabilité annuelle ; recoter les hypothèses avec données métier.",
+        "status": "Non exécuté ; futur critère de réception"
+      },
+      "ongoing_review_months": [
+        3,
+        6,
+        9,
+        12
+      ],
+      "year_one_cost_scope": "CAPEX+OPEX année1 inclus agrégés au catalogue ; ventilation non fournie ; charge interne, devis et récurrence à confirmer avant engagement."
+    },
+    {
+      "id": "M03",
+      "measure": "Double validation règlements / RIB",
+      "risk_ids": [
+        "R05"
+      ],
+      "legal_obligation_ids": [
+        "J01",
+        "J05",
+        "J06",
+        "J08"
+      ],
+      "responsible_owner_proposed": "Direction Sinistres",
+      "coowners": "Contrôle interne/RSSI",
+      "cost_year_one_kmad": 160,
+      "start_month": 2,
+      "end_month": 4,
+      "milestone_ids": [
+        "M03-01",
+        "M03-02",
+        "M03-03"
+      ],
+      "dependencies": [
+        "G00",
+        "M12-01"
+      ],
+      "implementation_window": "Analyse/configuration sans effet sur disponibilité possible en exploitation. Toute bascule, redémarrage, test perturbant ou retour arrière dans une fenêtre approuvée hors ouverture des agences ET centre d’appels ; horaires inconnus à confirmer. Sans fenêtre compatible, ne pas provoquer l’arrêt : replanifier/escalader.",
+      "completion_evidence": "Cas centre/mobile/autres routes, auto-approbation et double session du même opérateur refusées, modification après accord invalidant la validation ; rapprochement des14 cas.",
+      "effectiveness_test_id": "T-M03",
+      "effectiveness_test": {
+        "criteria": "Cas centre/mobile/autres routes, auto-approbation et double session du même opérateur refusées, modification après accord invalidant la validation ; rapprochement des14 cas.",
+        "scope": "Tous montants et canaux, identité des deux validateurs, indépendance réelle, traçabilité des overrides ; droits techniques protégés.",
+        "pass_requires": "Couverture complète du périmètre approuvé, tests positifs/négatifs sans écart bloquant, traces conservées et visa métier/RSSI ; exceptions limitent tout crédit.",
+        "limitation": "Un test technique réussi ne prouve pas à lui seul une probabilité annuelle ; recoter les hypothèses avec données métier.",
+        "status": "Non exécuté ; futur critère de réception"
+      },
+      "ongoing_review_months": [
+        3,
+        6,
+        9,
+        12
+      ],
+      "year_one_cost_scope": "CAPEX+OPEX année1 inclus agrégés au catalogue ; ventilation non fournie ; charge interne, devis et récurrence à confirmer avant engagement."
+    },
+    {
+      "id": "M04",
+      "measure": "Durcissement et gestion des correctifs",
+      "risk_ids": [
+        "R02",
+        "R03",
+        "R04",
+        "R12"
+      ],
+      "legal_obligation_ids": [
+        "J01",
+        "J08",
+        "J11"
+      ],
+      "responsible_owner_proposed": "DSI avec éditeur",
+      "coowners": "Sinistres/Distribution et RSSI",
+      "cost_year_one_kmad": 260,
+      "start_month": 1,
+      "end_month": 6,
+      "milestone_ids": [
+        "M04-01",
+        "M04-02",
+        "M04-03"
+      ],
+      "dependencies": [
+        "G00"
+      ],
+      "implementation_window": "Analyse/configuration sans effet sur disponibilité possible en exploitation. Toute bascule, redémarrage, test perturbant ou retour arrière dans une fenêtre approuvée hors ouverture des agences ET centre d’appels ; horaires inconnus à confirmer. Sans fenêtre compatible, ne pas provoquer l’arrêt : replanifier/escalader.",
+      "completion_evidence": "Inventaire complet, rescans et version applicative, fermeture des8 cœur, non-régression métier ; exceptions explicites sans leur donner le statut de correction.",
+      "effectiveness_test_id": "T-M04",
+      "effectiveness_test": {
+        "criteria": "Inventaire complet, rescans et version applicative, fermeture des8 cœur, non-régression métier ; exceptions explicites sans leur donner le statut de correction.",
+        "scope": "Qualifier les41 retards dont8 cœur, compatibilité éditeur, exposition, tests de régression et retour arrière ; absence de preuve de correction ne vaut pas CVE exploitable certaine.",
+        "pass_requires": "Couverture complète du périmètre approuvé, tests positifs/négatifs sans écart bloquant, traces conservées et visa métier/RSSI ; exceptions limitent tout crédit.",
+        "limitation": "Un test technique réussi ne prouve pas à lui seul une probabilité annuelle ; recoter les hypothèses avec données métier.",
+        "status": "Non exécuté ; futur critère de réception"
+      },
+      "ongoing_review_months": [
+        3,
+        6,
+        9,
+        12
+      ],
+      "year_one_cost_scope": "CAPEX+OPEX année1 inclus agrégés au catalogue ; ventilation non fournie ; charge interne, devis et récurrence à confirmer avant engagement."
+    },
+    {
+      "id": "M05",
+      "measure": "Sécurité API bancassurance / retests",
+      "risk_ids": [
+        "R06"
+      ],
+      "legal_obligation_ids": [
+        "J01",
+        "J08"
+      ],
+      "responsible_owner_proposed": "DSI/API",
+      "coowners": "Distribution, banques partenaires et RSSI",
+      "cost_year_one_kmad": 300,
+      "start_month": 2,
+      "end_month": 4,
+      "milestone_ids": [
+        "M05-01",
+        "M05-02",
+        "M05-03"
+      ],
+      "dependencies": [
+        "G00",
+        "M12-01"
+      ],
+      "implementation_window": "Analyse/configuration sans effet sur disponibilité possible en exploitation. Toute bascule, redémarrage, test perturbant ou retour arrière dans une fenêtre approuvée hors ouverture des agences ET centre d’appels ; horaires inconnus à confirmer. Sans fenêtre compatible, ne pas provoquer l’arrêt : replanifier/escalader.",
+      "completion_evidence": "Retest indépendant de tous les accès croisés et rôles, preuves de refus et droits légitimes conservés ; pas un test positif unique.",
+      "effectiveness_test_id": "T-M05",
+      "effectiveness_test": {
+        "criteria": "Retest indépendant de tous les accès croisés et rôles, preuves de refus et droits légitimes conservés ; pas un test positif unique.",
+        "scope": "Matrice des droits des3 banques, cas négatifs, gestion des jetons et versions ; le WAF ne remplace pas cette autorisation.",
+        "pass_requires": "Couverture complète du périmètre approuvé, tests positifs/négatifs sans écart bloquant, traces conservées et visa métier/RSSI ; exceptions limitent tout crédit.",
+        "limitation": "Un test technique réussi ne prouve pas à lui seul une probabilité annuelle ; recoter les hypothèses avec données métier.",
+        "status": "Non exécuté ; futur critère de réception"
+      },
+      "ongoing_review_months": [
+        3,
+        6,
+        9,
+        12
+      ],
+      "year_one_cost_scope": "CAPEX+OPEX année1 inclus agrégés au catalogue ; ventilation non fournie ; charge interne, devis et récurrence à confirmer avant engagement."
+    },
+    {
+      "id": "M07",
+      "measure": "Gestion de la posture cloud (CSPM)",
+      "risk_ids": [
+        "R07",
+        "R12"
+      ],
+      "legal_obligation_ids": [
+        "J01",
+        "J02",
+        "J08"
+      ],
+      "responsible_owner_proposed": "DSI/cloud et RSSI",
+      "coowners": "Sinistres, responsable des données et hébergeur",
+      "cost_year_one_kmad": 250,
+      "start_month": 2,
+      "end_month": 6,
+      "milestone_ids": [
+        "M07-01",
+        "M07-02",
+        "M07-03"
+      ],
+      "dependencies": [
+        "G00",
+        "M02-04",
+        "M12-01"
+      ],
+      "implementation_window": "Analyse/configuration sans effet sur disponibilité possible en exploitation. Toute bascule, redémarrage, test perturbant ou retour arrière dans une fenêtre approuvée hors ouverture des agences ET centre d’appels ; horaires inconnus à confirmer. Sans fenêtre compatible, ne pas provoquer l’arrêt : replanifier/escalader.",
+      "completion_evidence": "Tentative de publication interdite, dérive injectée détectée et traitée, inventaire complet et revues signées ; toutes les exceptions vérifiées.",
+      "effectiveness_test_id": "T-M07",
+      "effectiveness_test": {
+        "criteria": "Tentative de publication interdite, dérive injectée détectée et traitée, inventaire complet et revues signées ; toutes les exceptions vérifiées.",
+        "scope": "Inventaire de tous espaces GED, politique de blocage public, exceptions approuvées, responsabilités cloud ; alertes locales à opérer sans présumer SOC étendu M01.",
+        "pass_requires": "Couverture complète du périmètre approuvé, tests positifs/négatifs sans écart bloquant, traces conservées et visa métier/RSSI ; exceptions limitent tout crédit.",
+        "limitation": "Un test technique réussi ne prouve pas à lui seul une probabilité annuelle ; recoter les hypothèses avec données métier.",
+        "status": "Non exécuté ; futur critère de réception"
+      },
+      "ongoing_review_months": [
+        3,
+        6,
+        9,
+        12
+      ],
+      "year_one_cost_scope": "CAPEX+OPEX année1 inclus agrégés au catalogue ; ventilation non fournie ; charge interne, devis et récurrence à confirmer avant engagement."
+    },
+    {
+      "id": "M09",
+      "measure": "Sauvegardes immuables / test restauration",
+      "risk_ids": [
+        "R02",
+        "R04",
+        "R11",
+        "R12"
+      ],
+      "legal_obligation_ids": [
+        "J01",
+        "J08",
+        "J09",
+        "J11"
+      ],
+      "responsible_owner_proposed": "DSI/PRA",
+      "coowners": "Sinistres/Distribution/RSSI et hébergeur",
+      "cost_year_one_kmad": 520,
+      "start_month": 3,
+      "end_month": 8,
+      "milestone_ids": [
+        "M09-01",
+        "M09-02",
+        "M09-03"
+      ],
+      "dependencies": [
+        "G00",
+        "M02-04",
+        "M04-03",
+        "M12-01"
+      ],
+      "implementation_window": "Analyse/configuration sans effet sur disponibilité possible en exploitation. Toute bascule, redémarrage, test perturbant ou retour arrière dans une fenêtre approuvée hors ouverture des agences ET centre d’appels ; horaires inconnus à confirmer. Sans fenêtre compatible, ne pas provoquer l’arrêt : replanifier/escalader.",
+      "completion_evidence": "Suppression par compte AD/admin production refusée, copie propre restaurée en environnement isolé, intégrité métier contrôlée, temps/RPO mesurés et comparés àP14.",
+      "effectiveness_test_id": "T-M09",
+      "effectiveness_test": {
+        "criteria": "Suppression par compte AD/admin production refusée, copie propre restaurée en environnement isolé, intégrité métier contrôlée, temps/RPO mesurés et comparés àP14.",
+        "scope": "Périmètres cœur/GED, rétention et volumes, stockage et identité séparés, compatibilité PAM, images corrigées, dépendances IAM/DNS ; pas redondance mobile achetée implicitement.",
+        "pass_requires": "Couverture complète du périmètre approuvé, tests positifs/négatifs sans écart bloquant, traces conservées et visa métier/RSSI ; exceptions limitent tout crédit.",
+        "limitation": "Un test technique réussi ne prouve pas à lui seul une probabilité annuelle ; recoter les hypothèses avec données métier.",
+        "status": "Non exécuté ; futur critère de réception"
+      },
+      "ongoing_review_months": [
+        3,
+        6,
+        9,
+        12
+      ],
+      "year_one_cost_scope": "CAPEX+OPEX année1 inclus agrégés au catalogue ; ventilation non fournie ; charge interne, devis et récurrence à confirmer avant engagement."
+    },
+    {
+      "id": "M12",
+      "measure": "Audit tiers, contrats et conformité CNDP",
+      "risk_ids": [
+        "R03",
+        "R05",
+        "R07",
+        "R08",
+        "R11",
+        "R12"
+      ],
+      "legal_obligation_ids": [
+        "J02",
+        "J03",
+        "J04",
+        "J07",
+        "J11"
+      ],
+      "responsible_owner_proposed": "Conformité/juridique/achats",
+      "coowners": "DSI et métiers contractants",
+      "cost_year_one_kmad": 180,
+      "start_month": 1,
+      "end_month": 4,
+      "milestone_ids": [
+        "M12-01",
+        "M12-02",
+        "M12-03"
+      ],
+      "dependencies": [
+        "G00"
+      ],
+      "implementation_window": "Analyse/configuration sans effet sur disponibilité possible en exploitation. Toute bascule, redémarrage, test perturbant ou retour arrière dans une fenêtre approuvée hors ouverture des agences ET centre d’appels ; horaires inconnus à confirmer. Sans fenêtre compatible, ne pas provoquer l’arrêt : replanifier/escalader.",
+      "completion_evidence": "Pièces opposables et voie applicable validées, clauses signées, auditabilité et actions suivies ; pas simple liste de documents manquants.",
+      "effectiveness_test_id": "T-M12",
+      "effectiveness_test": {
+        "criteria": "Pièces opposables et voie applicable validées, clauses signées, auditabilité et actions suivies ; pas simple liste de documents manquants.",
+        "scope": "Contrats complets, pays/destinataires, flux et sous-traitants, CNDP, rôles, SLA/réversibilité ; issue juridique peut imposer restriction.",
+        "pass_requires": "Couverture complète du périmètre approuvé, tests positifs/négatifs sans écart bloquant, traces conservées et visa métier/RSSI ; exceptions limitent tout crédit.",
+        "limitation": "Un test technique réussi ne prouve pas à lui seul une probabilité annuelle ; recoter les hypothèses avec données métier.",
+        "status": "Non exécuté ; futur critère de réception"
+      },
+      "ongoing_review_months": [
+        3,
+        6,
+        9,
+        12
+      ],
+      "year_one_cost_scope": "CAPEX+OPEX année1 inclus agrégés au catalogue ; ventilation non fournie ; charge interne, devis et récurrence à confirmer avant engagement."
+    }
+  ],
+  "governance_and_unpriced_gates": [
+    {
+      "id": "G00",
+      "measure_id": null,
+      "cost_year_one_kmad": null,
+      "funding_status": "Charge/éventuel achat non chiffré, capacité ou budget existant à démontrer ; pas coût zéro",
+      "milestone_id": "G00",
+      "owner": "DG/Finance/DSI/métiers"
+    },
+    {
+      "id": "G02",
+      "measure_id": null,
+      "cost_year_one_kmad": null,
+      "funding_status": "Charge/éventuel achat non chiffré, capacité ou budget existant à démontrer ; pas coût zéro",
+      "milestone_id": "G02",
+      "owner": "Conseil/audit interne/conformité"
+    },
+    {
+      "id": "G03",
+      "measure_id": null,
+      "cost_year_one_kmad": null,
+      "funding_status": "Charge/éventuel achat non chiffré, capacité ou budget existant à démontrer ; pas coût zéro",
+      "milestone_id": "G03",
+      "owner": "DG/crise/conformité/communication"
+    },
+    {
+      "id": "GTRIM1",
+      "measure_id": null,
+      "cost_year_one_kmad": null,
+      "funding_status": "Charge/éventuel achat non chiffré, capacité ou budget existant à démontrer ; pas coût zéro",
+      "milestone_id": "GTRIM1",
+      "owner": "Risques/RSSI/propriétaires"
+    },
+    {
+      "id": "GTRIM2",
+      "measure_id": null,
+      "cost_year_one_kmad": null,
+      "funding_status": "Charge/éventuel achat non chiffré, capacité ou budget existant à démontrer ; pas coût zéro",
+      "milestone_id": "GTRIM2",
+      "owner": "Risques/RSSI/propriétaires"
+    },
+    {
+      "id": "GREV",
+      "measure_id": null,
+      "cost_year_one_kmad": null,
+      "funding_status": "Charge/éventuel achat non chiffré, capacité ou budget existant à démontrer ; pas coût zéro",
+      "milestone_id": "GREV",
+      "owner": "Risques/RSSI/propriétaires"
+    },
+    {
+      "id": "GCIBLE",
+      "measure_id": null,
+      "cost_year_one_kmad": null,
+      "funding_status": "Charge/éventuel achat non chiffré, capacité ou budget existant à démontrer ; pas coût zéro",
+      "milestone_id": "GCIBLE",
+      "owner": "Risques/autorités habilitées"
+    }
+  ],
+  "cost_policy": "Seuls7 lots catalogue sont chiffrés et comptés une fois ; jalons/revues ne répètent pas ces coûts.",
+  "no_planned_outage_during_opening": true,
+  "schedule_assumption": "Capacité des responsables et parallélisme à faire confirmer àG00 ; le DAG n’est pas une preuve de disponibilité humaine.",
+  "urgent_action_rule": "Les escalades actuelles démarrent dès décisionD, sans attendre la fin du plan. BornesCritiques : saisine Conseil sous24 h proposée, revue<=7 jours et plafond30 jours si exposition licite autorisée ; plan12 mois ne vaut jamais dérogation12 mois."
+}

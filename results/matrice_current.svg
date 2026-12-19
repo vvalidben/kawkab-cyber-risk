@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="840"><rect width="1100" height="840" fill="white"/>
+<text x="75" y="42" font-family="Arial" font-size="26" font-weight="bold">Kawkab — matrice actuelle · Sprint5</text>
+<text x="75" y="75" font-family="Arial" font-size="15">Indices ordinaux centraux ; critères v1. La cible reste non réalisée et non acceptée.</text>
+<rect x="100" y="558" width="188" height="110" fill="#d9ead3"/>
+<text x="110" y="582" font-family="Arial" font-size="15">S1 · Faible</text>
+<rect x="290" y="558" width="188" height="110" fill="#d9ead3"/>
+<text x="300" y="582" font-family="Arial" font-size="15">S2 · Faible</text>
+<rect x="480" y="558" width="188" height="110" fill="#d9ead3"/>
+<text x="490" y="582" font-family="Arial" font-size="15">S3 · Faible</text>
+<rect x="670" y="558" width="188" height="110" fill="#f9cb9c"/>
+<text x="680" y="582" font-family="Arial" font-size="15">S4 · Élevé</text>
+<rect x="860" y="558" width="188" height="110" fill="#ea9999"/>
+<text x="870" y="582" font-family="Arial" font-size="15">S5 · Critique</text>
+<rect x="100" y="446" width="188" height="110" fill="#d9ead3"/>
+<text x="110" y="470" font-family="Arial" font-size="15">S2 · Faible</text>
+<rect x="290" y="446" width="188" height="110" fill="#d9ead3"/>
+<text x="300" y="470" font-family="Arial" font-size="15">S4 · Faible</text>
+<rect x="480" y="446" width="188" height="110" fill="#fff2cc"/>
+<text x="490" y="470" font-family="Arial" font-size="15">S6 · Modéré</text>
+<rect x="670" y="446" width="188" height="110" fill="#f9cb9c"/>
+<text x="680" y="470" font-family="Arial" font-size="15">S8 · Élevé</text>
+<rect x="860" y="446" width="188" height="110" fill="#ea9999"/>
+<text x="870" y="470" font-family="Arial" font-size="15">S10 · Critique</text>
+<rect x="100" y="334" width="188" height="110" fill="#d9ead3"/>
+<text x="110" y="358" font-family="Arial" font-size="15">S3 · Faible</text>
+<rect x="290" y="334" width="188" height="110" fill="#fff2cc"/>
+<text x="300" y="358" font-family="Arial" font-size="15">S6 · Modéré</text>
+<rect x="480" y="334" width="188" height="110" fill="#fff2cc"/>
+<text x="490" y="358" font-family="Arial" font-size="15">S9 · Modéré</text>
+<rect x="670" y="334" width="188" height="110" fill="#f9cb9c"/>
+<text x="680" y="358" font-family="Arial" font-size="15">S12 · Élevé</text>
+<text x="680" y="391" font-family="Arial" font-size="20" font-weight="bold">R03, R08, R11</text>
+<rect x="860" y="334" width="188" height="110" fill="#ea9999"/>
+<text x="870" y="358" font-family="Arial" font-size="15">S15 · Critique</text>
+<text x="870" y="391" font-family="Arial" font-size="20" font-weight="bold">R02, R04, R12</text>
+<rect x="100" y="222" width="188" height="110" fill="#d9ead3"/>
+<text x="110" y="246" font-family="Arial" font-size="15">S4 · Faible</text>
+<rect x="290" y="222" width="188" height="110" fill="#fff2cc"/>
+<text x="300" y="246" font-family="Arial" font-size="15">S8 · Modéré</text>
+<rect x="480" y="222" width="188" height="110" fill="#f9cb9c"/>
+<text x="490" y="246" font-family="Arial" font-size="15">S12 · Élevé</text>
+<text x="490" y="279" font-family="Arial" font-size="20" font-weight="bold">R09, R10</text>
+<rect x="670" y="222" width="188" height="110" fill="#ea9999"/>
+<text x="680" y="246" font-family="Arial" font-size="15">S16 · Critique</text>
+<text x="680" y="279" font-family="Arial" font-size="20" font-weight="bold">R06, R07</text>
+<rect x="860" y="222" width="188" height="110" fill="#ea9999"/>
+<text x="870" y="246" font-family="Arial" font-size="15">S20 · Critique</text>
+<rect x="100" y="110" width="188" height="110" fill="#fff2cc"/>
+<text x="110" y="134" font-family="Arial" font-size="15">S5 · Modéré</text>
+<rect x="290" y="110" width="188" height="110" fill="#f9cb9c"/>
+<text x="300" y="134" font-family="Arial" font-size="15">S10 · Élevé</text>
+<rect x="480" y="110" width="188" height="110" fill="#f9cb9c"/>
+<text x="490" y="134" font-family="Arial" font-size="15">S15 · Élevé</text>
+<text x="490" y="167" font-family="Arial" font-size="20" font-weight="bold">R01, R05</text>
+<rect x="670" y="110" width="188" height="110" fill="#ea9999"/>
+<text x="680" y="134" font-family="Arial" font-size="15">S20 · Critique</text>
+<rect x="860" y="110" width="188" height="110" fill="#ea9999"/>
+<text x="870" y="134" font-family="Arial" font-size="15">S25 · Critique</text>
+<text x="60" y="618" font-family="Arial" font-size="22">1</text>
+<text x="60" y="506" font-family="Arial" font-size="22">2</text>
+<text x="60" y="394" font-family="Arial" font-size="22">3</text>
+<text x="60" y="282" font-family="Arial" font-size="22">4</text>
+<text x="60" y="170" font-family="Arial" font-size="22">5</text>
+<text x="180" y="704" font-family="Arial" font-size="22">1</text>
+<text x="370" y="704" font-family="Arial" font-size="22">2</text>
+<text x="560" y="704" font-family="Arial" font-size="22">3</text>
+<text x="750" y="704" font-family="Arial" font-size="22">4</text>
+<text x="940" y="704" font-family="Arial" font-size="22">5</text>
+<text x="75" y="758" font-family="Arial" font-size="17">V = probabilité annuelle ; I = maximum des six impacts ; S = V × I.</text>
+<text x="75" y="790" font-family="Arial" font-size="17">Couleur = décision : I4 ≥ Élevé, I5 = Critique ; haut et confiance à considérer.</text></svg>

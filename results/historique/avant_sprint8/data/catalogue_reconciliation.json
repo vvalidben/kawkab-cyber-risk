@@ -1,0 +1,30 @@
+{
+  "source_slide": 10,
+  "method": "Somme des cases numériques de coût identifiées par géométrie, deux colonnes ; contre-vérification du registre normalisé.",
+  "left_column_costs_kmad": [
+    380,
+    160,
+    300,
+    250,
+    520,
+    220
+  ],
+  "right_column_costs_kmad": [
+    450,
+    260,
+    600,
+    200,
+    150,
+    180
+  ],
+  "left_subtotal_kmad": 1830,
+  "right_subtotal_kmad": 1840,
+  "independent_catalogue_total_kmad": 3670,
+  "normalized_catalogue_total_kmad": 3670,
+  "expected_user_total_kmad": 3670,
+  "difference_vs_expected_kmad": 0,
+  "budget_kmad": 2200,
+  "catalogue_minus_budget_kmad": 1470,
+  "cost_basis": "CAPEX + OPEX année 1 ; estimations pédagogiques ; statut fiscal non précisé",
+  "selected_measures": null
+}

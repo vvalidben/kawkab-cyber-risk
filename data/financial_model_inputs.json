@@ -1,0 +1,469 @@
+{
+  "version": "1.0-sprint4",
+  "prepared_date": "2026-12-18",
+  "case_cutoff": "2026-11-30",
+  "horizon": {
+    "start": "2026-12-01",
+    "end": "2027-11-30",
+    "years": 1.0
+  },
+  "mad_per_kmad": 1000,
+  "state_modeled": "Actuel sous hypothèses ; ni inhérent financier distinct ni résiduel cible.",
+  "simulation": {
+    "trials": 200000,
+    "sensitivity_trials": 50000,
+    "seed_R02": 20261218,
+    "seed_R05": 20261219,
+    "seed_sensitivity_base": 20261300,
+    "percentile_method": "Interpolation linéaire type7, h=(n-1)p",
+    "core_engine": "Bibliothèque standard Python ; random.Random avec flux distincts par famille de tirages",
+    "seed_limit": "Reproduction exacte vérifiée dans le même environnement Python ; figer la version pour une reproduction binaire."
+  },
+  "R02": {
+    "event": "Un épisode de chiffrement central et son retour métier, y compris branche de récupération compromise R12 ; pas exfiltration présumée.",
+    "event_unit": "épisode central",
+    "frequency": {
+      "distribution": "Gamma-Poisson",
+      "p_at_least_one": 0.35,
+      "gamma_shape": 4.0,
+      "calibration": "lambda_moyen=k*((1-p)^(-1/k)-1) ; E[N]=lambda_moyen sur un an ; p n’est pas ARO."
+    },
+    "hourly_cost_kmad": {
+      "distribution": "triangular",
+      "low": 90.0,
+      "mode": 120,
+      "high": 150.0,
+      "draw_scope": "Une valeur annuelle commune à tous les épisodes"
+    },
+    "normal_duration_hours": {
+      "distribution": "triangular",
+      "low": 12.0,
+      "mode": 24.0,
+      "high": 48.0
+    },
+    "degraded_duration_hours": {
+      "distribution": "triangular",
+      "low": 48.0,
+      "mode": 96.0,
+      "high": 168.0
+    },
+    "recovery_degraded_probability": {
+      "distribution": "beta",
+      "mean": 0.25,
+      "concentration": 8.0,
+      "draw_scope": "Une probabilité annuelle commune, puis Bernoulli par épisode"
+    },
+    "response_cost_kmad": {
+      "distribution": "triangular",
+      "low": 300,
+      "mode": 500.0,
+      "high": 800
+    },
+    "incremental_response_fraction": 0.0,
+    "exclusions": [
+      "F01 appli/portail : inclus dans les mêmes effets du cœur, aucun supplément démontré",
+      "F03 au central : non ajouté tant que son incrémentalité face aux coûts IT de F02 n’est pas démontrée",
+      "F05 exposition, rançon, pénalités, perte d’investissement : non modélisées faute de base, aucune exfiltration présumée"
+    ],
+    "dependence": "Lambda indépendante du coût horaire et de la probabilité de dégradation au central ; q et coût communs aux événements d’une même année ; variante de dépendance positive exécutée."
+  },
+  "R05": {
+    "event": "Un paiement détourné par changement de RIB sur un sinistre légitime ; paiements dupliqués dédupliqués.",
+    "event_unit": "cas individuel / paiement détourné",
+    "history": {
+      "source_id": "I02",
+      "financial_id": "F08",
+      "source_slide": 8,
+      "observation_years": 1.0,
+      "cases": 14,
+      "net_loss_kmad": 520,
+      "mean_net_loss_kmad_per_case": 37.142857142857146,
+      "channels": {
+        "centre_appels": 6,
+        "mobile": 5,
+        "inconnu": 3
+      },
+      "campaign_count": null
+    },
+    "frequency": {
+      "distribution": "Gamma-Poisson prédictif",
+      "prior_shape": 2.0,
+      "prior_rate_years": 0.25,
+      "posterior_shape": 16.0,
+      "posterior_rate_years": 1.25,
+      "interpretation": "A priori analyste : moyenne8 cas/an, poids0,25 année ; après14 cas sur un an : Gamma(16,taux1,25), moyenne12,8. Non estimation empirique du prior."
+    },
+    "case_loss_bounds_kmad": {
+      "low": 15,
+      "high": 80,
+      "status": "Bornes de modèle, pas limites contractuelles ni maximum réel"
+    },
+    "annual_mean_severity_kmad": {
+      "distribution": "triangular",
+      "low": 25.0,
+      "mode": 37.142857142857146,
+      "high": 65.0,
+      "draw_scope": "Une moyenne annuelle commune à tous les cas ; mode historique, moyenne future différente"
+    },
+    "conditional_severity": {
+      "distribution": "beta_affine",
+      "concentration": 6.0,
+      "formula": "Y=15+65*Beta(k*(mu-15)/65,k*(80-mu)/65) ; E[Y|mu]=mu"
+    },
+    "campaign_alternative": {
+      "status": "Sensibilité seulement, regroupements inconnus",
+      "mean_cases_per_campaign": 3.0,
+      "size_distribution": "Géométrique sur1,2,…,p=1/3",
+      "frequency": "Taux campagnes=taux cas/3 ; nombre campagnes Poisson ; aucune requalification des14 cas historiques en14 campagnes"
+    },
+    "dependence": "Taux annuel et moyenne annuelle de gravité indépendants au central ; cas conditionnellement indépendants mais gravités corrélées par leur moyenne annuelle commune ; campagne alternative testée.",
+    "exclusions": [
+      "F03 majeur non ajouté à chaque paiement : pertes nettes F04/I02, coûts annexes non ventilés",
+      "P03 seuil50 n’est pas plafond ; pas de perte fraude image R10 ajoutée",
+      "Pas de pénalités ni réapplication d’une récupération déjà nette"
+    ]
+  },
+  "cases": {
+    "definition": "Bas/central/haut sont des jeux cohérents alternatifs, pas P5/P50/P95 ni intervalles de confiance.",
+    "R02": {
+      "low": {
+        "p_at_least_one": 0.1,
+        "hourly_cost_kmad": [
+          90,
+          90,
+          90
+        ],
+        "q_mean": 0.1,
+        "normal_duration_hours": [
+          12,
+          18,
+          36
+        ],
+        "degraded_duration_hours": [
+          36,
+          60,
+          96
+        ],
+        "incremental_response_fraction": 0.0
+      },
+      "central": {},
+      "high": {
+        "p_at_least_one": 0.7,
+        "hourly_cost_kmad": [
+          150,
+          150,
+          150
+        ],
+        "q_mean": 0.5,
+        "normal_duration_hours": [
+          24,
+          48,
+          72
+        ],
+        "degraded_duration_hours": [
+          72,
+          120,
+          168
+        ],
+        "incremental_response_fraction": 1.0
+      }
+    },
+    "R05": {
+      "low": {
+        "annual_case_rate_mean": 8.0,
+        "annual_mean_severity_kmad": [
+          20,
+          25,
+          35
+        ]
+      },
+      "central": {},
+      "high": {
+        "annual_case_rate_mean": 21.0,
+        "annual_mean_severity_kmad": [
+          40,
+          55,
+          70
+        ]
+      }
+    },
+    "high_R02_caveat": "Ajout de F03 seulement si entièrement supplémentaire à F02 : variante conditionnelle, pas fait démontré ni montant à réserver automatiquement."
+  },
+  "assumptions": [
+    {
+      "id": "AF01",
+      "parameter": "Unité et horizon",
+      "value_or_range": "1 an ;1 kMAD=1 000 MAD",
+      "unit": "année ; MAD/kMAD",
+      "source": "H15 ; F01–F09 ; arrêté30/11/2026",
+      "rationale": "Pertes nettes annuelles du01/12/2026 au30/11/2027 ; historique relatif12 mois, dates exactes absentes.",
+      "confidence": "B",
+      "sensitivity": "Données historiques tronquées ou horizon modifié imposent recalibration.",
+      "status": "Hypothèse de modèle à confirmer ; aucune acceptation"
+    },
+    {
+      "id": "AF02",
+      "parameter": "Fréquence R02",
+      "value_or_range": {
+        "p_low": 0.1,
+        "p_central": 0.35,
+        "p_high": 0.7,
+        "shape": 4
+      },
+      "unit": "probabilité annuelle ; forme Gamma",
+      "source": "AR02 ; I01 analogie limitée, aucune fréquence cœur observée",
+      "rationale": "Conserver35 % annuel central du Sprint3 ; taux moyen dérivé exactement pour Gamma-Poisson. Shape4=CV50 % de croyance, non donnée.",
+      "confidence": "C",
+      "sensitivity": "OAT probabilité10/70 % ; dispersion shape1/16 à moyenne constante.",
+      "status": "Hypothèse de modèle à confirmer ; aucune acceptation"
+    },
+    {
+      "id": "AF03",
+      "parameter": "Durée normale R02",
+      "value_or_range": [
+        12,
+        24,
+        48
+      ],
+      "unit": "heures/épisode",
+      "source": "P13 test ordinaire12 h ; P14 ; AR02",
+      "rationale": "Triangulaire synthétique, moyenne28 h ;12 h ne vaut pas garantie de retour cyber.",
+      "confidence": "C",
+      "sensitivity": "OAT durée normale jeux12/18/36 et24/48/72.",
+      "status": "Hypothèse de modèle à confirmer ; aucune acceptation"
+    },
+    {
+      "id": "AF04",
+      "parameter": "Reprise dégradée conditionnelle",
+      "value_or_range": {
+        "mean": 0.25,
+        "beta_shape": [
+          2,
+          6
+        ],
+        "low": 0.1,
+        "high": 0.5
+      },
+      "unit": "probabilité par épisode R02",
+      "source": "P11–P13 ; AR12",
+      "rationale": "Branche R12 conditionnelle au R02, sans égaler sa probabilité annuelle globale ; Beta exprime ignorance partagée dans l’année.",
+      "confidence": "C",
+      "sensitivity": "OAT q10/50 % ; dépendance positive fréquence/reprise testée.",
+      "status": "Hypothèse de modèle à confirmer ; aucune acceptation"
+    },
+    {
+      "id": "AF05",
+      "parameter": "Durée totale dégradée R02",
+      "value_or_range": [
+        48,
+        96,
+        168
+      ],
+      "unit": "heures/épisode",
+      "source": "P12/P13 ; AR02 et AR12",
+      "rationale": "Durée totale, jamais ajoutée à la durée normale ; extension du cas haut96 h Sprint3 vers branche168 h déjà documentée R12.",
+      "confidence": "C",
+      "sensitivity": "OAT jeux36/60/96 et72/120/168 ; aucune borne réelle garantie.",
+      "status": "Hypothèse de modèle à confirmer ; aucune acceptation"
+    },
+    {
+      "id": "AF06",
+      "parameter": "Taux de coût effectif du cœur",
+      "value_or_range": [
+        90,
+        120,
+        150
+      ],
+      "unit": "kMAD/heure",
+      "source": "F02 slide9 =120 kMAD/h",
+      "rationale": "Mode fourni ; marge analyste±25 % pour coût et charge, tirage annuel commun ; aucune perte canal ajoutée.",
+      "confidence": "C",
+      "sensitivity": "OAT90/150 ; stress profil de charge50 % du taux central.",
+      "status": "Hypothèse de modèle à confirmer ; aucune acceptation"
+    },
+    {
+      "id": "AF07",
+      "parameter": "Frais de réponse et allocation",
+      "value_or_range": {
+        "F03": [
+          300,
+          500,
+          800
+        ],
+        "fraction_incremental_central": 0,
+        "fraction_range": [
+          0,
+          1
+        ]
+      },
+      "unit": "kMAD/épisode ; fraction",
+      "source": "F03 ; F02 inclut IT ; H08",
+      "rationale": "Tout F03 est exclu du supplément central sans ventilation ; variantes50/100 % ne deviennent additives que si réellement supplémentaires.",
+      "confidence": "C",
+      "sensitivity": "OAT fraction0/1 ; haut conditionnel explicitement séparé.",
+      "status": "Hypothèse de modèle à confirmer ; aucune acceptation"
+    },
+    {
+      "id": "AF08",
+      "parameter": "Fréquence de cas fraude",
+      "value_or_range": {
+        "prior": [
+          2,
+          0.25
+        ],
+        "observed": [
+          14,
+          1
+        ],
+        "posterior": [
+          16,
+          1.25
+        ],
+        "mean": 12.8,
+        "case_low_high": [
+          8,
+          21
+        ]
+      },
+      "unit": "cas/an ; paramètre taux en années",
+      "source": "I02/F08 slide8 ; prior et scénarios analystes",
+      "rationale": "Une année ne fixe pas fréquence future ; faible prior équivalent0,25 année ; hypothèse de comptage Poisson conditionnel, campagnes inconnues.",
+      "confidence": "C",
+      "sensitivity": "OAT taux8/21 ; prior sans régularisation14 ; dispersion et regroupement testés.",
+      "status": "Hypothèse de modèle à confirmer ; aucune acceptation"
+    },
+    {
+      "id": "AF09",
+      "parameter": "Bornes de perte nette individuelle",
+      "value_or_range": [
+        15,
+        80
+      ],
+      "unit": "kMAD/cas",
+      "source": "F04 slide9 ; P03 seuil50 distinct",
+      "rationale": "Bornes supposées du modèle central, pas maximum réel ;15–80 ne permet pas de déduire la forme des pertes.",
+      "confidence": "C",
+      "sensitivity": "Variante borne haute160, moyenne annuelle maintenue, effet de queue.",
+      "status": "Hypothèse de modèle à confirmer ; aucune acceptation"
+    },
+    {
+      "id": "AF10",
+      "parameter": "Moyenne annuelle de gravité fraude",
+      "value_or_range": [
+        25,
+        37.142857142857146,
+        65
+      ],
+      "unit": "kMAD/cas",
+      "source": "I02 :520/14 ; fourchette F04 ; bornes annuelles analystes",
+      "rationale": "Mode historique37,14 ; distribution asymétrique autorise dérive, moyenne future42,38 ; pas de tendance observée affirmée.",
+      "confidence": "C",
+      "sensitivity": "OAT triangle20/25/35 et40/55/70 ; variante sans variabilité annuelle.",
+      "status": "Hypothèse de modèle à confirmer ; aucune acceptation"
+    },
+    {
+      "id": "AF11",
+      "parameter": "Dispersion conditionnelle des cas",
+      "value_or_range": 6,
+      "unit": "concentration Beta",
+      "source": "AF09/AF10 ; choix analyste",
+      "rationale": "Aucun montant individuel fourni ; impossible de déduire la variance des seuls14 et520.",
+      "confidence": "C",
+      "sensitivity": "Sensibilité concentration2/20 ; moyenne inchangée, P95 variable.",
+      "status": "Hypothèse de modèle à confirmer ; aucune acceptation"
+    },
+    {
+      "id": "AF12",
+      "parameter": "Dépendances annuelles",
+      "value_or_range": "Paramètres communs par an ; taux/gravité indépendants au central",
+      "unit": "structure",
+      "source": "Absence de séries détaillées ; hypothèse analyste",
+      "rationale": "Définit précisément ce qui est indépendant ; ne présume pas indépendance des R02/R05 au niveau portefeuille.",
+      "confidence": "C",
+      "sensitivity": "R02 stress25 % des années : fréquence×2 et q70 %, sinon fréquence×2/3 et q10 %, moyennes marginales conservées.",
+      "status": "Hypothèse de modèle à confirmer ; aucune acceptation"
+    },
+    {
+      "id": "AF13",
+      "parameter": "Campagnes fraude alternatives",
+      "value_or_range": {
+        "mean_cases": 3,
+        "geometric_p": 0.3333333333333333
+      },
+      "unit": "cas/campagne",
+      "source": "Regroupements absents de I02 ; choix analyste",
+      "rationale": "Sensibilité de regroupement, pas estimation du nombre historique de campagnes ; même espérance de cas et de perte annuelle.",
+      "confidence": "C",
+      "sensitivity": "Comparer P95 cas indépendants/campagnes ; ARO et SLE doivent utiliser la même unité.",
+      "status": "Hypothèse de modèle à confirmer ; aucune acceptation"
+    },
+    {
+      "id": "AF14",
+      "parameter": "Simulation",
+      "value_or_range": {
+        "annual_trials": 200000,
+        "variant_trials": 50000,
+        "seeds": [
+          20261218,
+          20261219
+        ]
+      },
+      "unit": "années fictives ; graine",
+      "source": "Choix reproductible analyste",
+      "rationale": "Assez de tirages pour comparer espérance analytique et simulation ; pas200 000 années réelles observées.",
+      "confidence": "B",
+      "sensitivity": "Rejeu exact des deux simulations centrales ; erreur standard de Monte-Carlo affichée.",
+      "status": "Hypothèse de modèle à confirmer ; aucune acceptation"
+    },
+    {
+      "id": "AF15",
+      "parameter": "Temps et extrapolation de coût",
+      "value_or_range": "Coût horaire constant sur les heures modélisées ; pas de profil horaire fourni",
+      "unit": "convention",
+      "source": "F02 ; horaires manquants H02",
+      "rationale": "Coûts nets linéaires simplifiés ;12 h de test ne calibre pas la distribution ni la charge nocturne.",
+      "confidence": "C",
+      "sensitivity": "Profil50 % en OAT ; amplitude vraie, saisonnalité et longue panne restent ouvertes.",
+      "status": "Hypothèse de modèle à confirmer ; aucune acceptation"
+    },
+    {
+      "id": "AF16",
+      "parameter": "Exclusions et plafonds",
+      "value_or_range": "Aucune pénalité/exfiltration ; aucune somme portefeuille",
+      "unit": "règle",
+      "source": "Brief ; frontières Sprint3",
+      "rationale": "Bornes sur gravité individuelle synthétique ; fréquence annuelle non plafonnée, pas maximum annuel garanti.",
+      "confidence": "C",
+      "sensitivity": "P95 n’est ni pire cas, ni plafond, ni intervalle de confiance ; longue queue hors support peut exister.",
+      "status": "Hypothèse de modèle à confirmer ; aucune acceptation"
+    }
+  ],
+  "input_provenance": {
+    "source_files": [
+      {
+        "path": "sources/Kawkab_Assurances_Enonce_EMSI.pptx",
+        "sha256": "ca0924bde0508a08057916c014d69e8ccd8f727be1285567ec13569fd379fc3a"
+      },
+      {
+        "path": "data/financial_inputs.json",
+        "sha256": "ea07e6a3a40fbe312aac43e85ab79e1e5eb23451f2c2042a1fb37534091445a0"
+      },
+      {
+        "path": "data/financial_ledger.json",
+        "sha256": "9c05dafcbea3b0fefa3925e1f28e1495724a9c2872e905072931388bcc84e4a6"
+      },
+      {
+        "path": "data/incidents.json",
+        "sha256": "8578ceecaa39325e2d3c23c98bf3f1216690b23bbc794e1fd33844fcebe9931c"
+      },
+      {
+        "path": "data/audit_evidence.json",
+        "sha256": "c7c40e3431dc485c145f419d8d3e9448e2b444144f79e645cc4e033ef184465e"
+      },
+      {
+        "path": "data/scoring_framework.json",
+        "sha256": "3f50bccc6663f1e1e7c5d05122d312ce997e1bd9381d4b898ae9a23ca6b1df01"
+      }
+    ]
+  }
+}

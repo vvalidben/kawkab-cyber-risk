@@ -1,0 +1,58 @@
+{
+  "command": "python -X utf8 models/financial_models.py --output results/sprint8/reproduction",
+  "python": "3.14.7",
+  "trials_central_per_risk": 200000,
+  "sensitivity_runs": 13,
+  "trials_per_sensitivity": 50000,
+  "files": [
+    {
+      "file": "R02_results.json",
+      "original_sha256": "ca5ae53321b51147b6afba147fc5ae259b1ffa0400778b418f9d52a373729fcb",
+      "reproduced_sha256": "ca5ae53321b51147b6afba147fc5ae259b1ffa0400778b418f9d52a373729fcb",
+      "byte_identical": true
+    },
+    {
+      "file": "R05_results.json",
+      "original_sha256": "9bd55f88befe75a59a496bbd35d83028debd860a83857200d11c561038256bb0",
+      "reproduced_sha256": "9bd55f88befe75a59a496bbd35d83028debd860a83857200d11c561038256bb0",
+      "byte_identical": true
+    },
+    {
+      "file": "model_results.json",
+      "original_sha256": "f9d9fa1b1efb19762374acc6dfa086de7432a3ba034d59b6c99209f7b7707945",
+      "reproduced_sha256": "f9d9fa1b1efb19762374acc6dfa086de7432a3ba034d59b6c99209f7b7707945",
+      "byte_identical": true
+    },
+    {
+      "file": "sensitivity_ale.json",
+      "original_sha256": "7f7207f678867dfaceef9295384396a2ed0476377711af77738cd27e1cfba037",
+      "reproduced_sha256": "7f7207f678867dfaceef9295384396a2ed0476377711af77738cd27e1cfba037",
+      "byte_identical": true
+    },
+    {
+      "file": "sensitivity_tail.json",
+      "original_sha256": "7c2dd653fe84a7f64709684d984d36a8913305a8cc225437e8a5b1032e0502be",
+      "reproduced_sha256": "7c2dd653fe84a7f64709684d984d36a8913305a8cc225437e8a5b1032e0502be",
+      "byte_identical": true
+    },
+    {
+      "file": "chart_data.json",
+      "original_sha256": "4d5c2b9cff8af0ab85481494ca26fc5cf1d207a4bf347177db3247bf3b1fa30f",
+      "reproduced_sha256": "4d5c2b9cff8af0ab85481494ca26fc5cf1d207a4bf347177db3247bf3b1fa30f",
+      "byte_identical": true
+    },
+    {
+      "file": "annual_samples_R02.json.gz",
+      "original_sha256": "8177d12545a06213405db0d09400832712f5eefac93777c5697bc090fcfb0216",
+      "reproduced_sha256": "8177d12545a06213405db0d09400832712f5eefac93777c5697bc090fcfb0216",
+      "byte_identical": true
+    },
+    {
+      "file": "annual_samples_R05.json.gz",
+      "original_sha256": "c8ad5a29ff6c5764c61786ed668c480ee04d92e4d2b3342ab716ceef79f93b67",
+      "reproduced_sha256": "c8ad5a29ff6c5764c61786ed668c480ee04d92e4d2b3342ab716ceef79f93b67",
+      "byte_identical": true
+    }
+  ],
+  "success": true
+}

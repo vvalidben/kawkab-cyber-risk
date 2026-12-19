@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-18",
+  "method": "Trois PNG Sprint5 réellement affichés avec view_image puis inspectés : titres, horizons, axes,12 placements uniques, légende et planchers de couleur. Revue antérieure conservée dans avant_sprint5.",
+  "scope": "Inspection du rendu PNG uniquement ; SVG générés à partir des mêmes cellules JSON. La génération ne constitue pas une revue.",
+  "images": [
+    {
+      "file": "results/matrice_inherent.png",
+      "sha256": "da4ef997231ef22be4705e66e29ebfc64737f119e2f9cb1ad32e5f32a273dacd",
+      "inspected": true,
+      "result": "Lisible ;12 risques,5 Critiques et7 Élevés aux points centraux ; aucun texte tronqué."
+    },
+    {
+      "file": "results/matrice_current.png",
+      "sha256": "da490b429d696ccba99134bfd54f9c713a21ba7baa4b800ed0d8aa327d16bdd8",
+      "inspected": true,
+      "result": "Lisible ;12 risques,5 Critiques et7 Élevés après retrait des crédits ; aucune troncature."
+    },
+    {
+      "file": "results/matrice_target.png",
+      "sha256": "d8009c94885123dcae1cdaa18026de390493b04e6edb8b429080d1512bf0b66f",
+      "inspected": true,
+      "result": "Lisible ;3 Critiques/8 Élevés/1 Modéré ; horizon après validation et caractère conditionnel explicites."
+    }
+  ]
+}

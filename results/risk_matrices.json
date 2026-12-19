@@ -1,0 +1,675 @@
+{
+  "inherent": {
+    "state": "inherent",
+    "cells": [
+      {
+        "likelihood": 1,
+        "impact": 1,
+        "score": 1,
+        "raw_band": "Faible",
+        "decision_band": "Faible",
+        "risk_ids": []
+      },
+      {
+        "likelihood": 1,
+        "impact": 2,
+        "score": 2,
+        "raw_band": "Faible",
+        "decision_band": "Faible",
+        "risk_ids": []
+      },
+      {
+        "likelihood": 1,
+        "impact": 3,
+        "score": 3,
+        "raw_band": "Faible",
+        "decision_band": "Faible",
+        "risk_ids": []
+      },
+      {
+        "likelihood": 1,
+        "impact": 4,
+        "score": 4,
+        "raw_band": "Faible",
+        "decision_band": "Élevé",
+        "risk_ids": []
+      },
+      {
+        "likelihood": 1,
+        "impact": 5,
+        "score": 5,
+        "raw_band": "Modéré",
+        "decision_band": "Critique",
+        "risk_ids": []
+      },
+      {
+        "likelihood": 2,
+        "impact": 1,
+        "score": 2,
+        "raw_band": "Faible",
+        "decision_band": "Faible",
+        "risk_ids": []
+      },
+      {
+        "likelihood": 2,
+        "impact": 2,
+        "score": 4,
+        "raw_band": "Faible",
+        "decision_band": "Faible",
+        "risk_ids": []
+      },
+      {
+        "likelihood": 2,
+        "impact": 3,
+        "score": 6,
+        "raw_band": "Modéré",
+        "decision_band": "Modéré",
+        "risk_ids": []
+      },
+      {
+        "likelihood": 2,
+        "impact": 4,
+        "score": 8,
+        "raw_band": "Modéré",
+        "decision_band": "Élevé",
+        "risk_ids": []
+      },
+      {
+        "likelihood": 2,
+        "impact": 5,
+        "score": 10,
+        "raw_band": "Élevé",
+        "decision_band": "Critique",
+        "risk_ids": []
+      },
+      {
+        "likelihood": 3,
+        "impact": 1,
+        "score": 3,
+        "raw_band": "Faible",
+        "decision_band": "Faible",
+        "risk_ids": []
+      },
+      {
+        "likelihood": 3,
+        "impact": 2,
+        "score": 6,
+        "raw_band": "Modéré",
+        "decision_band": "Modéré",
+        "risk_ids": []
+      },
+      {
+        "likelihood": 3,
+        "impact": 3,
+        "score": 9,
+        "raw_band": "Modéré",
+        "decision_band": "Modéré",
+        "risk_ids": []
+      },
+      {
+        "likelihood": 3,
+        "impact": 4,
+        "score": 12,
+        "raw_band": "Élevé",
+        "decision_band": "Élevé",
+        "risk_ids": [
+          "R03",
+          "R08",
+          "R11"
+        ]
+      },
+      {
+        "likelihood": 3,
+        "impact": 5,
+        "score": 15,
+        "raw_band": "Élevé",
+        "decision_band": "Critique",
+        "risk_ids": [
+          "R02",
+          "R04",
+          "R12"
+        ]
+      },
+      {
+        "likelihood": 4,
+        "impact": 1,
+        "score": 4,
+        "raw_band": "Faible",
+        "decision_band": "Faible",
+        "risk_ids": []
+      },
+      {
+        "likelihood": 4,
+        "impact": 2,
+        "score": 8,
+        "raw_band": "Modéré",
+        "decision_band": "Modéré",
+        "risk_ids": []
+      },
+      {
+        "likelihood": 4,
+        "impact": 3,
+        "score": 12,
+        "raw_band": "Élevé",
+        "decision_band": "Élevé",
+        "risk_ids": [
+          "R09",
+          "R10"
+        ]
+      },
+      {
+        "likelihood": 4,
+        "impact": 4,
+        "score": 16,
+        "raw_band": "Critique",
+        "decision_band": "Critique",
+        "risk_ids": [
+          "R06",
+          "R07"
+        ]
+      },
+      {
+        "likelihood": 4,
+        "impact": 5,
+        "score": 20,
+        "raw_band": "Critique",
+        "decision_band": "Critique",
+        "risk_ids": []
+      },
+      {
+        "likelihood": 5,
+        "impact": 1,
+        "score": 5,
+        "raw_band": "Modéré",
+        "decision_band": "Modéré",
+        "risk_ids": []
+      },
+      {
+        "likelihood": 5,
+        "impact": 2,
+        "score": 10,
+        "raw_band": "Élevé",
+        "decision_band": "Élevé",
+        "risk_ids": []
+      },
+      {
+        "likelihood": 5,
+        "impact": 3,
+        "score": 15,
+        "raw_band": "Élevé",
+        "decision_band": "Élevé",
+        "risk_ids": [
+          "R01",
+          "R05"
+        ]
+      },
+      {
+        "likelihood": 5,
+        "impact": 4,
+        "score": 20,
+        "raw_band": "Critique",
+        "decision_band": "Critique",
+        "risk_ids": []
+      },
+      {
+        "likelihood": 5,
+        "impact": 5,
+        "score": 25,
+        "raw_band": "Critique",
+        "decision_band": "Critique",
+        "risk_ids": []
+      }
+    ],
+    "total_risks": 12,
+    "version": "sprint5"
+  },
+  "current": {
+    "state": "current",
+    "cells": [
+      {
+        "likelihood": 1,
+        "impact": 1,
+        "score": 1,
+        "raw_band": "Faible",
+        "decision_band": "Faible",
+        "risk_ids": []
+      },
+      {
+        "likelihood": 1,
+        "impact": 2,
+        "score": 2,
+        "raw_band": "Faible",
+        "decision_band": "Faible",
+        "risk_ids": []
+      },
+      {
+        "likelihood": 1,
+        "impact": 3,
+        "score": 3,
+        "raw_band": "Faible",
+        "decision_band": "Faible",
+        "risk_ids": []
+      },
+      {
+        "likelihood": 1,
+        "impact": 4,
+        "score": 4,
+        "raw_band": "Faible",
+        "decision_band": "Élevé",
+        "risk_ids": []
+      },
+      {
+        "likelihood": 1,
+        "impact": 5,
+        "score": 5,
+        "raw_band": "Modéré",
+        "decision_band": "Critique",
+        "risk_ids": []
+      },
+      {
+        "likelihood": 2,
+        "impact": 1,
+        "score": 2,
+        "raw_band": "Faible",
+        "decision_band": "Faible",
+        "risk_ids": []
+      },
+      {
+        "likelihood": 2,
+        "impact": 2,
+        "score": 4,
+        "raw_band": "Faible",
+        "decision_band": "Faible",
+        "risk_ids": []
+      },
+      {
+        "likelihood": 2,
+        "impact": 3,
+        "score": 6,
+        "raw_band": "Modéré",
+        "decision_band": "Modéré",
+        "risk_ids": []
+      },
+      {
+        "likelihood": 2,
+        "impact": 4,
+        "score": 8,
+        "raw_band": "Modéré",
+        "decision_band": "Élevé",
+        "risk_ids": []
+      },
+      {
+        "likelihood": 2,
+        "impact": 5,
+        "score": 10,
+        "raw_band": "Élevé",
+        "decision_band": "Critique",
+        "risk_ids": []
+      },
+      {
+        "likelihood": 3,
+        "impact": 1,
+        "score": 3,
+        "raw_band": "Faible",
+        "decision_band": "Faible",
+        "risk_ids": []
+      },
+      {
+        "likelihood": 3,
+        "impact": 2,
+        "score": 6,
+        "raw_band": "Modéré",
+        "decision_band": "Modéré",
+        "risk_ids": []
+      },
+      {
+        "likelihood": 3,
+        "impact": 3,
+        "score": 9,
+        "raw_band": "Modéré",
+        "decision_band": "Modéré",
+        "risk_ids": []
+      },
+      {
+        "likelihood": 3,
+        "impact": 4,
+        "score": 12,
+        "raw_band": "Élevé",
+        "decision_band": "Élevé",
+        "risk_ids": [
+          "R03",
+          "R08",
+          "R11"
+        ]
+      },
+      {
+        "likelihood": 3,
+        "impact": 5,
+        "score": 15,
+        "raw_band": "Élevé",
+        "decision_band": "Critique",
+        "risk_ids": [
+          "R02",
+          "R04",
+          "R12"
+        ]
+      },
+      {
+        "likelihood": 4,
+        "impact": 1,
+        "score": 4,
+        "raw_band": "Faible",
+        "decision_band": "Faible",
+        "risk_ids": []
+      },
+      {
+        "likelihood": 4,
+        "impact": 2,
+        "score": 8,
+        "raw_band": "Modéré",
+        "decision_band": "Modéré",
+        "risk_ids": []
+      },
+      {
+        "likelihood": 4,
+        "impact": 3,
+        "score": 12,
+        "raw_band": "Élevé",
+        "decision_band": "Élevé",
+        "risk_ids": [
+          "R09",
+          "R10"
+        ]
+      },
+      {
+        "likelihood": 4,
+        "impact": 4,
+        "score": 16,
+        "raw_band": "Critique",
+        "decision_band": "Critique",
+        "risk_ids": [
+          "R06",
+          "R07"
+        ]
+      },
+      {
+        "likelihood": 4,
+        "impact": 5,
+        "score": 20,
+        "raw_band": "Critique",
+        "decision_band": "Critique",
+        "risk_ids": []
+      },
+      {
+        "likelihood": 5,
+        "impact": 1,
+        "score": 5,
+        "raw_band": "Modéré",
+        "decision_band": "Modéré",
+        "risk_ids": []
+      },
+      {
+        "likelihood": 5,
+        "impact": 2,
+        "score": 10,
+        "raw_band": "Élevé",
+        "decision_band": "Élevé",
+        "risk_ids": []
+      },
+      {
+        "likelihood": 5,
+        "impact": 3,
+        "score": 15,
+        "raw_band": "Élevé",
+        "decision_band": "Élevé",
+        "risk_ids": [
+          "R01",
+          "R05"
+        ]
+      },
+      {
+        "likelihood": 5,
+        "impact": 4,
+        "score": 20,
+        "raw_band": "Critique",
+        "decision_band": "Critique",
+        "risk_ids": []
+      },
+      {
+        "likelihood": 5,
+        "impact": 5,
+        "score": 25,
+        "raw_band": "Critique",
+        "decision_band": "Critique",
+        "risk_ids": []
+      }
+    ],
+    "total_risks": 12,
+    "version": "sprint5"
+  },
+  "target": {
+    "state": "target",
+    "cells": [
+      {
+        "likelihood": 1,
+        "impact": 1,
+        "score": 1,
+        "raw_band": "Faible",
+        "decision_band": "Faible",
+        "risk_ids": []
+      },
+      {
+        "likelihood": 1,
+        "impact": 2,
+        "score": 2,
+        "raw_band": "Faible",
+        "decision_band": "Faible",
+        "risk_ids": []
+      },
+      {
+        "likelihood": 1,
+        "impact": 3,
+        "score": 3,
+        "raw_band": "Faible",
+        "decision_band": "Faible",
+        "risk_ids": []
+      },
+      {
+        "likelihood": 1,
+        "impact": 4,
+        "score": 4,
+        "raw_band": "Faible",
+        "decision_band": "Élevé",
+        "risk_ids": []
+      },
+      {
+        "likelihood": 1,
+        "impact": 5,
+        "score": 5,
+        "raw_band": "Modéré",
+        "decision_band": "Critique",
+        "risk_ids": []
+      },
+      {
+        "likelihood": 2,
+        "impact": 1,
+        "score": 2,
+        "raw_band": "Faible",
+        "decision_band": "Faible",
+        "risk_ids": []
+      },
+      {
+        "likelihood": 2,
+        "impact": 2,
+        "score": 4,
+        "raw_band": "Faible",
+        "decision_band": "Faible",
+        "risk_ids": []
+      },
+      {
+        "likelihood": 2,
+        "impact": 3,
+        "score": 6,
+        "raw_band": "Modéré",
+        "decision_band": "Modéré",
+        "risk_ids": []
+      },
+      {
+        "likelihood": 2,
+        "impact": 4,
+        "score": 8,
+        "raw_band": "Modéré",
+        "decision_band": "Élevé",
+        "risk_ids": [
+          "R03",
+          "R06",
+          "R07"
+        ]
+      },
+      {
+        "likelihood": 2,
+        "impact": 5,
+        "score": 10,
+        "raw_band": "Élevé",
+        "decision_band": "Critique",
+        "risk_ids": [
+          "R02",
+          "R04",
+          "R12"
+        ]
+      },
+      {
+        "likelihood": 3,
+        "impact": 1,
+        "score": 3,
+        "raw_band": "Faible",
+        "decision_band": "Faible",
+        "risk_ids": []
+      },
+      {
+        "likelihood": 3,
+        "impact": 2,
+        "score": 6,
+        "raw_band": "Modéré",
+        "decision_band": "Modéré",
+        "risk_ids": []
+      },
+      {
+        "likelihood": 3,
+        "impact": 3,
+        "score": 9,
+        "raw_band": "Modéré",
+        "decision_band": "Modéré",
+        "risk_ids": [
+          "R01"
+        ]
+      },
+      {
+        "likelihood": 3,
+        "impact": 4,
+        "score": 12,
+        "raw_band": "Élevé",
+        "decision_band": "Élevé",
+        "risk_ids": [
+          "R08",
+          "R11"
+        ]
+      },
+      {
+        "likelihood": 3,
+        "impact": 5,
+        "score": 15,
+        "raw_band": "Élevé",
+        "decision_band": "Critique",
+        "risk_ids": []
+      },
+      {
+        "likelihood": 4,
+        "impact": 1,
+        "score": 4,
+        "raw_band": "Faible",
+        "decision_band": "Faible",
+        "risk_ids": []
+      },
+      {
+        "likelihood": 4,
+        "impact": 2,
+        "score": 8,
+        "raw_band": "Modéré",
+        "decision_band": "Modéré",
+        "risk_ids": []
+      },
+      {
+        "likelihood": 4,
+        "impact": 3,
+        "score": 12,
+        "raw_band": "Élevé",
+        "decision_band": "Élevé",
+        "risk_ids": [
+          "R09",
+          "R10"
+        ]
+      },
+      {
+        "likelihood": 4,
+        "impact": 4,
+        "score": 16,
+        "raw_band": "Critique",
+        "decision_band": "Critique",
+        "risk_ids": []
+      },
+      {
+        "likelihood": 4,
+        "impact": 5,
+        "score": 20,
+        "raw_band": "Critique",
+        "decision_band": "Critique",
+        "risk_ids": []
+      },
+      {
+        "likelihood": 5,
+        "impact": 1,
+        "score": 5,
+        "raw_band": "Modéré",
+        "decision_band": "Modéré",
+        "risk_ids": []
+      },
+      {
+        "likelihood": 5,
+        "impact": 2,
+        "score": 10,
+        "raw_band": "Élevé",
+        "decision_band": "Élevé",
+        "risk_ids": []
+      },
+      {
+        "likelihood": 5,
+        "impact": 3,
+        "score": 15,
+        "raw_band": "Élevé",
+        "decision_band": "Élevé",
+        "risk_ids": [
+          "R05"
+        ]
+      },
+      {
+        "likelihood": 5,
+        "impact": 4,
+        "score": 20,
+        "raw_band": "Critique",
+        "decision_band": "Critique",
+        "risk_ids": []
+      },
+      {
+        "likelihood": 5,
+        "impact": 5,
+        "score": 25,
+        "raw_band": "Critique",
+        "decision_band": "Critique",
+        "risk_ids": []
+      }
+    ],
+    "total_risks": 12,
+    "version": "sprint5"
+  }
+}

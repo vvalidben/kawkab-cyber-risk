@@ -1,0 +1,59 @@
+[
+  {
+    "source": "sources/sprint8/SJ01.pdf",
+    "sha256": "4b5e910545336cc9d66e0a4f9af648f1b10f1c9dfb97059e610751783d2ad7ed",
+    "pages": 29,
+    "text_file": "results/sprint8/legal/SJ01.txt",
+    "text_characters": 61607
+  },
+  {
+    "source": "sources/sprint8/SJ02.pdf",
+    "sha256": "77147d96b77e5919bd05894fcc921636354798485c29aee78b023c4e6559ded4",
+    "pages": 72,
+    "text_file": "results/sprint8/legal/SJ02.txt",
+    "text_characters": 323092
+  },
+  {
+    "source": "sources/sprint8/SJ03_actualise.pdf",
+    "sha256": "1038f8660a2ead60c7bee96786f5fb1604a51f3cd88dd392b31696fe1ff7708d",
+    "pages": 68,
+    "text_file": "results/sprint8/legal/SJ03_actualise.txt",
+    "text_characters": 269518
+  },
+  {
+    "source": "sources/sprint8/SJ04.pdf",
+    "sha256": "f322054cfdf528d3f4db58aedd0a2568a386c2dc0151bc0d18c16295d0d84f08",
+    "pages": 6,
+    "text_file": "results/sprint8/legal/SJ04.txt",
+    "text_characters": 125
+  },
+  {
+    "source": "sources/sprint8/SJ04_www.pdf",
+    "sha256": "f322054cfdf528d3f4db58aedd0a2568a386c2dc0151bc0d18c16295d0d84f08",
+    "pages": 6,
+    "text_file": "results/sprint8/legal/SJ04_www.txt",
+    "text_characters": 125,
+    "renders": [
+      "results/sprint8/legal/ACAPS_1.png",
+      "results/sprint8/legal/ACAPS_2.png",
+      "results/sprint8/legal/ACAPS_3.png",
+      "results/sprint8/legal/ACAPS_4.png",
+      "results/sprint8/legal/ACAPS_5.png",
+      "results/sprint8/legal/ACAPS_6.png"
+    ]
+  },
+  {
+    "source": "sources/sprint8/SJ09.pdf",
+    "sha256": "d41625d4de0aef925247fbcf0b234870fecbe06c515c463916bc8f64295b953e",
+    "pages": 62,
+    "text_file": "results/sprint8/legal/SJ09.txt",
+    "text_characters": 98511
+  },
+  {
+    "source": "sources/sprint8/SJ11.pdf",
+    "sha256": "5432ef987e7171cd3765c38371eada7fb660dc14a39b0cc4237abe89f0659d59",
+    "pages": 88,
+    "text_file": "results/sprint8/legal/SJ11.txt",
+    "text_characters": 225220
+  }
+]

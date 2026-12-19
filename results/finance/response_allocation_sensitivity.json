@@ -1,0 +1,68 @@
+[
+  {
+    "incremental_fraction": 0,
+    "analytical": {
+      "risk_id": "R02",
+      "unit": "kMAD",
+      "event_unit": "épisode central",
+      "sle_kmad_per_event": 5640.0,
+      "aro_events_per_year": 0.454835298220727,
+      "ale_kmad_per_year": 2565.2710819649,
+      "ale_mad_per_year": 2565271.0819649003,
+      "annual_variance_kmad2": 25253435.835412297,
+      "annual_probability_at_least_one": 0.3500000000000002,
+      "mean_duration_event_weighted_hours": 47.0,
+      "frequency_gamma_shape": 4.0,
+      "frequency_gamma_scale": 0.11370882455518175,
+      "additional_response_expected_kmad_per_event": 0.0,
+      "annual_response_increment_kmad": 0.0,
+      "formula": "E[sum(Y_i)] ; indépendance centrale lambda/(q,coût). Variante dépendante : somme conditionnelle par environnement ; SLE pondérée par fréquence.",
+      "confidence": "C"
+    },
+    "condition": "Frais de réponse réellement supplémentaires aux coûts IT de F02 ; aucune preuve de cette ventilation disponible."
+  },
+  {
+    "incremental_fraction": 0.5,
+    "analytical": {
+      "risk_id": "R02",
+      "unit": "kMAD",
+      "event_unit": "épisode central",
+      "sle_kmad_per_event": 5906.666666666667,
+      "aro_events_per_year": 0.454835298220727,
+      "ale_kmad_per_year": 2686.560494823761,
+      "ale_mad_per_year": 2686560.494823761,
+      "annual_variance_kmad2": 26814372.407799594,
+      "annual_probability_at_least_one": 0.3500000000000002,
+      "mean_duration_event_weighted_hours": 47.0,
+      "frequency_gamma_shape": 4.0,
+      "frequency_gamma_scale": 0.11370882455518175,
+      "additional_response_expected_kmad_per_event": 266.6666666666667,
+      "annual_response_increment_kmad": 121.28941285886054,
+      "formula": "E[sum(Y_i)] ; indépendance centrale lambda/(q,coût). Variante dépendante : somme conditionnelle par environnement ; SLE pondérée par fréquence.",
+      "confidence": "C"
+    },
+    "condition": "Frais de réponse réellement supplémentaires aux coûts IT de F02 ; aucune preuve de cette ventilation disponible."
+  },
+  {
+    "incremental_fraction": 1,
+    "analytical": {
+      "risk_id": "R02",
+      "unit": "kMAD",
+      "event_unit": "épisode central",
+      "sle_kmad_per_event": 6173.333333333333,
+      "aro_events_per_year": 0.454835298220727,
+      "ale_kmad_per_year": 2807.849907682621,
+      "ale_mad_per_year": 2807849.907682621,
+      "annual_variance_kmad2": 28449752.747510288,
+      "annual_probability_at_least_one": 0.3500000000000002,
+      "mean_duration_event_weighted_hours": 47.0,
+      "frequency_gamma_shape": 4.0,
+      "frequency_gamma_scale": 0.11370882455518175,
+      "additional_response_expected_kmad_per_event": 533.3333333333334,
+      "annual_response_increment_kmad": 242.5788257177211,
+      "formula": "E[sum(Y_i)] ; indépendance centrale lambda/(q,coût). Variante dépendante : somme conditionnelle par environnement ; SLE pondérée par fréquence.",
+      "confidence": "C"
+    },
+    "condition": "Frais de réponse réellement supplémentaires aux coûts IT de F02 ; aucune preuve de cette ventilation disponible."
+  }
+]

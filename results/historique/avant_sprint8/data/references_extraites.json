@@ -1,0 +1,43 @@
+[
+  {
+    "id": "REF01",
+    "source_slide": 11,
+    "label": "ISO/IEC 27005:2022",
+    "description_verbatim": "Cadre de gestion des risques liés à la sécurité de l’information.",
+    "references_verbatim": [
+      "iso.org/fr/standard/80585.html"
+    ],
+    "verification_status": "Référence transcrite de l’énoncé ; contenu externe, articles, version et dates non vérifiés dans le Sprint 1"
+  },
+  {
+    "id": "REF02",
+    "source_slide": 11,
+    "label": "NIST SP 800-30 Rev. 1",
+    "description_verbatim": "Guide d’appréciation des risques : sources de menace, événements, vulnérabilités, vraisemblance, impact et incertitude.",
+    "references_verbatim": [
+      "csrc.nist.gov/pubs/sp/800/30/r1/final"
+    ],
+    "verification_status": "Référence transcrite de l’énoncé ; contenu externe, articles, version et dates non vérifiés dans le Sprint 1"
+  },
+  {
+    "id": "REF03",
+    "source_slide": 11,
+    "label": "CNDP / DGSSI",
+    "description_verbatim": "Loi 09-08 : sécurité des traitements, sous-traitants et transferts à l’étranger. Loi 05-20 et DNSSI : vérifier le statut IIV/SIS (et le décret cloud 2-24-921). Le cas ne fournit pas de désignation IIV.",
+    "references_verbatim": [
+      "cndp.ma",
+      "dgssi.gov.ma"
+    ],
+    "verification_status": "Référence transcrite de l’énoncé ; contenu externe, articles, version et dates non vérifiés dans le Sprint 1"
+  },
+  {
+    "id": "REF04",
+    "source_slide": 11,
+    "label": "ACAPS",
+    "description_verbatim": "Loi 17-99, loi 64-12 et circulaires ACAPS en vigueur. Orientations SBR Pilier 2 (contrôle interne, PCA, sous-traitance) : point de départ, pas preuve d’obligation.",
+    "references_verbatim": [
+      "acaps.ma"
+    ],
+    "verification_status": "Référence transcrite de l’énoncé ; contenu externe, articles, version et dates non vérifiés dans le Sprint 1"
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "files": [
+    {
+      "path": "deliverables\\Kawkab_Assurances_Comite_Risques_Final.pptx",
+      "size_bytes": 580166,
+      "sha256": "6bc46c785be9c05eda24af8ad5125a43eaf672b44bc95994ee1b7615d50ab589"
+    },
+    {
+      "path": "deliverables\\Preparation_orale_Kawkab.md",
+      "size_bytes": 5028,
+      "sha256": "487cd44cb234f19e67e3a72a674f199330eeff538c648b8f0143ac19c70439a4"
+    },
+    {
+      "path": "deliverables\\Kawkab_Sources_Calculs.zip",
+      "size_bytes": 11343095,
+      "sha256": "45f564db3b25d29cf45ff8210a7266180b750e05ac4058a1d82f1d49e2cdf7fc"
+    }
+  ]
+}

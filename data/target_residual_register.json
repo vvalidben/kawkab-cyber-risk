@@ -1,0 +1,2805 @@
+{
+  "date": "2026-12-18",
+  "state": "Cibles de conception non établies, confianceC",
+  "horizon": "12 mois après vérification finM12, T0 et date de cible à fixer",
+  "portfolio_id": "PA",
+  "risk_count": 12,
+  "risks": [
+    {
+      "risk_id": "R01",
+      "title": "Consultation illicite par un compte intermédiaire compromis",
+      "owner": {
+        "proposed_function": "Distribution",
+        "approval_status": "Proposé ; titulaire et délégation à confirmer",
+        "technical_support": "DSI/RSSI ; ne vaut pas acceptation métier"
+      },
+      "current": {
+        "state_definition": "Contrôles existants à l’arrêté seulement ; aucune mesure candidate créditée.",
+        "likelihood": {
+          "probability_working_range": {
+            "low": 0.5,
+            "central": 0.85,
+            "high": 0.99
+          },
+          "levels": {
+            "low": 4,
+            "central": 5,
+            "high": 5
+          },
+          "meaning": "Au moins un épisode avec conséquence métier dans l’horizon01/12/2026–30/11/2027 ; non ARO, non taux d’alertes.",
+          "rationale": "Révision Sprint5 : contrôle constaté mais aucune ampleur de réduction annuelle démontrée. Retrait du crédit numérique de jugement ; valeurs de travail de l’inhérent conservées par prudence, non preuve d’absence d’effet. Le mot de passe existe, sans efficacité mesurée contre secrets volés et comptes partagés.",
+          "confidence": "C",
+          "assumption_id": "AR01"
+        },
+        "impact": {
+          "aggregation": "Maximum des six dimensions, par épisode borné",
+          "dimensions": {
+            "operations": {
+              "low": 1,
+              "central": 1,
+              "high": 2,
+              "rationale": "Pas d’arrêt significatif dans la lecture bornée ; incident local peut perturber le service (haut2).",
+              "confidence": "C"
+            },
+            "financial": {
+              "low": 1,
+              "central": 3,
+              "high": 3,
+              "rationale": "Coût par épisode supposé 300–800 kMAD de réponse F03, central500 ; bas<100 si clôture limitée. Aucun coût par dossier F05 multiplié sans dénominateur.",
+              "confidence": "C"
+            },
+            "privacy": {
+              "low": 2,
+              "central": 3,
+              "high": 4,
+              "rationale": "Hypothèse 100/300/3 000 personnes ordinaires distinctes →2/3/4. Les 300 contrats de I05 ne prouvent pas 300 personnes.",
+              "confidence": "C"
+            },
+            "integrity": {
+              "low": 1,
+              "central": 1,
+              "high": 1,
+              "rationale": "Lecture seule dans cette frontière, pas modification de droits.",
+              "confidence": "C"
+            },
+            "legal": {
+              "low": 2,
+              "central": 3,
+              "high": 3,
+              "rationale": "De l’écart interne à une atteinte substantielle aux droits, niveau3 conditionnel ; aucune amende présumée.",
+              "confidence": "C"
+            },
+            "reputation": {
+              "low": 2,
+              "central": 3,
+              "high": 4,
+              "rationale": "Réaction limitée à nationale selon publicité ; central communauté/intermédiaires <=30 jours supposés.",
+              "confidence": "C"
+            }
+          },
+          "confidence": "C",
+          "assumption_id": "AR01"
+        },
+        "results": {
+          "low": {
+            "score": 8,
+            "impact": 2,
+            "raw_band": "Modéré",
+            "decision_band": "Modéré",
+            "confidence": "C",
+            "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+          },
+          "central": {
+            "score": 15,
+            "impact": 3,
+            "raw_band": "Élevé",
+            "decision_band": "Élevé",
+            "confidence": "C",
+            "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+          },
+          "high": {
+            "score": 20,
+            "impact": 4,
+            "raw_band": "Critique",
+            "decision_band": "Critique",
+            "confidence": "C",
+            "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+          }
+        },
+        "score_rationale": "V5 × max des six dimensions I3 = 15 ; brut Élevé, décision Élevé. PlanchersI4/I5 et confiance distincte appliqués.",
+        "confidence": "C",
+        "confidence_rationale": "Une hypothèse déterminante de fréquence, population, durée ou efficacité reste non validée ; aucune acceptation ordinaire en confianceC.",
+        "bounds_interpretation": "Cas de travail bas/central/haut, pas intervalle statistique ; haut combine prudence V et I, sans probabilité jointe affirmée."
+      },
+      "target": {
+        "state_definition": "Estimation conditionnelle à finM12 vérifiée, annualisée sur les12 mois suivants ; aucune mesure déjà réalisée.",
+        "horizon": "12 mois après validation de la configuration cible àfinM12 ; date dépend deT0, pas l’exposition moyenne de l’année de déploiement",
+        "likelihood": {
+          "probability_working_range": {
+            "low": 0.05,
+            "central": 0.3,
+            "high": 0.75
+          },
+          "levels": {
+            "low": 2,
+            "central": 3,
+            "high": 4
+          },
+          "rationale": "MFA portail, fin du partage et PAM réduiraient les accès usurpés. Vol de session et postes agents non gérés persistent ; M11/M01 non financés.",
+          "confidence": "C",
+          "assumption_id": "TR01"
+        },
+        "impact": {
+          "aggregation": "Maximum des six dimensions ; épisode identique au courant",
+          "dimensions": {
+            "operations": {
+              "low": 1,
+              "central": 1,
+              "high": 2,
+              "rationale": "Gravité conditionnelle conservée : Pas d’arrêt significatif dans la lecture bornée ; incident local peut perturber le service (haut2). Aucun plafond de volume, durée ou dommage d’un épisode réussi démontré par ce portefeuille ; aucune baisse de cette dimension créditée.",
+              "confidence": "C"
+            },
+            "financial": {
+              "low": 1,
+              "central": 3,
+              "high": 3,
+              "rationale": "Gravité conditionnelle conservée : Coût par épisode supposé 300–800 kMAD de réponse F03, central500 ; bas<100 si clôture limitée. Aucun coût par dossier F05 multiplié sans dénominateur. Aucun plafond de volume, durée ou dommage d’un épisode réussi démontré par ce portefeuille ; aucune baisse de cette dimension créditée.",
+              "confidence": "C"
+            },
+            "privacy": {
+              "low": 2,
+              "central": 3,
+              "high": 4,
+              "rationale": "Gravité conditionnelle conservée : Hypothèse 100/300/3 000 personnes ordinaires distinctes →2/3/4. Les 300 contrats de I05 ne prouvent pas 300 personnes. Aucun plafond de volume, durée ou dommage d’un épisode réussi démontré par ce portefeuille ; aucune baisse de cette dimension créditée.",
+              "confidence": "C"
+            },
+            "integrity": {
+              "low": 1,
+              "central": 1,
+              "high": 1,
+              "rationale": "Gravité conditionnelle conservée : Lecture seule dans cette frontière, pas modification de droits. Aucun plafond de volume, durée ou dommage d’un épisode réussi démontré par ce portefeuille ; aucune baisse de cette dimension créditée.",
+              "confidence": "C"
+            },
+            "legal": {
+              "low": 2,
+              "central": 3,
+              "high": 3,
+              "rationale": "Gravité conditionnelle conservée : De l’écart interne à une atteinte substantielle aux droits, niveau3 conditionnel ; aucune amende présumée. Aucun plafond de volume, durée ou dommage d’un épisode réussi démontré par ce portefeuille ; aucune baisse de cette dimension créditée.",
+              "confidence": "C"
+            },
+            "reputation": {
+              "low": 2,
+              "central": 3,
+              "high": 4,
+              "rationale": "Gravité conditionnelle conservée : Réaction limitée à nationale selon publicité ; central communauté/intermédiaires <=30 jours supposés. Aucun plafond de volume, durée ou dommage d’un épisode réussi démontré par ce portefeuille ; aucune baisse de cette dimension créditée.",
+              "confidence": "C"
+            }
+          },
+          "confidence": "C"
+        },
+        "confidence": "C",
+        "confidence_rationale": "Efficacité et périmètre non vérifiés ; nombres de cible sont hypothèses de conception, jamais une acceptation anticipée.",
+        "selected_measure_ids": [
+          "M02"
+        ],
+        "required_test_ids": [
+          "T-M02"
+        ],
+        "verification_required": "Collecter essais de contournement, couverture et incidents/volumes ; la plage reste hypothèse TR01, pas effet mesuré.",
+        "annual_probability_is_measured": false,
+        "all_prerequisites_required": [
+          "G00",
+          "G02",
+          "G03",
+          "GCIBLE"
+        ],
+        "results": {
+          "low": {
+            "score": 4,
+            "impact": 2,
+            "raw_band": "Faible",
+            "decision_band": "Faible",
+            "confidence": "C",
+            "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+          },
+          "central": {
+            "score": 9,
+            "impact": 3,
+            "raw_band": "Modéré",
+            "decision_band": "Modéré",
+            "confidence": "C",
+            "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+          },
+          "high": {
+            "score": 16,
+            "impact": 4,
+            "raw_band": "Critique",
+            "decision_band": "Critique",
+            "confidence": "C",
+            "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+          }
+        },
+        "score": 9,
+        "impact_level": 3,
+        "status": "Cible estimée, non mise en œuvre, non testée, non acceptée",
+        "score_rationale": "V3 × I3 = 9, brut Modéré, décision Modéré après planchers ; confianceC et borne haute Critique interdisent l’acceptation ordinaire ici.",
+        "effect_on_likelihood": -2,
+        "effect_on_impact": 0,
+        "failure_rule": "Si test/couverture/dépendance échoue, aucun crédit cible : utiliser la cotation actuelle et réévaluer ; aucune baisse de l’état actuel sur promesse."
+      },
+      "legal_obligation_ids": [
+        "J01",
+        "J08",
+        "J10"
+      ],
+      "ordinary_acceptance_now": false,
+      "central_moderate_eligibility_only": true
+    },
+    {
+      "risk_id": "R02",
+      "title": "Rançongiciel sur le cœur métier à Casablanca",
+      "owner": {
+        "proposed_function": "Sinistres ; coordination DG des services partagés",
+        "approval_status": "Proposé ; titulaire et délégation à confirmer",
+        "technical_support": "DSI/RSSI ; ne vaut pas acceptation métier"
+      },
+      "current": {
+        "state_definition": "Contrôles existants à l’arrêté seulement ; aucune mesure candidate créditée.",
+        "likelihood": {
+          "probability_working_range": {
+            "low": 0.1,
+            "central": 0.35,
+            "high": 0.7
+          },
+          "levels": {
+            "low": 2,
+            "central": 3,
+            "high": 4
+          },
+          "meaning": "Au moins un épisode avec conséquence métier dans l’horizon01/12/2026–30/11/2027 ; non ARO, non taux d’alertes.",
+          "rationale": "EDR, MFA VPN et SOC sont reconnus, mais couverture et efficacité sur cette chaîne non démontrées. Même V3 central et bornes ; aucune remise numérique automatique.",
+          "confidence": "C",
+          "assumption_id": "AR02"
+        },
+        "impact": {
+          "aggregation": "Maximum des six dimensions, par épisode borné",
+          "dimensions": {
+            "operations": {
+              "low": 4,
+              "central": 5,
+              "high": 5,
+              "rationale": "Durée centrale48 h, tolérance déclarations8 h P14 : ratio6 →5 ; bas12 h →4, haut96 h →5. Le test12 h P13 n’est pas un engagement de reprise cyber.",
+              "confidence": "C"
+            },
+            "financial": {
+              "low": 3,
+              "central": 5,
+              "high": 5,
+              "rationale": "Repère de sévérité : 48 h×120 kMAD/h F02=5 760 kMAD →5 ; bas12 h=1 440 →3. Ni SLE complète ni coûts réponse additionnés à ce stade.",
+              "confidence": "C"
+            },
+            "privacy": {
+              "low": 1,
+              "central": 1,
+              "high": 2,
+              "rationale": "Pas d’exfiltration présumée ; accès accessoire aux identifiants possible, borne2.",
+              "confidence": "C"
+            },
+            "integrity": {
+              "low": 2,
+              "central": 3,
+              "high": 4,
+              "rationale": "Reconstruction et transactions en attente, central3 ; lot non réconciliable au haut4. Perte irrécouvrable systémique non présumée.",
+              "confidence": "C"
+            },
+            "legal": {
+              "low": 2,
+              "central": 3,
+              "high": 4,
+              "rationale": "Conséquence réglementaire conditionnelle jusqu’au contrôle matériel4 ; pas de sanction certaine.",
+              "confidence": "C"
+            },
+            "reputation": {
+              "low": 2,
+              "central": 3,
+              "high": 4,
+              "rationale": "Communauté régionale au central, publicité nationale au haut ; durées hypothétiques.",
+              "confidence": "C"
+            }
+          },
+          "confidence": "C",
+          "assumption_id": "AR02"
+        },
+        "results": {
+          "low": {
+            "score": 8,
+            "impact": 4,
+            "raw_band": "Modéré",
+            "decision_band": "Élevé",
+            "confidence": "C",
+            "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+          },
+          "central": {
+            "score": 15,
+            "impact": 5,
+            "raw_band": "Élevé",
+            "decision_band": "Critique",
+            "confidence": "C",
+            "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+          },
+          "high": {
+            "score": 20,
+            "impact": 5,
+            "raw_band": "Critique",
+            "decision_band": "Critique",
+            "confidence": "C",
+            "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+          }
+        },
+        "score_rationale": "V3 × max des six dimensions I5 = 15 ; brut Élevé, décision Critique. PlanchersI4/I5 et confiance distincte appliqués.",
+        "confidence": "C",
+        "confidence_rationale": "Une hypothèse déterminante de fréquence, population, durée ou efficacité reste non validée ; aucune acceptation ordinaire en confianceC.",
+        "bounds_interpretation": "Cas de travail bas/central/haut, pas intervalle statistique ; haut combine prudence V et I, sans probabilité jointe affirmée."
+      },
+      "target": {
+        "state_definition": "Estimation conditionnelle à finM12 vérifiée, annualisée sur les12 mois suivants ; aucune mesure déjà réalisée.",
+        "horizon": "12 mois après validation de la configuration cible àfinM12 ; date dépend deT0, pas l’exposition moyenne de l’année de déploiement",
+        "likelihood": {
+          "probability_working_range": {
+            "low": 0.04,
+            "central": 0.15,
+            "high": 0.4
+          },
+          "levels": {
+            "low": 1,
+            "central": 2,
+            "high": 3
+          },
+          "rationale": "Réduction des entrées par privilèges/patchs et des échecs de copie ; M09 ne supprime pas l’infection. EDR/SOC étendus et exerciceM10 absents.",
+          "confidence": "C",
+          "assumption_id": "TR02"
+        },
+        "impact": {
+          "aggregation": "Maximum des six dimensions ; épisode identique au courant",
+          "dimensions": {
+            "operations": {
+              "low": 4,
+              "central": 5,
+              "high": 5,
+              "rationale": "Gravité conditionnelle conservée : Durée centrale48 h, tolérance déclarations8 h P14 : ratio6 →5 ; bas12 h →4, haut96 h →5. Le test12 h P13 n’est pas un engagement de reprise cyber. Aucun plafond de volume, durée ou dommage d’un épisode réussi démontré par ce portefeuille ; aucune baisse de cette dimension créditée.",
+              "confidence": "C"
+            },
+            "financial": {
+              "low": 3,
+              "central": 5,
+              "high": 5,
+              "rationale": "Gravité conditionnelle conservée : Repère de sévérité : 48 h×120 kMAD/h F02=5 760 kMAD →5 ; bas12 h=1 440 →3. Ni SLE complète ni coûts réponse additionnés à ce stade. Aucun plafond de volume, durée ou dommage d’un épisode réussi démontré par ce portefeuille ; aucune baisse de cette dimension créditée.",
+              "confidence": "C"
+            },
+            "privacy": {
+              "low": 1,
+              "central": 1,
+              "high": 2,
+              "rationale": "Gravité conditionnelle conservée : Pas d’exfiltration présumée ; accès accessoire aux identifiants possible, borne2. Aucun plafond de volume, durée ou dommage d’un épisode réussi démontré par ce portefeuille ; aucune baisse de cette dimension créditée.",
+              "confidence": "C"
+            },
+            "integrity": {
+              "low": 2,
+              "central": 3,
+              "high": 4,
+              "rationale": "Gravité conditionnelle conservée : Reconstruction et transactions en attente, central3 ; lot non réconciliable au haut4. Perte irrécouvrable systémique non présumée. Aucun plafond de volume, durée ou dommage d’un épisode réussi démontré par ce portefeuille ; aucune baisse de cette dimension créditée.",
+              "confidence": "C"
+            },
+            "legal": {
+              "low": 2,
+              "central": 3,
+              "high": 4,
+              "rationale": "Gravité conditionnelle conservée : Conséquence réglementaire conditionnelle jusqu’au contrôle matériel4 ; pas de sanction certaine. Aucun plafond de volume, durée ou dommage d’un épisode réussi démontré par ce portefeuille ; aucune baisse de cette dimension créditée.",
+              "confidence": "C"
+            },
+            "reputation": {
+              "low": 2,
+              "central": 3,
+              "high": 4,
+              "rationale": "Gravité conditionnelle conservée : Communauté régionale au central, publicité nationale au haut ; durées hypothétiques. Aucun plafond de volume, durée ou dommage d’un épisode réussi démontré par ce portefeuille ; aucune baisse de cette dimension créditée.",
+              "confidence": "C"
+            }
+          },
+          "confidence": "C"
+        },
+        "confidence": "C",
+        "confidence_rationale": "Efficacité et périmètre non vérifiés ; nombres de cible sont hypothèses de conception, jamais une acceptation anticipée.",
+        "selected_measure_ids": [
+          "M02",
+          "M04",
+          "M09"
+        ],
+        "required_test_ids": [
+          "T-M02",
+          "T-M04",
+          "T-M09"
+        ],
+        "verification_required": "T-M02/T-M04/T-M09 ; aucune baisse I5 car retour métier propre total dans tolérances non démontré, ni mode dégradé financé.",
+        "annual_probability_is_measured": false,
+        "all_prerequisites_required": [
+          "G00",
+          "G02",
+          "G03",
+          "GCIBLE"
+        ],
+        "results": {
+          "low": {
+            "score": 4,
+            "impact": 4,
+            "raw_band": "Faible",
+            "decision_band": "Élevé",
+            "confidence": "C",
+            "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+          },
+          "central": {
+            "score": 10,
+            "impact": 5,
+            "raw_band": "Élevé",
+            "decision_band": "Critique",
+            "confidence": "C",
+            "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+          },
+          "high": {
+            "score": 15,
+            "impact": 5,
+            "raw_band": "Élevé",
+            "decision_band": "Critique",
+            "confidence": "C",
+            "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+          }
+        },
+        "score": 10,
+        "impact_level": 5,
+        "status": "Cible estimée, non mise en œuvre, non testée, non acceptée",
+        "score_rationale": "V2 × I5 = 10, brut Élevé, décision Critique après planchers ; confianceC et borne haute Critique interdisent l’acceptation ordinaire ici.",
+        "effect_on_likelihood": -1,
+        "effect_on_impact": 0,
+        "failure_rule": "Si test/couverture/dépendance échoue, aucun crédit cible : utiliser la cotation actuelle et réévaluer ; aucune baisse de l’état actuel sur promesse."
+      },
+      "legal_obligation_ids": [
+        "J01",
+        "J05",
+        "J07",
+        "J08",
+        "J09",
+        "J10"
+      ],
+      "ordinary_acceptance_now": false,
+      "central_moderate_eligibility_only": false
+    },
+    {
+      "risk_id": "R03",
+      "title": "Altération de garanties via un accès privilégié éditeur",
+      "owner": {
+        "proposed_function": "Distribution",
+        "approval_status": "Proposé ; titulaire et délégation à confirmer",
+        "technical_support": "DSI/RSSI ; ne vaut pas acceptation métier"
+      },
+      "current": {
+        "state_definition": "Contrôles existants à l’arrêté seulement ; aucune mesure candidate créditée.",
+        "likelihood": {
+          "probability_working_range": {
+            "low": 0.1,
+            "central": 0.35,
+            "high": 0.7
+          },
+          "levels": {
+            "low": 2,
+            "central": 3,
+            "high": 4
+          },
+          "meaning": "Au moins un épisode avec conséquence métier dans l’horizon01/12/2026–30/11/2027 ; non ARO, non taux d’alertes.",
+          "rationale": "Scan des correctifs, SOC et séparation de directions ne prouvent ni PAM ni double contrôle des écritures. Valeurs inchangées ; risque à reconfigurer si l’éditeur ne peut pas écrire.",
+          "confidence": "C",
+          "assumption_id": "AR03"
+        },
+        "impact": {
+          "aggregation": "Maximum des six dimensions, par épisode borné",
+          "dimensions": {
+            "operations": {
+              "low": 1,
+              "central": 2,
+              "high": 3,
+              "rationale": "Interruption de l’émission hypothétique8 h sur48 h →2 ; haut48 h sur48 h →3.",
+              "confidence": "C"
+            },
+            "financial": {
+              "low": 2,
+              "central": 3,
+              "high": 4,
+              "rationale": "Réponse et correction supposées500 kMAD →3 ; bas100, haut1 500. Aucun tarif de fraude RIB transposé.",
+              "confidence": "C"
+            },
+            "privacy": {
+              "low": 1,
+              "central": 2,
+              "high": 3,
+              "rationale": "Consultations accessoires supposées <=100 personnes ordinaires au central, pas exfiltration massive par défaut.",
+              "confidence": "C"
+            },
+            "integrity": {
+              "low": 3,
+              "central": 4,
+              "high": 4,
+              "rationale": "Lot hypothétique101/2 000/100 000 contrats →3/4/4. Aucun lot réellement altéré n’est rapporté.",
+              "confidence": "C"
+            },
+            "legal": {
+              "low": 2,
+              "central": 3,
+              "high": 4,
+              "rationale": "Atteinte substantielle aux obligations et droits au central ; conséquence4 seulement conditionnelle.",
+              "confidence": "C"
+            },
+            "reputation": {
+              "low": 2,
+              "central": 3,
+              "high": 4,
+              "rationale": "Litiges limités au central communauté30 jours, haut national ; hypothèses à valider.",
+              "confidence": "C"
+            }
+          },
+          "confidence": "C",
+          "assumption_id": "AR03"
+        },
+        "results": {
+          "low": {
+            "score": 6,
+            "impact": 3,
+            "raw_band": "Modéré",
+            "decision_band": "Modéré",
+            "confidence": "C",
+            "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+          },
+          "central": {
+            "score": 12,
+            "impact": 4,
+            "raw_band": "Élevé",
+            "decision_band": "Élevé",
+            "confidence": "C",
+            "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+          },
+          "high": {
+            "score": 16,
+            "impact": 4,
+            "raw_band": "Critique",
+            "decision_band": "Critique",
+            "confidence": "C",
+            "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+          }
+        },
+        "score_rationale": "V3 × max des six dimensions I4 = 12 ; brut Élevé, décision Élevé. PlanchersI4/I5 et confiance distincte appliqués.",
+        "confidence": "C",
+        "confidence_rationale": "Une hypothèse déterminante de fréquence, population, durée ou efficacité reste non validée ; aucune acceptation ordinaire en confianceC.",
+        "bounds_interpretation": "Cas de travail bas/central/haut, pas intervalle statistique ; haut combine prudence V et I, sans probabilité jointe affirmée."
+      },
+      "target": {
+        "state_definition": "Estimation conditionnelle à finM12 vérifiée, annualisée sur les12 mois suivants ; aucune mesure déjà réalisée.",
+        "horizon": "12 mois après validation de la configuration cible àfinM12 ; date dépend deT0, pas l’exposition moyenne de l’année de déploiement",
+        "likelihood": {
+          "probability_working_range": {
+            "low": 0.04,
+            "central": 0.15,
+            "high": 0.6
+          },
+          "levels": {
+            "low": 1,
+            "central": 2,
+            "high": 4
+          },
+          "rationale": "Accès éditeur nominatifs, temporaires, contrôlés et trace des changements ; clauses seules ne valent pas contrôle technique.",
+          "confidence": "C",
+          "assumption_id": "TR03"
+        },
+        "impact": {
+          "aggregation": "Maximum des six dimensions ; épisode identique au courant",
+          "dimensions": {
+            "operations": {
+              "low": 1,
+              "central": 2,
+              "high": 3,
+              "rationale": "Gravité conditionnelle conservée : Interruption de l’émission hypothétique8 h sur48 h →2 ; haut48 h sur48 h →3. Aucun plafond de volume, durée ou dommage d’un épisode réussi démontré par ce portefeuille ; aucune baisse de cette dimension créditée.",
+              "confidence": "C"
+            },
+            "financial": {
+              "low": 2,
+              "central": 3,
+              "high": 4,
+              "rationale": "Gravité conditionnelle conservée : Réponse et correction supposées500 kMAD →3 ; bas100, haut1 500. Aucun tarif de fraude RIB transposé. Aucun plafond de volume, durée ou dommage d’un épisode réussi démontré par ce portefeuille ; aucune baisse de cette dimension créditée.",
+              "confidence": "C"
+            },
+            "privacy": {
+              "low": 1,
+              "central": 2,
+              "high": 3,
+              "rationale": "Gravité conditionnelle conservée : Consultations accessoires supposées <=100 personnes ordinaires au central, pas exfiltration massive par défaut. Aucun plafond de volume, durée ou dommage d’un épisode réussi démontré par ce portefeuille ; aucune baisse de cette dimension créditée.",
+              "confidence": "C"
+            },
+            "integrity": {
+              "low": 3,
+              "central": 4,
+              "high": 4,
+              "rationale": "Gravité conditionnelle conservée : Lot hypothétique101/2 000/100 000 contrats →3/4/4. Aucun lot réellement altéré n’est rapporté. Aucun plafond de volume, durée ou dommage d’un épisode réussi démontré par ce portefeuille ; aucune baisse de cette dimension créditée.",
+              "confidence": "C"
+            },
+            "legal": {
+              "low": 2,
+              "central": 3,
+              "high": 4,
+              "rationale": "Gravité conditionnelle conservée : Atteinte substantielle aux obligations et droits au central ; conséquence4 seulement conditionnelle. Aucun plafond de volume, durée ou dommage d’un épisode réussi démontré par ce portefeuille ; aucune baisse de cette dimension créditée.",
+              "confidence": "C"
+            },
+            "reputation": {
+              "low": 2,
+              "central": 3,
+              "high": 4,
+              "rationale": "Gravité conditionnelle conservée : Litiges limités au central communauté30 jours, haut national ; hypothèses à valider. Aucun plafond de volume, durée ou dommage d’un épisode réussi démontré par ce portefeuille ; aucune baisse de cette dimension créditée.",
+              "confidence": "C"
+            }
+          },
+          "confidence": "C"
+        },
+        "confidence": "C",
+        "confidence_rationale": "Efficacité et périmètre non vérifiés ; nombres de cible sont hypothèses de conception, jamais une acceptation anticipée.",
+        "selected_measure_ids": [
+          "M02",
+          "M04",
+          "M12"
+        ],
+        "required_test_ids": [
+          "T-M02",
+          "T-M04",
+          "T-M12"
+        ],
+        "verification_required": "T-M02/T-M04, autorisations d’écriture réelles et tests d’abus ; lot altérable toujours potentiellement2 000, I4 conservé.",
+        "annual_probability_is_measured": false,
+        "all_prerequisites_required": [
+          "G00",
+          "G02",
+          "G03",
+          "GCIBLE"
+        ],
+        "results": {
+          "low": {
+            "score": 3,
+            "impact": 3,
+            "raw_band": "Faible",
+            "decision_band": "Faible",
+            "confidence": "C",
+            "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+          },
+          "central": {
+            "score": 8,
+            "impact": 4,
+            "raw_band": "Modéré",
+            "decision_band": "Élevé",
+            "confidence": "C",
+            "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+          },
+          "high": {
+            "score": 16,
+            "impact": 4,
+            "raw_band": "Critique",
+            "decision_band": "Critique",
+            "confidence": "C",
+            "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+          }
+        },
+        "score": 8,
+        "impact_level": 4,
+        "status": "Cible estimée, non mise en œuvre, non testée, non acceptée",
+        "score_rationale": "V2 × I4 = 8, brut Modéré, décision Élevé après planchers ; confianceC et borne haute Critique interdisent l’acceptation ordinaire ici.",
+        "effect_on_likelihood": -1,
+        "effect_on_impact": 0,
+        "failure_rule": "Si test/couverture/dépendance échoue, aucun crédit cible : utiliser la cotation actuelle et réévaluer ; aucune baisse de l’état actuel sur promesse."
+      },
+      "legal_obligation_ids": [
+        "J01",
+        "J05",
+        "J06",
+        "J08",
+        "J11"
+      ],
+      "ordinary_acceptance_now": false,
+      "central_moderate_eligibility_only": false
+    },
+    {
+      "risk_id": "R04",
+      "title": "Panne du cœur par exploitation d’un correctif critique en retard",
+      "owner": {
+        "proposed_function": "Sinistres ; coordination DG des services partagés",
+        "approval_status": "Proposé ; titulaire et délégation à confirmer",
+        "technical_support": "DSI/RSSI ; ne vaut pas acceptation métier"
+      },
+      "current": {
+        "state_definition": "Contrôles existants à l’arrêté seulement ; aucune mesure candidate créditée.",
+        "likelihood": {
+          "probability_working_range": {
+            "low": 0.1,
+            "central": 0.35,
+            "high": 0.7
+          },
+          "levels": {
+            "low": 2,
+            "central": 3,
+            "high": 4
+          },
+          "meaning": "Au moins un épisode avec conséquence métier dans l’horizon01/12/2026–30/11/2027 ; non ARO, non taux d’alertes.",
+          "rationale": "La découverte des retards n’est pas leur correction. EDR/SOC et réplication ne démontrent pas blocage du défaut ou secours exempt. Aucun gain chiffré.",
+          "confidence": "C",
+          "assumption_id": "AR04"
+        },
+        "impact": {
+          "aggregation": "Maximum des six dimensions, par épisode borné",
+          "dimensions": {
+            "operations": {
+              "low": 3,
+              "central": 5,
+              "high": 5,
+              "rationale": "Hypothèses8/24/72 h ; sur déclaration8 h →3/5/5. Ne pas appliquer mécaniquement le test de bascule12 h à une vulnérabilité commune.",
+              "confidence": "C"
+            },
+            "financial": {
+              "low": 3,
+              "central": 4,
+              "high": 5,
+              "rationale": "Repère F02 : 24×120=2 880 kMAD →4 ; bas8×120=960 →3 ; haut72×120=8 640 →5.",
+              "confidence": "C"
+            },
+            "privacy": {
+              "low": 1,
+              "central": 1,
+              "high": 1,
+              "rationale": "Déni de service borné : aucune lecture de données dans cette chaîne.",
+              "confidence": "C"
+            },
+            "integrity": {
+              "low": 1,
+              "central": 2,
+              "high": 3,
+              "rationale": "Transactions réversibles interrompues au central, isolées ou plus étendues aux bornes ; pas altération massive affirmée.",
+              "confidence": "C"
+            },
+            "legal": {
+              "low": 2,
+              "central": 3,
+              "high": 4,
+              "rationale": "Conséquence de continuité et droits conditionnelle3, pas d’illégalité déjà constatée.",
+              "confidence": "C"
+            },
+            "reputation": {
+              "low": 2,
+              "central": 3,
+              "high": 4,
+              "rationale": "Atteinte à la confiance supposée communauté au central, nationale au haut.",
+              "confidence": "C"
+            }
+          },
+          "confidence": "C",
+          "assumption_id": "AR04"
+        },
+        "results": {
+          "low": {
+            "score": 6,
+            "impact": 3,
+            "raw_band": "Modéré",
+            "decision_band": "Modéré",
+            "confidence": "C",
+            "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+          },
+          "central": {
+            "score": 15,
+            "impact": 5,
+            "raw_band": "Élevé",
+            "decision_band": "Critique",
+            "confidence": "C",
+            "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+          },
+          "high": {
+            "score": 20,
+            "impact": 5,
+            "raw_band": "Critique",
+            "decision_band": "Critique",
+            "confidence": "C",
+            "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+          }
+        },
+        "score_rationale": "V3 × max des six dimensions I5 = 15 ; brut Élevé, décision Critique. PlanchersI4/I5 et confiance distincte appliqués.",
+        "confidence": "C",
+        "confidence_rationale": "Une hypothèse déterminante de fréquence, population, durée ou efficacité reste non validée ; aucune acceptation ordinaire en confianceC.",
+        "bounds_interpretation": "Cas de travail bas/central/haut, pas intervalle statistique ; haut combine prudence V et I, sans probabilité jointe affirmée."
+      },
+      "target": {
+        "state_definition": "Estimation conditionnelle à finM12 vérifiée, annualisée sur les12 mois suivants ; aucune mesure déjà réalisée.",
+        "horizon": "12 mois après validation de la configuration cible àfinM12 ; date dépend deT0, pas l’exposition moyenne de l’année de déploiement",
+        "likelihood": {
+          "probability_working_range": {
+            "low": 0.04,
+            "central": 0.15,
+            "high": 0.4
+          },
+          "levels": {
+            "low": 1,
+            "central": 2,
+            "high": 3
+          },
+          "rationale": "Fermeture des retards et gestion durable réduiraient le succès d’exploitation ; ni tous les nouveaux défauts ni la récidive ne sont éliminés.",
+          "confidence": "C",
+          "assumption_id": "TR04"
+        },
+        "impact": {
+          "aggregation": "Maximum des six dimensions ; épisode identique au courant",
+          "dimensions": {
+            "operations": {
+              "low": 3,
+              "central": 5,
+              "high": 5,
+              "rationale": "Gravité conditionnelle conservée : Hypothèses8/24/72 h ; sur déclaration8 h →3/5/5. Ne pas appliquer mécaniquement le test de bascule12 h à une vulnérabilité commune. Aucun plafond de volume, durée ou dommage d’un épisode réussi démontré par ce portefeuille ; aucune baisse de cette dimension créditée.",
+              "confidence": "C"
+            },
+            "financial": {
+              "low": 3,
+              "central": 4,
+              "high": 5,
+              "rationale": "Gravité conditionnelle conservée : Repère F02 : 24×120=2 880 kMAD →4 ; bas8×120=960 →3 ; haut72×120=8 640 →5. Aucun plafond de volume, durée ou dommage d’un épisode réussi démontré par ce portefeuille ; aucune baisse de cette dimension créditée.",
+              "confidence": "C"
+            },
+            "privacy": {
+              "low": 1,
+              "central": 1,
+              "high": 1,
+              "rationale": "Gravité conditionnelle conservée : Déni de service borné : aucune lecture de données dans cette chaîne. Aucun plafond de volume, durée ou dommage d’un épisode réussi démontré par ce portefeuille ; aucune baisse de cette dimension créditée.",
+              "confidence": "C"
+            },
+            "integrity": {
+              "low": 1,
+              "central": 2,
+              "high": 3,
+              "rationale": "Gravité conditionnelle conservée : Transactions réversibles interrompues au central, isolées ou plus étendues aux bornes ; pas altération massive affirmée. Aucun plafond de volume, durée ou dommage d’un épisode réussi démontré par ce portefeuille ; aucune baisse de cette dimension créditée.",
+              "confidence": "C"
+            },
+            "legal": {
+              "low": 2,
+              "central": 3,
+              "high": 4,
+              "rationale": "Gravité conditionnelle conservée : Conséquence de continuité et droits conditionnelle3, pas d’illégalité déjà constatée. Aucun plafond de volume, durée ou dommage d’un épisode réussi démontré par ce portefeuille ; aucune baisse de cette dimension créditée.",
+              "confidence": "C"
+            },
+            "reputation": {
+              "low": 2,
+              "central": 3,
+              "high": 4,
+              "rationale": "Gravité conditionnelle conservée : Atteinte à la confiance supposée communauté au central, nationale au haut. Aucun plafond de volume, durée ou dommage d’un épisode réussi démontré par ce portefeuille ; aucune baisse de cette dimension créditée.",
+              "confidence": "C"
+            }
+          },
+          "confidence": "C"
+        },
+        "confidence": "C",
+        "confidence_rationale": "Efficacité et périmètre non vérifiés ; nombres de cible sont hypothèses de conception, jamais une acceptation anticipée.",
+        "selected_measure_ids": [
+          "M04",
+          "M09"
+        ],
+        "required_test_ids": [
+          "T-M04",
+          "T-M09"
+        ],
+        "verification_required": "Rescans et non-régression sur production/secours, preuves de restauration ; I5 conservé faute de délai métier vérifié.",
+        "annual_probability_is_measured": false,
+        "all_prerequisites_required": [
+          "G00",
+          "G02",
+          "G03",
+          "GCIBLE"
+        ],
+        "results": {
+          "low": {
+            "score": 3,
+            "impact": 3,
+            "raw_band": "Faible",
+            "decision_band": "Faible",
+            "confidence": "C",
+            "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+          },
+          "central": {
+            "score": 10,
+            "impact": 5,
+            "raw_band": "Élevé",
+            "decision_band": "Critique",
+            "confidence": "C",
+            "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+          },
+          "high": {
+            "score": 15,
+            "impact": 5,
+            "raw_band": "Élevé",
+            "decision_band": "Critique",
+            "confidence": "C",
+            "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+          }
+        },
+        "score": 10,
+        "impact_level": 5,
+        "status": "Cible estimée, non mise en œuvre, non testée, non acceptée",
+        "score_rationale": "V2 × I5 = 10, brut Élevé, décision Critique après planchers ; confianceC et borne haute Critique interdisent l’acceptation ordinaire ici.",
+        "effect_on_likelihood": -1,
+        "effect_on_impact": 0,
+        "failure_rule": "Si test/couverture/dépendance échoue, aucun crédit cible : utiliser la cotation actuelle et réévaluer ; aucune baisse de l’état actuel sur promesse."
+      },
+      "legal_obligation_ids": [
+        "J01",
+        "J08",
+        "J09",
+        "J11"
+      ],
+      "ordinary_acceptance_now": false,
+      "central_moderate_eligibility_only": false
+    },
+    {
+      "risk_id": "R05",
+      "title": "Détournement d’un paiement par changement frauduleux de RIB",
+      "owner": {
+        "proposed_function": "Sinistres",
+        "approval_status": "Proposé ; titulaire et délégation à confirmer",
+        "technical_support": "DSI/RSSI ; ne vaut pas acceptation métier"
+      },
+      "current": {
+        "state_definition": "Contrôles existants à l’arrêté seulement ; aucune mesure candidate créditée.",
+        "likelihood": {
+          "probability_working_range": {
+            "low": 0.6,
+            "central": 0.9999176544910071,
+            "high": 0.999999
+          },
+          "levels": {
+            "low": 4,
+            "central": 5,
+            "high": 5
+          },
+          "meaning": "Au moins un épisode avec conséquence métier dans l’horizon01/12/2026–30/11/2027 ; non ARO, non taux d’alertes.",
+          "rationale": "Révision Sprint5 : point central aligné sur le Gamma-Poisson du Sprint4, sous stationnarité et prior subjectif. Ce n’est pas une mesure empirique de99,9918 %. Bas60 % conservé comme scénario de rupture de régime ; haut99,9999 % de précaution. Plage non statistique, V5 central inchangé.",
+          "confidence": "C",
+          "assumption_id": "AR05"
+        },
+        "impact": {
+          "aggregation": "Maximum des six dimensions, par épisode borné",
+          "dimensions": {
+            "operations": {
+              "low": 1,
+              "central": 1,
+              "high": 2,
+              "rationale": "Un paiement peut être repris sans arrêt significatif du service ; haut perturbation limitée.",
+              "confidence": "B"
+            },
+            "financial": {
+              "low": 1,
+              "central": 1,
+              "high": 1,
+              "rationale": "Fourchette fournie F04 : 15–80 kMAD nets par cas →1. 520 kMAD I02 est total de14 cas, jamais perte unique. Le seuil50 n’est pas plafond universel.",
+              "confidence": "B"
+            },
+            "privacy": {
+              "low": 1,
+              "central": 2,
+              "high": 3,
+              "rationale": "Données d’identité/RIB d’une victime, gravité élevée supposée : niveau2 ; haut plusieurs personnes <=100 de gravité élevée →3.",
+              "confidence": "B"
+            },
+            "integrity": {
+              "low": 3,
+              "central": 3,
+              "high": 3,
+              "rationale": "Un paiement non autorisé suffit au niveau3 de la grille, indépendamment de son montant.",
+              "confidence": "B"
+            },
+            "legal": {
+              "low": 2,
+              "central": 3,
+              "high": 3,
+              "rationale": "Paiement indu et atteinte substantielle aux droits : conséquence3 conditionnelle, non constat juridique d’une infraction de Kawkab.",
+              "confidence": "B"
+            },
+            "reputation": {
+              "low": 1,
+              "central": 2,
+              "high": 3,
+              "rationale": "Litige individuel au central ; campagne liée médiatisée au haut3 sans national présumé.",
+              "confidence": "B"
+            }
+          },
+          "confidence": "B",
+          "assumption_id": "AR05"
+        },
+        "results": {
+          "low": {
+            "score": 12,
+            "impact": 3,
+            "raw_band": "Élevé",
+            "decision_band": "Élevé",
+            "confidence": "C",
+            "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+          },
+          "central": {
+            "score": 15,
+            "impact": 3,
+            "raw_band": "Élevé",
+            "decision_band": "Élevé",
+            "confidence": "C",
+            "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+          },
+          "high": {
+            "score": 15,
+            "impact": 3,
+            "raw_band": "Élevé",
+            "decision_band": "Élevé",
+            "confidence": "C",
+            "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+          }
+        },
+        "score_rationale": "V5 × max des six dimensions I3 = 15 ; brut Élevé, décision Élevé. PlanchersI4/I5 et confiance distincte appliqués.",
+        "confidence": "C",
+        "confidence_rationale": "Une hypothèse déterminante de fréquence, population, durée ou efficacité reste non validée ; aucune acceptation ordinaire en confianceC.",
+        "bounds_interpretation": "Cas de travail bas/central/haut, pas intervalle statistique ; haut combine prudence V et I, sans probabilité jointe affirmée."
+      },
+      "target": {
+        "state_definition": "Estimation conditionnelle à finM12 vérifiée, annualisée sur les12 mois suivants ; aucune mesure déjà réalisée.",
+        "horizon": "12 mois après validation de la configuration cible àfinM12 ; date dépend deT0, pas l’exposition moyenne de l’année de déploiement",
+        "likelihood": {
+          "probability_working_range": {
+            "low": 0.6,
+            "central": 0.9999176544910071,
+            "high": 0.999999
+          },
+          "levels": {
+            "low": 4,
+            "central": 5,
+            "high": 5
+          },
+          "rationale": "Double validation et vérification du bénéficiaire réduiraient le taux de succès, mais la probabilité d’au moins un cas peut rester>=80 % ; aucun crédit numérique de V sans calibration.",
+          "confidence": "C",
+          "assumption_id": "TR05"
+        },
+        "impact": {
+          "aggregation": "Maximum des six dimensions ; épisode identique au courant",
+          "dimensions": {
+            "operations": {
+              "low": 1,
+              "central": 1,
+              "high": 2,
+              "rationale": "Gravité conditionnelle conservée : Un paiement peut être repris sans arrêt significatif du service ; haut perturbation limitée. Aucun plafond de volume, durée ou dommage d’un épisode réussi démontré par ce portefeuille ; aucune baisse de cette dimension créditée.",
+              "confidence": "C"
+            },
+            "financial": {
+              "low": 1,
+              "central": 1,
+              "high": 1,
+              "rationale": "Gravité conditionnelle conservée : Fourchette fournie F04 : 15–80 kMAD nets par cas →1. 520 kMAD I02 est total de14 cas, jamais perte unique. Le seuil50 n’est pas plafond universel. Aucun plafond de volume, durée ou dommage d’un épisode réussi démontré par ce portefeuille ; aucune baisse de cette dimension créditée.",
+              "confidence": "C"
+            },
+            "privacy": {
+              "low": 1,
+              "central": 2,
+              "high": 3,
+              "rationale": "Gravité conditionnelle conservée : Données d’identité/RIB d’une victime, gravité élevée supposée : niveau2 ; haut plusieurs personnes <=100 de gravité élevée →3. Aucun plafond de volume, durée ou dommage d’un épisode réussi démontré par ce portefeuille ; aucune baisse de cette dimension créditée.",
+              "confidence": "C"
+            },
+            "integrity": {
+              "low": 3,
+              "central": 3,
+              "high": 3,
+              "rationale": "Gravité conditionnelle conservée : Un paiement non autorisé suffit au niveau3 de la grille, indépendamment de son montant. Aucun plafond de volume, durée ou dommage d’un épisode réussi démontré par ce portefeuille ; aucune baisse de cette dimension créditée.",
+              "confidence": "C"
+            },
+            "legal": {
+              "low": 2,
+              "central": 3,
+              "high": 3,
+              "rationale": "Gravité conditionnelle conservée : Paiement indu et atteinte substantielle aux droits : conséquence3 conditionnelle, non constat juridique d’une infraction de Kawkab. Aucun plafond de volume, durée ou dommage d’un épisode réussi démontré par ce portefeuille ; aucune baisse de cette dimension créditée.",
+              "confidence": "C"
+            },
+            "reputation": {
+              "low": 1,
+              "central": 2,
+              "high": 3,
+              "rationale": "Gravité conditionnelle conservée : Litige individuel au central ; campagne liée médiatisée au haut3 sans national présumé. Aucun plafond de volume, durée ou dommage d’un épisode réussi démontré par ce portefeuille ; aucune baisse de cette dimension créditée.",
+              "confidence": "C"
+            }
+          },
+          "confidence": "C"
+        },
+        "confidence": "C",
+        "confidence_rationale": "Efficacité et périmètre non vérifiés ; nombres de cible sont hypothèses de conception, jamais une acceptation anticipée.",
+        "selected_measure_ids": [
+          "M03",
+          "M02",
+          "M12"
+        ],
+        "required_test_ids": [
+          "T-M03",
+          "T-M02",
+          "T-M12"
+        ],
+        "verification_required": "T-M03 tous canaux, rapprochement des14 cas, overrides et dépendance des validateurs ; taux futur à établir avant franchissement d’un seuil V.",
+        "annual_probability_is_measured": false,
+        "all_prerequisites_required": [
+          "G00",
+          "G02",
+          "G03",
+          "GCIBLE"
+        ],
+        "results": {
+          "low": {
+            "score": 12,
+            "impact": 3,
+            "raw_band": "Élevé",
+            "decision_band": "Élevé",
+            "confidence": "C",
+            "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+          },
+          "central": {
+            "score": 15,
+            "impact": 3,
+            "raw_band": "Élevé",
+            "decision_band": "Élevé",
+            "confidence": "C",
+            "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+          },
+          "high": {
+            "score": 15,
+            "impact": 3,
+            "raw_band": "Élevé",
+            "decision_band": "Élevé",
+            "confidence": "C",
+            "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+          }
+        },
+        "score": 15,
+        "impact_level": 3,
+        "status": "Cible estimée, non mise en œuvre, non testée, non acceptée",
+        "score_rationale": "V5 × I3 = 15, brut Élevé, décision Élevé après planchers ; confianceC et borne haute Élevé interdisent l’acceptation ordinaire ici.",
+        "effect_on_likelihood": 0,
+        "effect_on_impact": 0,
+        "failure_rule": "Si test/couverture/dépendance échoue, aucun crédit cible : utiliser la cotation actuelle et réévaluer ; aucune baisse de l’état actuel sur promesse."
+      },
+      "legal_obligation_ids": [
+        "J01",
+        "J05",
+        "J06",
+        "J08",
+        "J11"
+      ],
+      "ordinary_acceptance_now": false,
+      "central_moderate_eligibility_only": false
+    },
+    {
+      "risk_id": "R06",
+      "title": "Lecture inter-banques via l’autorisation défaillante des API",
+      "owner": {
+        "proposed_function": "Distribution",
+        "approval_status": "Proposé ; titulaire et délégation à confirmer",
+        "technical_support": "DSI/RSSI ; ne vaut pas acceptation métier"
+      },
+      "current": {
+        "state_definition": "Contrôles existants à l’arrêté seulement ; aucune mesure candidate créditée.",
+        "likelihood": {
+          "probability_working_range": {
+            "low": 0.2,
+            "central": 0.6,
+            "high": 0.9
+          },
+          "levels": {
+            "low": 3,
+            "central": 4,
+            "high": 5
+          },
+          "meaning": "Au moins un épisode avec conséquence métier dans l’horizon01/12/2026–30/11/2027 ; non ARO, non taux d’alertes.",
+          "rationale": "Test et WAF sont reconnus ; le WAF ne prouve pas l’autorisation métier et aucun retest ne démontre correction. Même V4, forte incertitude sur exploitation annuelle.",
+          "confidence": "C",
+          "assumption_id": "AR06"
+        },
+        "impact": {
+          "aggregation": "Maximum des six dimensions, par épisode borné",
+          "dimensions": {
+            "operations": {
+              "low": 1,
+              "central": 1,
+              "high": 2,
+              "rationale": "Lecture seule, pas interruption au central ; investigation peut perturber au haut2.",
+              "confidence": "C"
+            },
+            "financial": {
+              "low": 1,
+              "central": 3,
+              "high": 4,
+              "rationale": "Réponse supposée500 kMAD (F03), haut1 500 si extension ; estimation de travail, sans tarif par contrat.",
+              "confidence": "C"
+            },
+            "privacy": {
+              "low": 3,
+              "central": 4,
+              "high": 4,
+              "rationale": "300/5 000/50 000 personnes ordinaires supposées →3/4/4. Taille des portefeuilles accessible non connue.",
+              "confidence": "C"
+            },
+            "integrity": {
+              "low": 1,
+              "central": 1,
+              "high": 1,
+              "rationale": "Pas écriture dans le scénario borné.",
+              "confidence": "C"
+            },
+            "legal": {
+              "low": 2,
+              "central": 3,
+              "high": 4,
+              "rationale": "Atteinte aux droits et obligations de sécurité conditionnelle ; portée4 à instruire, sans amende inventée.",
+              "confidence": "C"
+            },
+            "reputation": {
+              "low": 2,
+              "central": 3,
+              "high": 4,
+              "rationale": "Communauté des banques/assurés au central, partenaire perdu ou national au haut4.",
+              "confidence": "C"
+            }
+          },
+          "confidence": "C",
+          "assumption_id": "AR06"
+        },
+        "results": {
+          "low": {
+            "score": 9,
+            "impact": 3,
+            "raw_band": "Modéré",
+            "decision_band": "Modéré",
+            "confidence": "C",
+            "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+          },
+          "central": {
+            "score": 16,
+            "impact": 4,
+            "raw_band": "Critique",
+            "decision_band": "Critique",
+            "confidence": "C",
+            "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+          },
+          "high": {
+            "score": 20,
+            "impact": 4,
+            "raw_band": "Critique",
+            "decision_band": "Critique",
+            "confidence": "C",
+            "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+          }
+        },
+        "score_rationale": "V4 × max des six dimensions I4 = 16 ; brut Critique, décision Critique. PlanchersI4/I5 et confiance distincte appliqués.",
+        "confidence": "C",
+        "confidence_rationale": "Une hypothèse déterminante de fréquence, population, durée ou efficacité reste non validée ; aucune acceptation ordinaire en confianceC.",
+        "bounds_interpretation": "Cas de travail bas/central/haut, pas intervalle statistique ; haut combine prudence V et I, sans probabilité jointe affirmée."
+      },
+      "target": {
+        "state_definition": "Estimation conditionnelle à finM12 vérifiée, annualisée sur les12 mois suivants ; aucune mesure déjà réalisée.",
+        "horizon": "12 mois après validation de la configuration cible àfinM12 ; date dépend deT0, pas l’exposition moyenne de l’année de déploiement",
+        "likelihood": {
+          "probability_working_range": {
+            "low": 0.02,
+            "central": 0.12,
+            "high": 0.55
+          },
+          "levels": {
+            "low": 1,
+            "central": 2,
+            "high": 4
+          },
+          "rationale": "Autorisation objet serveur correctement appliquée et retestée bloquerait le chemin démontré ; vulnérabilités futures et autres identités restent possibles.",
+          "confidence": "C",
+          "assumption_id": "TR06"
+        },
+        "impact": {
+          "aggregation": "Maximum des six dimensions ; épisode identique au courant",
+          "dimensions": {
+            "operations": {
+              "low": 1,
+              "central": 1,
+              "high": 2,
+              "rationale": "Gravité conditionnelle conservée : Lecture seule, pas interruption au central ; investigation peut perturber au haut2. Aucun plafond de volume, durée ou dommage d’un épisode réussi démontré par ce portefeuille ; aucune baisse de cette dimension créditée.",
+              "confidence": "C"
+            },
+            "financial": {
+              "low": 1,
+              "central": 3,
+              "high": 4,
+              "rationale": "Gravité conditionnelle conservée : Réponse supposée500 kMAD (F03), haut1 500 si extension ; estimation de travail, sans tarif par contrat. Aucun plafond de volume, durée ou dommage d’un épisode réussi démontré par ce portefeuille ; aucune baisse de cette dimension créditée.",
+              "confidence": "C"
+            },
+            "privacy": {
+              "low": 3,
+              "central": 4,
+              "high": 4,
+              "rationale": "Gravité conditionnelle conservée : 300/5 000/50 000 personnes ordinaires supposées →3/4/4. Taille des portefeuilles accessible non connue. Aucun plafond de volume, durée ou dommage d’un épisode réussi démontré par ce portefeuille ; aucune baisse de cette dimension créditée.",
+              "confidence": "C"
+            },
+            "integrity": {
+              "low": 1,
+              "central": 1,
+              "high": 1,
+              "rationale": "Gravité conditionnelle conservée : Pas écriture dans le scénario borné. Aucun plafond de volume, durée ou dommage d’un épisode réussi démontré par ce portefeuille ; aucune baisse de cette dimension créditée.",
+              "confidence": "C"
+            },
+            "legal": {
+              "low": 2,
+              "central": 3,
+              "high": 4,
+              "rationale": "Gravité conditionnelle conservée : Atteinte aux droits et obligations de sécurité conditionnelle ; portée4 à instruire, sans amende inventée. Aucun plafond de volume, durée ou dommage d’un épisode réussi démontré par ce portefeuille ; aucune baisse de cette dimension créditée.",
+              "confidence": "C"
+            },
+            "reputation": {
+              "low": 2,
+              "central": 3,
+              "high": 4,
+              "rationale": "Gravité conditionnelle conservée : Communauté des banques/assurés au central, partenaire perdu ou national au haut4. Aucun plafond de volume, durée ou dommage d’un épisode réussi démontré par ce portefeuille ; aucune baisse de cette dimension créditée.",
+              "confidence": "C"
+            }
+          },
+          "confidence": "C"
+        },
+        "confidence": "C",
+        "confidence_rationale": "Efficacité et périmètre non vérifiés ; nombres de cible sont hypothèses de conception, jamais une acceptation anticipée.",
+        "selected_measure_ids": [
+          "M05"
+        ],
+        "required_test_ids": [
+          "T-M05"
+        ],
+        "verification_required": "T-M05 complet3 banques/rôles, nouveau test après chaque version ; aucune hypothèse de plafond de personnes, I4 conservé.",
+        "annual_probability_is_measured": false,
+        "all_prerequisites_required": [
+          "G00",
+          "G02",
+          "G03",
+          "GCIBLE"
+        ],
+        "results": {
+          "low": {
+            "score": 3,
+            "impact": 3,
+            "raw_band": "Faible",
+            "decision_band": "Faible",
+            "confidence": "C",
+            "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+          },
+          "central": {
+            "score": 8,
+            "impact": 4,
+            "raw_band": "Modéré",
+            "decision_band": "Élevé",
+            "confidence": "C",
+            "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+          },
+          "high": {
+            "score": 16,
+            "impact": 4,
+            "raw_band": "Critique",
+            "decision_band": "Critique",
+            "confidence": "C",
+            "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+          }
+        },
+        "score": 8,
+        "impact_level": 4,
+        "status": "Cible estimée, non mise en œuvre, non testée, non acceptée",
+        "score_rationale": "V2 × I4 = 8, brut Modéré, décision Élevé après planchers ; confianceC et borne haute Critique interdisent l’acceptation ordinaire ici.",
+        "effect_on_likelihood": -2,
+        "effect_on_impact": 0,
+        "failure_rule": "Si test/couverture/dépendance échoue, aucun crédit cible : utiliser la cotation actuelle et réévaluer ; aucune baisse de l’état actuel sur promesse."
+      },
+      "legal_obligation_ids": [
+        "J01",
+        "J08",
+        "J10"
+      ],
+      "ordinary_acceptance_now": false,
+      "central_moderate_eligibility_only": false
+    },
+    {
+      "risk_id": "R07",
+      "title": "Nouvelle exposition publique d’un espace GED cloud",
+      "owner": {
+        "proposed_function": "Sinistres",
+        "approval_status": "Proposé ; titulaire et délégation à confirmer",
+        "technical_support": "DSI/RSSI ; ne vaut pas acceptation métier"
+      },
+      "current": {
+        "state_definition": "Contrôles existants à l’arrêté seulement ; aucune mesure candidate créditée.",
+        "likelihood": {
+          "probability_working_range": {
+            "low": 0.35,
+            "central": 0.65,
+            "high": 0.9
+          },
+          "levels": {
+            "low": 3,
+            "central": 4,
+            "high": 5
+          },
+          "meaning": "Au moins un épisode avec conséquence métier dans l’horizon01/12/2026–30/11/2027 ; non ARO, non taux d’alertes.",
+          "rationale": "Révision Sprint5 : contrôle constaté mais aucune ampleur de réduction annuelle démontrée. Retrait du crédit numérique de jugement ; valeurs de travail de l’inhérent conservées par prudence, non preuve d’absence d’effet. La correction ferme le seul espace connu ; elle ne mesure pas la récurrence des erreurs sur l’ensemble de la GED.",
+          "confidence": "C",
+          "assumption_id": "AR07"
+        },
+        "impact": {
+          "aggregation": "Maximum des six dimensions, par épisode borné",
+          "dimensions": {
+            "operations": {
+              "low": 1,
+              "central": 1,
+              "high": 2,
+              "rationale": "Exposition sans panne au central ; investigation/restriction limitée possible.",
+              "confidence": "C"
+            },
+            "financial": {
+              "low": 1,
+              "central": 3,
+              "high": 4,
+              "rationale": "Réponse centrale500 kMAD de travail, haut1 500. F05 par dossier non appliqué aux8 200 documents ou2 500 personnes faute de dénominateur.",
+              "confidence": "C"
+            },
+            "privacy": {
+              "low": 3,
+              "central": 4,
+              "high": 5,
+              "rationale": "Bas300 ordinaires →3 ; central2 500 personnes de gravité élevée supposée →4 ; haut20 000 de gravité élevée →5. Présence santé exacte et nombre futur non établis.",
+              "confidence": "C"
+            },
+            "integrity": {
+              "low": 1,
+              "central": 1,
+              "high": 1,
+              "rationale": "Exposition en lecture ; aucune altération présumée.",
+              "confidence": "C"
+            },
+            "legal": {
+              "low": 2,
+              "central": 3,
+              "high": 4,
+              "rationale": "Obligations sécurité/sous-traitance/formalités à examiner ; pas d’infraction certaine déduite du seul récit.",
+              "confidence": "C"
+            },
+            "reputation": {
+              "low": 2,
+              "central": 3,
+              "high": 4,
+              "rationale": "Réaction communauté au central, nationale au haut ; durées non observées.",
+              "confidence": "C"
+            }
+          },
+          "confidence": "C",
+          "assumption_id": "AR07"
+        },
+        "results": {
+          "low": {
+            "score": 9,
+            "impact": 3,
+            "raw_band": "Modéré",
+            "decision_band": "Modéré",
+            "confidence": "C",
+            "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+          },
+          "central": {
+            "score": 16,
+            "impact": 4,
+            "raw_band": "Critique",
+            "decision_band": "Critique",
+            "confidence": "C",
+            "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+          },
+          "high": {
+            "score": 25,
+            "impact": 5,
+            "raw_band": "Critique",
+            "decision_band": "Critique",
+            "confidence": "C",
+            "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+          }
+        },
+        "score_rationale": "V4 × max des six dimensions I4 = 16 ; brut Critique, décision Critique. PlanchersI4/I5 et confiance distincte appliqués.",
+        "confidence": "C",
+        "confidence_rationale": "Une hypothèse déterminante de fréquence, population, durée ou efficacité reste non validée ; aucune acceptation ordinaire en confianceC.",
+        "bounds_interpretation": "Cas de travail bas/central/haut, pas intervalle statistique ; haut combine prudence V et I, sans probabilité jointe affirmée."
+      },
+      "target": {
+        "state_definition": "Estimation conditionnelle à finM12 vérifiée, annualisée sur les12 mois suivants ; aucune mesure déjà réalisée.",
+        "horizon": "12 mois après validation de la configuration cible àfinM12 ; date dépend deT0, pas l’exposition moyenne de l’année de déploiement",
+        "likelihood": {
+          "probability_working_range": {
+            "low": 0.03,
+            "central": 0.15,
+            "high": 0.7
+          },
+          "levels": {
+            "low": 1,
+            "central": 2,
+            "high": 4
+          },
+          "rationale": "Blocage préventif des accès publics, revues effectives et moindre privilège cloud réduiraient la récurrence ; un outil seulement installé ne suffit pas.",
+          "confidence": "C",
+          "assumption_id": "TR07"
+        },
+        "impact": {
+          "aggregation": "Maximum des six dimensions ; épisode identique au courant",
+          "dimensions": {
+            "operations": {
+              "low": 1,
+              "central": 1,
+              "high": 2,
+              "rationale": "Gravité conditionnelle conservée : Exposition sans panne au central ; investigation/restriction limitée possible. Aucun plafond de volume, durée ou dommage d’un épisode réussi démontré par ce portefeuille ; aucune baisse de cette dimension créditée.",
+              "confidence": "C"
+            },
+            "financial": {
+              "low": 1,
+              "central": 3,
+              "high": 4,
+              "rationale": "Gravité conditionnelle conservée : Réponse centrale500 kMAD de travail, haut1 500. F05 par dossier non appliqué aux8 200 documents ou2 500 personnes faute de dénominateur. Aucun plafond de volume, durée ou dommage d’un épisode réussi démontré par ce portefeuille ; aucune baisse de cette dimension créditée.",
+              "confidence": "C"
+            },
+            "privacy": {
+              "low": 3,
+              "central": 4,
+              "high": 5,
+              "rationale": "Gravité conditionnelle conservée : Bas300 ordinaires →3 ; central2 500 personnes de gravité élevée supposée →4 ; haut20 000 de gravité élevée →5. Présence santé exacte et nombre futur non établis. Aucun plafond de volume, durée ou dommage d’un épisode réussi démontré par ce portefeuille ; aucune baisse de cette dimension créditée.",
+              "confidence": "C"
+            },
+            "integrity": {
+              "low": 1,
+              "central": 1,
+              "high": 1,
+              "rationale": "Gravité conditionnelle conservée : Exposition en lecture ; aucune altération présumée. Aucun plafond de volume, durée ou dommage d’un épisode réussi démontré par ce portefeuille ; aucune baisse de cette dimension créditée.",
+              "confidence": "C"
+            },
+            "legal": {
+              "low": 2,
+              "central": 3,
+              "high": 4,
+              "rationale": "Gravité conditionnelle conservée : Obligations sécurité/sous-traitance/formalités à examiner ; pas d’infraction certaine déduite du seul récit. Aucun plafond de volume, durée ou dommage d’un épisode réussi démontré par ce portefeuille ; aucune baisse de cette dimension créditée.",
+              "confidence": "C"
+            },
+            "reputation": {
+              "low": 2,
+              "central": 3,
+              "high": 4,
+              "rationale": "Gravité conditionnelle conservée : Réaction communauté au central, nationale au haut ; durées non observées. Aucun plafond de volume, durée ou dommage d’un épisode réussi démontré par ce portefeuille ; aucune baisse de cette dimension créditée.",
+              "confidence": "C"
+            }
+          },
+          "confidence": "C"
+        },
+        "confidence": "C",
+        "confidence_rationale": "Efficacité et périmètre non vérifiés ; nombres de cible sont hypothèses de conception, jamais une acceptation anticipée.",
+        "selected_measure_ids": [
+          "M07",
+          "M02",
+          "M12"
+        ],
+        "required_test_ids": [
+          "T-M07",
+          "T-M02",
+          "T-M12"
+        ],
+        "verification_required": "T-M07/T-M02, couverture de tous espaces et preuve de traitement des dérives ; volume/sensibilité exposable non limité, I4 central/I5 haut conservés.",
+        "annual_probability_is_measured": false,
+        "all_prerequisites_required": [
+          "G00",
+          "G02",
+          "G03",
+          "GCIBLE"
+        ],
+        "results": {
+          "low": {
+            "score": 3,
+            "impact": 3,
+            "raw_band": "Faible",
+            "decision_band": "Faible",
+            "confidence": "C",
+            "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+          },
+          "central": {
+            "score": 8,
+            "impact": 4,
+            "raw_band": "Modéré",
+            "decision_band": "Élevé",
+            "confidence": "C",
+            "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+          },
+          "high": {
+            "score": 20,
+            "impact": 5,
+            "raw_band": "Critique",
+            "decision_band": "Critique",
+            "confidence": "C",
+            "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+          }
+        },
+        "score": 8,
+        "impact_level": 4,
+        "status": "Cible estimée, non mise en œuvre, non testée, non acceptée",
+        "score_rationale": "V2 × I4 = 8, brut Modéré, décision Élevé après planchers ; confianceC et borne haute Critique interdisent l’acceptation ordinaire ici.",
+        "effect_on_likelihood": -2,
+        "effect_on_impact": 0,
+        "failure_rule": "Si test/couverture/dépendance échoue, aucun crédit cible : utiliser la cotation actuelle et réévaluer ; aucune baisse de l’état actuel sur promesse."
+      },
+      "legal_obligation_ids": [
+        "J01",
+        "J02",
+        "J03",
+        "J08",
+        "J10",
+        "J11"
+      ],
+      "ordinary_acceptance_now": false,
+      "central_moderate_eligibility_only": false
+    },
+    {
+      "risk_id": "R08",
+      "title": "Réutilisation indue de données par le centre d’appels étranger",
+      "owner": {
+        "proposed_function": "Distribution ; Sinistres associé pour les données RIB",
+        "approval_status": "Proposé ; titulaire et délégation à confirmer",
+        "technical_support": "DSI/RSSI ; ne vaut pas acceptation métier"
+      },
+      "current": {
+        "state_definition": "Contrôles existants à l’arrêté seulement ; aucune mesure candidate créditée.",
+        "likelihood": {
+          "probability_working_range": {
+            "low": 0.1,
+            "central": 0.35,
+            "high": 0.75
+          },
+          "levels": {
+            "low": 2,
+            "central": 3,
+            "high": 4
+          },
+          "meaning": "Au moins un épisode avec conséquence métier dans l’horizon01/12/2026–30/11/2027 ; non ARO, non taux d’alertes.",
+          "rationale": "Relation contractuelle et déclarations siège existent, sans preuve de leur couverture des flux. Aucun crédit numérique de clause ou d’audit absent ; V3 inchangé.",
+          "confidence": "C",
+          "assumption_id": "AR08"
+        },
+        "impact": {
+          "aggregation": "Maximum des six dimensions, par épisode borné",
+          "dimensions": {
+            "operations": {
+              "low": 1,
+              "central": 2,
+              "high": 3,
+              "rationale": "Mesures de confinement du centre peuvent perturber le service : cas de travail4 h, repli sans tolérance formelle →2 ; haut8 h →3.",
+              "confidence": "C"
+            },
+            "financial": {
+              "low": 1,
+              "central": 3,
+              "high": 4,
+              "rationale": "Réponse500 kMAD supposée ; haut1 500. Aucun coût juridique ou sanction chiffrée présumé.",
+              "confidence": "C"
+            },
+            "privacy": {
+              "low": 3,
+              "central": 4,
+              "high": 5,
+              "rationale": "11/500/20 000 personnes avec RIB/identité de gravité élevée supposée →3/4/5 ; échelle de travail, pas export constaté.",
+              "confidence": "C"
+            },
+            "integrity": {
+              "low": 1,
+              "central": 1,
+              "high": 2,
+              "rationale": "Lecture et réutilisation dans cette frontière ; changement frauduleux de RIB classé R05.",
+              "confidence": "C"
+            },
+            "legal": {
+              "low": 2,
+              "central": 3,
+              "high": 4,
+              "rationale": "Conséquence juridique3 conditionnelle ; document non retrouvé P10 ne démontre pas absence d’autorisation ni manquement acquis.",
+              "confidence": "C"
+            },
+            "reputation": {
+              "low": 2,
+              "central": 3,
+              "high": 4,
+              "rationale": "Réaction des assurés/partenaires au central, nationale au haut.",
+              "confidence": "C"
+            }
+          },
+          "confidence": "C",
+          "assumption_id": "AR08"
+        },
+        "results": {
+          "low": {
+            "score": 6,
+            "impact": 3,
+            "raw_band": "Modéré",
+            "decision_band": "Modéré",
+            "confidence": "C",
+            "acceptance": "Suspendue pour la pratique dépendant de la vérification juridique"
+          },
+          "central": {
+            "score": 12,
+            "impact": 4,
+            "raw_band": "Élevé",
+            "decision_band": "Élevé",
+            "confidence": "C",
+            "acceptance": "Suspendue pour la pratique dépendant de la vérification juridique"
+          },
+          "high": {
+            "score": 20,
+            "impact": 5,
+            "raw_band": "Critique",
+            "decision_band": "Critique",
+            "confidence": "C",
+            "acceptance": "Suspendue pour la pratique dépendant de la vérification juridique"
+          }
+        },
+        "score_rationale": "V3 × max des six dimensions I4 = 12 ; brut Élevé, décision Élevé. PlanchersI4/I5 et confiance distincte appliqués.",
+        "confidence": "C",
+        "confidence_rationale": "Une hypothèse déterminante de fréquence, population, durée ou efficacité reste non validée ; aucune acceptation ordinaire en confianceC.",
+        "bounds_interpretation": "Cas de travail bas/central/haut, pas intervalle statistique ; haut combine prudence V et I, sans probabilité jointe affirmée."
+      },
+      "target": {
+        "state_definition": "Estimation conditionnelle à finM12 vérifiée, annualisée sur les12 mois suivants ; aucune mesure déjà réalisée.",
+        "horizon": "12 mois après validation de la configuration cible àfinM12 ; date dépend deT0, pas l’exposition moyenne de l’année de déploiement",
+        "likelihood": {
+          "probability_working_range": {
+            "low": 0.1,
+            "central": 0.35,
+            "high": 0.75
+          },
+          "levels": {
+            "low": 2,
+            "central": 3,
+            "high": 4
+          },
+          "rationale": "M12 établit pièces et remédiations ; M03 réduit le détournement RIB, pas la réutilisation de données. Pas de DLP ou supervision des copies démontrée.",
+          "confidence": "C",
+          "assumption_id": "TR08"
+        },
+        "impact": {
+          "aggregation": "Maximum des six dimensions ; épisode identique au courant",
+          "dimensions": {
+            "operations": {
+              "low": 1,
+              "central": 2,
+              "high": 3,
+              "rationale": "Gravité conditionnelle conservée : Mesures de confinement du centre peuvent perturber le service : cas de travail4 h, repli sans tolérance formelle →2 ; haut8 h →3. Aucun plafond de volume, durée ou dommage d’un épisode réussi démontré par ce portefeuille ; aucune baisse de cette dimension créditée.",
+              "confidence": "C"
+            },
+            "financial": {
+              "low": 1,
+              "central": 3,
+              "high": 4,
+              "rationale": "Gravité conditionnelle conservée : Réponse500 kMAD supposée ; haut1 500. Aucun coût juridique ou sanction chiffrée présumé. Aucun plafond de volume, durée ou dommage d’un épisode réussi démontré par ce portefeuille ; aucune baisse de cette dimension créditée.",
+              "confidence": "C"
+            },
+            "privacy": {
+              "low": 3,
+              "central": 4,
+              "high": 5,
+              "rationale": "Gravité conditionnelle conservée : 11/500/20 000 personnes avec RIB/identité de gravité élevée supposée →3/4/5 ; échelle de travail, pas export constaté. Aucun plafond de volume, durée ou dommage d’un épisode réussi démontré par ce portefeuille ; aucune baisse de cette dimension créditée.",
+              "confidence": "C"
+            },
+            "integrity": {
+              "low": 1,
+              "central": 1,
+              "high": 2,
+              "rationale": "Gravité conditionnelle conservée : Lecture et réutilisation dans cette frontière ; changement frauduleux de RIB classé R05. Aucun plafond de volume, durée ou dommage d’un épisode réussi démontré par ce portefeuille ; aucune baisse de cette dimension créditée.",
+              "confidence": "C"
+            },
+            "legal": {
+              "low": 2,
+              "central": 3,
+              "high": 4,
+              "rationale": "Gravité conditionnelle conservée : Conséquence juridique3 conditionnelle ; document non retrouvé P10 ne démontre pas absence d’autorisation ni manquement acquis. Aucun plafond de volume, durée ou dommage d’un épisode réussi démontré par ce portefeuille ; aucune baisse de cette dimension créditée.",
+              "confidence": "C"
+            },
+            "reputation": {
+              "low": 2,
+              "central": 3,
+              "high": 4,
+              "rationale": "Gravité conditionnelle conservée : Réaction des assurés/partenaires au central, nationale au haut. Aucun plafond de volume, durée ou dommage d’un épisode réussi démontré par ce portefeuille ; aucune baisse de cette dimension créditée.",
+              "confidence": "C"
+            }
+          },
+          "confidence": "C"
+        },
+        "confidence": "C",
+        "confidence_rationale": "Efficacité et périmètre non vérifiés ; nombres de cible sont hypothèses de conception, jamais une acceptation anticipée.",
+        "selected_measure_ids": [
+          "M12"
+        ],
+        "required_test_ids": [
+          "T-M12"
+        ],
+        "verification_required": "Pas de baisse V/I. Pièces pays/flux/contrats et base juridique impératives ; audit seul ne prouve pas moindre fuite.",
+        "annual_probability_is_measured": false,
+        "all_prerequisites_required": [
+          "G00",
+          "G02",
+          "G03",
+          "GCIBLE"
+        ],
+        "results": {
+          "low": {
+            "score": 6,
+            "impact": 3,
+            "raw_band": "Modéré",
+            "decision_band": "Modéré",
+            "confidence": "C",
+            "acceptance": "Suspendue pour la pratique dépendant de la vérification juridique"
+          },
+          "central": {
+            "score": 12,
+            "impact": 4,
+            "raw_band": "Élevé",
+            "decision_band": "Élevé",
+            "confidence": "C",
+            "acceptance": "Suspendue pour la pratique dépendant de la vérification juridique"
+          },
+          "high": {
+            "score": 20,
+            "impact": 5,
+            "raw_band": "Critique",
+            "decision_band": "Critique",
+            "confidence": "C",
+            "acceptance": "Suspendue pour la pratique dépendant de la vérification juridique"
+          }
+        },
+        "score": 12,
+        "impact_level": 4,
+        "status": "Cible estimée, non mise en œuvre, non testée, non acceptée",
+        "score_rationale": "V3 × I4 = 12, brut Élevé, décision Élevé après planchers ; confianceC et borne haute Critique interdisent l’acceptation ordinaire ici.",
+        "effect_on_likelihood": 0,
+        "effect_on_impact": 0,
+        "failure_rule": "Si test/couverture/dépendance échoue, aucun crédit cible : utiliser la cotation actuelle et réévaluer ; aucune baisse de l’état actuel sur promesse."
+      },
+      "legal_obligation_ids": [
+        "J01",
+        "J02",
+        "J03",
+        "J04",
+        "J10",
+        "J11"
+      ],
+      "ordinary_acceptance_now": false,
+      "central_moderate_eligibility_only": false
+    },
+    {
+      "risk_id": "R09",
+      "title": "Saturation malveillante du service mobile",
+      "owner": {
+        "proposed_function": "Distribution",
+        "approval_status": "Proposé ; titulaire et délégation à confirmer",
+        "technical_support": "DSI/RSSI ; ne vaut pas acceptation métier"
+      },
+      "current": {
+        "state_definition": "Contrôles existants à l’arrêté seulement ; aucune mesure candidate créditée.",
+        "likelihood": {
+          "probability_working_range": {
+            "low": 0.2,
+            "central": 0.6,
+            "high": 0.9
+          },
+          "levels": {
+            "low": 3,
+            "central": 4,
+            "high": 5
+          },
+          "meaning": "Au moins un épisode avec conséquence métier dans l’horizon01/12/2026–30/11/2027 ; non ARO, non taux d’alertes.",
+          "rationale": "WAF nominal et SOC existent, efficacité anti-saturation inconnue. Pas de baisse V ni de durée garantie ; l’incident3 h n’est pas la durée maximale future.",
+          "confidence": "B",
+          "assumption_id": "AR09"
+        },
+        "impact": {
+          "aggregation": "Maximum des six dimensions, par épisode borné",
+          "dimensions": {
+            "operations": {
+              "low": 2,
+              "central": 3,
+              "high": 4,
+              "rationale": "Durées de travail3/6/24 h sur canal sans tolérance dédiée : repli v1 →2/3/4, confianceC. P14 déclaration8 h ne vaut pas RTO mobile.",
+              "confidence": "C"
+            },
+            "financial": {
+              "low": 1,
+              "central": 2,
+              "high": 3,
+              "rationale": "Repère futur F01 : 6×30=180 kMAD →2 ; bas3×30=90 →1 ; haut24×30=720 →3. Conserver I03 à45 kMAD pour3 h.",
+              "confidence": "C"
+            },
+            "privacy": {
+              "low": 1,
+              "central": 1,
+              "high": 1,
+              "rationale": "Saturation bornée sans divulgation.",
+              "confidence": "C"
+            },
+            "integrity": {
+              "low": 1,
+              "central": 1,
+              "high": 2,
+              "rationale": "Pas altération au central ; possibles soumissions à réconcilier au haut2.",
+              "confidence": "C"
+            },
+            "legal": {
+              "low": 1,
+              "central": 2,
+              "high": 3,
+              "rationale": "Perturbation limitée au central, conséquence3 éventuelle selon atteinte aux droits.",
+              "confidence": "C"
+            },
+            "reputation": {
+              "low": 1,
+              "central": 2,
+              "high": 3,
+              "rationale": "Réaction limitée <=7 jours au central, élargissement possible au haut3.",
+              "confidence": "C"
+            }
+          },
+          "confidence": "C",
+          "assumption_id": "AR09"
+        },
+        "results": {
+          "low": {
+            "score": 6,
+            "impact": 2,
+            "raw_band": "Modéré",
+            "decision_band": "Modéré",
+            "confidence": "C",
+            "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+          },
+          "central": {
+            "score": 12,
+            "impact": 3,
+            "raw_band": "Élevé",
+            "decision_band": "Élevé",
+            "confidence": "C",
+            "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+          },
+          "high": {
+            "score": 20,
+            "impact": 4,
+            "raw_band": "Critique",
+            "decision_band": "Critique",
+            "confidence": "C",
+            "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+          }
+        },
+        "score_rationale": "V4 × max des six dimensions I3 = 12 ; brut Élevé, décision Élevé. PlanchersI4/I5 et confiance distincte appliqués.",
+        "confidence": "C",
+        "confidence_rationale": "Une hypothèse déterminante de fréquence, population, durée ou efficacité reste non validée ; aucune acceptation ordinaire en confianceC.",
+        "bounds_interpretation": "Cas de travail bas/central/haut, pas intervalle statistique ; haut combine prudence V et I, sans probabilité jointe affirmée."
+      },
+      "target": {
+        "state_definition": "Estimation conditionnelle à finM12 vérifiée, annualisée sur les12 mois suivants ; aucune mesure déjà réalisée.",
+        "horizon": "12 mois après validation de la configuration cible àfinM12 ; date dépend deT0, pas l’exposition moyenne de l’année de déploiement",
+        "likelihood": {
+          "probability_working_range": {
+            "low": 0.2,
+            "central": 0.6,
+            "high": 0.9
+          },
+          "levels": {
+            "low": 3,
+            "central": 4,
+            "high": 5
+          },
+          "rationale": "M08 non financé ; ni PAM, correctif ni CSPM ne prouve capacité anti-saturation de bout en bout.",
+          "confidence": "C",
+          "assumption_id": "TR09"
+        },
+        "impact": {
+          "aggregation": "Maximum des six dimensions ; épisode identique au courant",
+          "dimensions": {
+            "operations": {
+              "low": 2,
+              "central": 3,
+              "high": 4,
+              "rationale": "Gravité conditionnelle conservée : Durées de travail3/6/24 h sur canal sans tolérance dédiée : repli v1 →2/3/4, confianceC. P14 déclaration8 h ne vaut pas RTO mobile. Aucun plafond de volume, durée ou dommage d’un épisode réussi démontré par ce portefeuille ; aucune baisse de cette dimension créditée.",
+              "confidence": "C"
+            },
+            "financial": {
+              "low": 1,
+              "central": 2,
+              "high": 3,
+              "rationale": "Gravité conditionnelle conservée : Repère futur F01 : 6×30=180 kMAD →2 ; bas3×30=90 →1 ; haut24×30=720 →3. Conserver I03 à45 kMAD pour3 h. Aucun plafond de volume, durée ou dommage d’un épisode réussi démontré par ce portefeuille ; aucune baisse de cette dimension créditée.",
+              "confidence": "C"
+            },
+            "privacy": {
+              "low": 1,
+              "central": 1,
+              "high": 1,
+              "rationale": "Gravité conditionnelle conservée : Saturation bornée sans divulgation. Aucun plafond de volume, durée ou dommage d’un épisode réussi démontré par ce portefeuille ; aucune baisse de cette dimension créditée.",
+              "confidence": "C"
+            },
+            "integrity": {
+              "low": 1,
+              "central": 1,
+              "high": 2,
+              "rationale": "Gravité conditionnelle conservée : Pas altération au central ; possibles soumissions à réconcilier au haut2. Aucun plafond de volume, durée ou dommage d’un épisode réussi démontré par ce portefeuille ; aucune baisse de cette dimension créditée.",
+              "confidence": "C"
+            },
+            "legal": {
+              "low": 1,
+              "central": 2,
+              "high": 3,
+              "rationale": "Gravité conditionnelle conservée : Perturbation limitée au central, conséquence3 éventuelle selon atteinte aux droits. Aucun plafond de volume, durée ou dommage d’un épisode réussi démontré par ce portefeuille ; aucune baisse de cette dimension créditée.",
+              "confidence": "C"
+            },
+            "reputation": {
+              "low": 1,
+              "central": 2,
+              "high": 3,
+              "rationale": "Gravité conditionnelle conservée : Réaction limitée <=7 jours au central, élargissement possible au haut3. Aucun plafond de volume, durée ou dommage d’un épisode réussi démontré par ce portefeuille ; aucune baisse de cette dimension créditée.",
+              "confidence": "C"
+            }
+          },
+          "confidence": "C"
+        },
+        "confidence": "C",
+        "confidence_rationale": "Efficacité et périmètre non vérifiés ; nombres de cible sont hypothèses de conception, jamais une acceptation anticipée.",
+        "selected_measure_ids": [],
+        "required_test_ids": [],
+        "verification_required": "V/I inchangés. Proposer financement M08 ou alternative d’évitement limitée après validation de la capacité métier ; aucun mode dégradé efficace inventé.",
+        "annual_probability_is_measured": false,
+        "all_prerequisites_required": [
+          "G00",
+          "G02",
+          "G03",
+          "GCIBLE"
+        ],
+        "results": {
+          "low": {
+            "score": 6,
+            "impact": 2,
+            "raw_band": "Modéré",
+            "decision_band": "Modéré",
+            "confidence": "C",
+            "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+          },
+          "central": {
+            "score": 12,
+            "impact": 3,
+            "raw_band": "Élevé",
+            "decision_band": "Élevé",
+            "confidence": "C",
+            "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+          },
+          "high": {
+            "score": 20,
+            "impact": 4,
+            "raw_band": "Critique",
+            "decision_band": "Critique",
+            "confidence": "C",
+            "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+          }
+        },
+        "score": 12,
+        "impact_level": 3,
+        "status": "Cible estimée, non mise en œuvre, non testée, non acceptée",
+        "score_rationale": "V4 × I3 = 12, brut Élevé, décision Élevé après planchers ; confianceC et borne haute Critique interdisent l’acceptation ordinaire ici.",
+        "effect_on_likelihood": 0,
+        "effect_on_impact": 0,
+        "failure_rule": "Si test/couverture/dépendance échoue, aucun crédit cible : utiliser la cotation actuelle et réévaluer ; aucune baisse de l’état actuel sur promesse."
+      },
+      "legal_obligation_ids": [
+        "J08",
+        "J09",
+        "J10"
+      ],
+      "ordinary_acceptance_now": false,
+      "central_moderate_eligibility_only": false
+    },
+    {
+      "risk_id": "R10",
+      "title": "Indemnisation d’un faux sinistre à partir d’images manipulées",
+      "owner": {
+        "proposed_function": "Antifraude ; Sinistres responsable du paiement",
+        "approval_status": "Proposé ; titulaire et délégation à confirmer",
+        "technical_support": "DSI/RSSI ; ne vaut pas acceptation métier"
+      },
+      "current": {
+        "state_definition": "Contrôles existants à l’arrêté seulement ; aucune mesure candidate créditée.",
+        "likelihood": {
+          "probability_working_range": {
+            "low": 0.05,
+            "central": 0.6,
+            "high": 0.9
+          },
+          "levels": {
+            "low": 2,
+            "central": 4,
+            "high": 5
+          },
+          "meaning": "Au moins un épisode avec conséquence métier dans l’horizon01/12/2026–30/11/2027 ; non ARO, non taux d’alertes.",
+          "rationale": "Contrôle par sondage reconnu ; aucun taux de détection ou paiement empêché n’est fourni. Même V4 central et bornes, sans assimiler1 900 suspects à1 900 pertes.",
+          "confidence": "C",
+          "assumption_id": "AR10"
+        },
+        "impact": {
+          "aggregation": "Maximum des six dimensions, par épisode borné",
+          "dimensions": {
+            "operations": {
+              "low": 1,
+              "central": 1,
+              "high": 2,
+              "rationale": "Une instruction de dossier et contestation sans panne du service ; perturbation locale au haut2.",
+              "confidence": "C"
+            },
+            "financial": {
+              "low": 1,
+              "central": 1,
+              "high": 3,
+              "rationale": "15–80 kMAD F04 concerne fraude paiement ; transposition au faux sinistre explicitement hypothétique au central50 →1. Haut500 →3 pour tester l’inadéquation du proxy. Pas perte observée de ce type.",
+              "confidence": "C"
+            },
+            "privacy": {
+              "low": 1,
+              "central": 1,
+              "high": 2,
+              "rationale": "Image trompeuse pas nécessairement donnée de victime ; bas/central1, identité réutilisée d’une personne au haut2.",
+              "confidence": "C"
+            },
+            "integrity": {
+              "low": 3,
+              "central": 3,
+              "high": 3,
+              "rationale": "Paiement indu isolé →3, même pour montant<100 kMAD.",
+              "confidence": "C"
+            },
+            "legal": {
+              "low": 1,
+              "central": 2,
+              "high": 3,
+              "rationale": "Écart et litige2 au central, obligation substantielle3 si conséquences établies.",
+              "confidence": "C"
+            },
+            "reputation": {
+              "low": 1,
+              "central": 2,
+              "high": 3,
+              "rationale": "Litige limité2 au central, médiatisation communautaire3 au haut.",
+              "confidence": "C"
+            }
+          },
+          "confidence": "C",
+          "assumption_id": "AR10"
+        },
+        "results": {
+          "low": {
+            "score": 6,
+            "impact": 3,
+            "raw_band": "Modéré",
+            "decision_band": "Modéré",
+            "confidence": "C",
+            "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+          },
+          "central": {
+            "score": 12,
+            "impact": 3,
+            "raw_band": "Élevé",
+            "decision_band": "Élevé",
+            "confidence": "C",
+            "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+          },
+          "high": {
+            "score": 15,
+            "impact": 3,
+            "raw_band": "Élevé",
+            "decision_band": "Élevé",
+            "confidence": "C",
+            "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+          }
+        },
+        "score_rationale": "V4 × max des six dimensions I3 = 12 ; brut Élevé, décision Élevé. PlanchersI4/I5 et confiance distincte appliqués.",
+        "confidence": "C",
+        "confidence_rationale": "Une hypothèse déterminante de fréquence, population, durée ou efficacité reste non validée ; aucune acceptation ordinaire en confianceC.",
+        "bounds_interpretation": "Cas de travail bas/central/haut, pas intervalle statistique ; haut combine prudence V et I, sans probabilité jointe affirmée."
+      },
+      "target": {
+        "state_definition": "Estimation conditionnelle à finM12 vérifiée, annualisée sur les12 mois suivants ; aucune mesure déjà réalisée.",
+        "horizon": "12 mois après validation de la configuration cible àfinM12 ; date dépend deT0, pas l’exposition moyenne de l’année de déploiement",
+        "likelihood": {
+          "probability_working_range": {
+            "low": 0.05,
+            "central": 0.6,
+            "high": 0.9
+          },
+          "levels": {
+            "low": 2,
+            "central": 4,
+            "high": 5
+          },
+          "rationale": "M06 non retenu ; le second valideur RIB M03 peut être trompé par un faux sinistre au bon bénéficiaire.",
+          "confidence": "C",
+          "assumption_id": "TR10"
+        },
+        "impact": {
+          "aggregation": "Maximum des six dimensions ; épisode identique au courant",
+          "dimensions": {
+            "operations": {
+              "low": 1,
+              "central": 1,
+              "high": 2,
+              "rationale": "Gravité conditionnelle conservée : Une instruction de dossier et contestation sans panne du service ; perturbation locale au haut2. Aucun plafond de volume, durée ou dommage d’un épisode réussi démontré par ce portefeuille ; aucune baisse de cette dimension créditée.",
+              "confidence": "C"
+            },
+            "financial": {
+              "low": 1,
+              "central": 1,
+              "high": 3,
+              "rationale": "Gravité conditionnelle conservée : 15–80 kMAD F04 concerne fraude paiement ; transposition au faux sinistre explicitement hypothétique au central50 →1. Haut500 →3 pour tester l’inadéquation du proxy. Pas perte observée de ce type. Aucun plafond de volume, durée ou dommage d’un épisode réussi démontré par ce portefeuille ; aucune baisse de cette dimension créditée.",
+              "confidence": "C"
+            },
+            "privacy": {
+              "low": 1,
+              "central": 1,
+              "high": 2,
+              "rationale": "Gravité conditionnelle conservée : Image trompeuse pas nécessairement donnée de victime ; bas/central1, identité réutilisée d’une personne au haut2. Aucun plafond de volume, durée ou dommage d’un épisode réussi démontré par ce portefeuille ; aucune baisse de cette dimension créditée.",
+              "confidence": "C"
+            },
+            "integrity": {
+              "low": 3,
+              "central": 3,
+              "high": 3,
+              "rationale": "Gravité conditionnelle conservée : Paiement indu isolé →3, même pour montant<100 kMAD. Aucun plafond de volume, durée ou dommage d’un épisode réussi démontré par ce portefeuille ; aucune baisse de cette dimension créditée.",
+              "confidence": "C"
+            },
+            "legal": {
+              "low": 1,
+              "central": 2,
+              "high": 3,
+              "rationale": "Gravité conditionnelle conservée : Écart et litige2 au central, obligation substantielle3 si conséquences établies. Aucun plafond de volume, durée ou dommage d’un épisode réussi démontré par ce portefeuille ; aucune baisse de cette dimension créditée.",
+              "confidence": "C"
+            },
+            "reputation": {
+              "low": 1,
+              "central": 2,
+              "high": 3,
+              "rationale": "Gravité conditionnelle conservée : Litige limité2 au central, médiatisation communautaire3 au haut. Aucun plafond de volume, durée ou dommage d’un épisode réussi démontré par ce portefeuille ; aucune baisse de cette dimension créditée.",
+              "confidence": "C"
+            }
+          },
+          "confidence": "C"
+        },
+        "confidence": "C",
+        "confidence_rationale": "Efficacité et périmètre non vérifiés ; nombres de cible sont hypothèses de conception, jamais une acceptation anticipée.",
+        "selected_measure_ids": [],
+        "required_test_ids": [],
+        "verification_required": "V/I inchangés. Qualifier faux dossiers payés, corpus et performance des sondages avant arbitrage M06.",
+        "annual_probability_is_measured": false,
+        "all_prerequisites_required": [
+          "G00",
+          "G02",
+          "G03",
+          "GCIBLE"
+        ],
+        "results": {
+          "low": {
+            "score": 6,
+            "impact": 3,
+            "raw_band": "Modéré",
+            "decision_band": "Modéré",
+            "confidence": "C",
+            "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+          },
+          "central": {
+            "score": 12,
+            "impact": 3,
+            "raw_band": "Élevé",
+            "decision_band": "Élevé",
+            "confidence": "C",
+            "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+          },
+          "high": {
+            "score": 15,
+            "impact": 3,
+            "raw_band": "Élevé",
+            "decision_band": "Élevé",
+            "confidence": "C",
+            "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+          }
+        },
+        "score": 12,
+        "impact_level": 3,
+        "status": "Cible estimée, non mise en œuvre, non testée, non acceptée",
+        "score_rationale": "V4 × I3 = 12, brut Élevé, décision Élevé après planchers ; confianceC et borne haute Élevé interdisent l’acceptation ordinaire ici.",
+        "effect_on_likelihood": 0,
+        "effect_on_impact": 0,
+        "failure_rule": "Si test/couverture/dépendance échoue, aucun crédit cible : utiliser la cotation actuelle et réévaluer ; aucune baisse de l’état actuel sur promesse."
+      },
+      "legal_obligation_ids": [
+        "J05",
+        "J06",
+        "J08"
+      ],
+      "ordinary_acceptance_now": false,
+      "central_moderate_eligibility_only": false
+    },
+    {
+      "risk_id": "R11",
+      "title": "Panne du fournisseur cloud ou d’une dépendance d’accès",
+      "owner": {
+        "proposed_function": "Sinistres ; Distribution associée et coordination DG",
+        "approval_status": "Proposé ; titulaire et délégation à confirmer",
+        "technical_support": "DSI/RSSI ; ne vaut pas acceptation métier"
+      },
+      "current": {
+        "state_definition": "Contrôles existants à l’arrêté seulement ; aucune mesure candidate créditée.",
+        "likelihood": {
+          "probability_working_range": {
+            "low": 0.1,
+            "central": 0.3,
+            "high": 0.65
+          },
+          "levels": {
+            "low": 2,
+            "central": 3,
+            "high": 4
+          },
+          "meaning": "Au moins un épisode avec conséquence métier dans l’horizon01/12/2026–30/11/2027 ; non ARO, non taux d’alertes.",
+          "rationale": "Sauvegarde et test GED reconnus sans durée vérifiable ; pas de test mobile. Le test cœur12 h ne borne pas ce fournisseur ; aucune remise V/I automatique.",
+          "confidence": "C",
+          "assumption_id": "AR11"
+        },
+        "impact": {
+          "aggregation": "Maximum des six dimensions, par épisode borné",
+          "dimensions": {
+            "operations": {
+              "low": 2,
+              "central": 4,
+              "high": 5,
+              "rationale": "Cas4/12/48 h ; tolérances GED/mobile absentes : repli v1 →2/4/5, confianceC. Les délais P14 d’autres services restent distincts.",
+              "confidence": "C"
+            },
+            "financial": {
+              "low": 2,
+              "central": 3,
+              "high": 4,
+              "rationale": "Coût net d’épisode supposé100/500/1 500 kMAD →2/3/4, incluant réponse et service, non additionné au30/h faute de ventilation.",
+              "confidence": "C"
+            },
+            "privacy": {
+              "low": 1,
+              "central": 1,
+              "high": 1,
+              "rationale": "Panne bornée, pas fuite présumée.",
+              "confidence": "C"
+            },
+            "integrity": {
+              "low": 1,
+              "central": 2,
+              "high": 3,
+              "rationale": "Resoumissions réversibles, lot limité au central ; pas de corruption systémique affirmée.",
+              "confidence": "C"
+            },
+            "legal": {
+              "low": 1,
+              "central": 2,
+              "high": 3,
+              "rationale": "Perturbation contractuelle2, conséquence substantielle3 si atteinte aux droits démontrée.",
+              "confidence": "C"
+            },
+            "reputation": {
+              "low": 1,
+              "central": 3,
+              "high": 4,
+              "rationale": "Réaction communauté au central, partenaire/national au haut.",
+              "confidence": "C"
+            }
+          },
+          "confidence": "C",
+          "assumption_id": "AR11"
+        },
+        "results": {
+          "low": {
+            "score": 4,
+            "impact": 2,
+            "raw_band": "Faible",
+            "decision_band": "Faible",
+            "confidence": "C",
+            "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+          },
+          "central": {
+            "score": 12,
+            "impact": 4,
+            "raw_band": "Élevé",
+            "decision_band": "Élevé",
+            "confidence": "C",
+            "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+          },
+          "high": {
+            "score": 20,
+            "impact": 5,
+            "raw_band": "Critique",
+            "decision_band": "Critique",
+            "confidence": "C",
+            "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+          }
+        },
+        "score_rationale": "V3 × max des six dimensions I4 = 12 ; brut Élevé, décision Élevé. PlanchersI4/I5 et confiance distincte appliqués.",
+        "confidence": "C",
+        "confidence_rationale": "Une hypothèse déterminante de fréquence, population, durée ou efficacité reste non validée ; aucune acceptation ordinaire en confianceC.",
+        "bounds_interpretation": "Cas de travail bas/central/haut, pas intervalle statistique ; haut combine prudence V et I, sans probabilité jointe affirmée."
+      },
+      "target": {
+        "state_definition": "Estimation conditionnelle à finM12 vérifiée, annualisée sur les12 mois suivants ; aucune mesure déjà réalisée.",
+        "horizon": "12 mois après validation de la configuration cible àfinM12 ; date dépend deT0, pas l’exposition moyenne de l’année de déploiement",
+        "likelihood": {
+          "probability_working_range": {
+            "low": 0.1,
+            "central": 0.3,
+            "high": 0.65
+          },
+          "levels": {
+            "low": 2,
+            "central": 3,
+            "high": 4
+          },
+          "rationale": "Sauvegarde et clauses aident la reprise, mais aucune redondance indépendante GED/mobile ni tolérance de canal testée n’est achetée.",
+          "confidence": "C",
+          "assumption_id": "TR11"
+        },
+        "impact": {
+          "aggregation": "Maximum des six dimensions ; épisode identique au courant",
+          "dimensions": {
+            "operations": {
+              "low": 2,
+              "central": 4,
+              "high": 5,
+              "rationale": "Gravité conditionnelle conservée : Cas4/12/48 h ; tolérances GED/mobile absentes : repli v1 →2/4/5, confianceC. Les délais P14 d’autres services restent distincts. Aucun plafond de volume, durée ou dommage d’un épisode réussi démontré par ce portefeuille ; aucune baisse de cette dimension créditée.",
+              "confidence": "C"
+            },
+            "financial": {
+              "low": 2,
+              "central": 3,
+              "high": 4,
+              "rationale": "Gravité conditionnelle conservée : Coût net d’épisode supposé100/500/1 500 kMAD →2/3/4, incluant réponse et service, non additionné au30/h faute de ventilation. Aucun plafond de volume, durée ou dommage d’un épisode réussi démontré par ce portefeuille ; aucune baisse de cette dimension créditée.",
+              "confidence": "C"
+            },
+            "privacy": {
+              "low": 1,
+              "central": 1,
+              "high": 1,
+              "rationale": "Gravité conditionnelle conservée : Panne bornée, pas fuite présumée. Aucun plafond de volume, durée ou dommage d’un épisode réussi démontré par ce portefeuille ; aucune baisse de cette dimension créditée.",
+              "confidence": "C"
+            },
+            "integrity": {
+              "low": 1,
+              "central": 2,
+              "high": 3,
+              "rationale": "Gravité conditionnelle conservée : Resoumissions réversibles, lot limité au central ; pas de corruption systémique affirmée. Aucun plafond de volume, durée ou dommage d’un épisode réussi démontré par ce portefeuille ; aucune baisse de cette dimension créditée.",
+              "confidence": "C"
+            },
+            "legal": {
+              "low": 1,
+              "central": 2,
+              "high": 3,
+              "rationale": "Gravité conditionnelle conservée : Perturbation contractuelle2, conséquence substantielle3 si atteinte aux droits démontrée. Aucun plafond de volume, durée ou dommage d’un épisode réussi démontré par ce portefeuille ; aucune baisse de cette dimension créditée.",
+              "confidence": "C"
+            },
+            "reputation": {
+              "low": 1,
+              "central": 3,
+              "high": 4,
+              "rationale": "Gravité conditionnelle conservée : Réaction communauté au central, partenaire/national au haut. Aucun plafond de volume, durée ou dommage d’un épisode réussi démontré par ce portefeuille ; aucune baisse de cette dimension créditée.",
+              "confidence": "C"
+            }
+          },
+          "confidence": "C"
+        },
+        "confidence": "C",
+        "confidence_rationale": "Efficacité et périmètre non vérifiés ; nombres de cible sont hypothèses de conception, jamais une acceptation anticipée.",
+        "selected_measure_ids": [
+          "M09",
+          "M12"
+        ],
+        "required_test_ids": [
+          "T-M09",
+          "T-M12"
+        ],
+        "verification_required": "V/I inchangés ; obtenir SLA/rapport GED, dépendancesDNS et test mobile. M09 n’est pas un site alternatif mobile.",
+        "annual_probability_is_measured": false,
+        "all_prerequisites_required": [
+          "G00",
+          "G02",
+          "G03",
+          "GCIBLE"
+        ],
+        "results": {
+          "low": {
+            "score": 4,
+            "impact": 2,
+            "raw_band": "Faible",
+            "decision_band": "Faible",
+            "confidence": "C",
+            "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+          },
+          "central": {
+            "score": 12,
+            "impact": 4,
+            "raw_band": "Élevé",
+            "decision_band": "Élevé",
+            "confidence": "C",
+            "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+          },
+          "high": {
+            "score": 20,
+            "impact": 5,
+            "raw_band": "Critique",
+            "decision_band": "Critique",
+            "confidence": "C",
+            "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+          }
+        },
+        "score": 12,
+        "impact_level": 4,
+        "status": "Cible estimée, non mise en œuvre, non testée, non acceptée",
+        "score_rationale": "V3 × I4 = 12, brut Élevé, décision Élevé après planchers ; confianceC et borne haute Critique interdisent l’acceptation ordinaire ici.",
+        "effect_on_likelihood": 0,
+        "effect_on_impact": 0,
+        "failure_rule": "Si test/couverture/dépendance échoue, aucun crédit cible : utiliser la cotation actuelle et réévaluer ; aucune baisse de l’état actuel sur promesse."
+      },
+      "legal_obligation_ids": [
+        "J02",
+        "J08",
+        "J09",
+        "J11"
+      ],
+      "ordinary_acceptance_now": false,
+      "central_moderate_eligibility_only": false
+    },
+    {
+      "risk_id": "R12",
+      "title": "Compromission des copies et de l’identité de reprise",
+      "owner": {
+        "proposed_function": "Sinistres ; coordination DG des services partagés",
+        "approval_status": "Proposé ; titulaire et délégation à confirmer",
+        "technical_support": "DSI/RSSI ; ne vaut pas acceptation métier"
+      },
+      "current": {
+        "state_definition": "Contrôles existants à l’arrêté seulement ; aucune mesure candidate créditée.",
+        "likelihood": {
+          "probability_working_range": {
+            "low": 0.1,
+            "central": 0.35,
+            "high": 0.65
+          },
+          "levels": {
+            "low": 2,
+            "central": 3,
+            "high": 4
+          },
+          "meaning": "Au moins un épisode avec conséquence métier dans l’horizon01/12/2026–30/11/2027 ; non ARO, non taux d’alertes.",
+          "rationale": "Réplication30 min, sauvegardes et test cœur12 h sont réels mais ne démontrent pas une copie propre isolée ni un test cyber. MFA VPN/SOC partiels ne suffisent pas à chiffrer un bénéfice ; V3 inchangé.",
+          "confidence": "C",
+          "assumption_id": "AR12"
+        },
+        "impact": {
+          "aggregation": "Maximum des six dimensions, par épisode borné",
+          "dimensions": {
+            "operations": {
+              "low": 4,
+              "central": 5,
+              "high": 5,
+              "rationale": "Cas16/96/168 h ; déclaration8 h →4/5/5, sans garantie tirée du test cœur ordinaire.",
+              "confidence": "C"
+            },
+            "financial": {
+              "low": 4,
+              "central": 5,
+              "high": 5,
+              "rationale": "Repère F02 central96×120=11 520 kMAD →5 ; bas16×120=1 920 →4 ; haut20 160 →5. Composante d’un épisode parent, jamais total à ajouter au parent.",
+              "confidence": "C"
+            },
+            "privacy": {
+              "low": 1,
+              "central": 2,
+              "high": 3,
+              "rationale": "Accès à secrets de reprise au central2 ; pas exfiltration massive présumée.",
+              "confidence": "C"
+            },
+            "integrity": {
+              "low": 3,
+              "central": 4,
+              "high": 5,
+              "rationale": "Lot non fiable et rapprochement4 ; haut perte systémique irrécupérable5 est hypothèse de gravité, non fait observé.",
+              "confidence": "C"
+            },
+            "legal": {
+              "low": 2,
+              "central": 3,
+              "high": 4,
+              "rationale": "Obligation de reprise et maîtrise des risques, conséquence3 conditionnelle, pas sanction certaine.",
+              "confidence": "C"
+            },
+            "reputation": {
+              "low": 2,
+              "central": 4,
+              "high": 5,
+              "rationale": "La borne haute n’est retenue que sous hypothèse de défiance>90 jours ET départs/ruptures menaçant structurellement les services ; aucun tel fait établi.",
+              "confidence": "C"
+            }
+          },
+          "confidence": "C",
+          "assumption_id": "AR12"
+        },
+        "results": {
+          "low": {
+            "score": 8,
+            "impact": 4,
+            "raw_band": "Modéré",
+            "decision_band": "Élevé",
+            "confidence": "C",
+            "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+          },
+          "central": {
+            "score": 15,
+            "impact": 5,
+            "raw_band": "Élevé",
+            "decision_band": "Critique",
+            "confidence": "C",
+            "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+          },
+          "high": {
+            "score": 20,
+            "impact": 5,
+            "raw_band": "Critique",
+            "decision_band": "Critique",
+            "confidence": "C",
+            "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+          }
+        },
+        "score_rationale": "V3 × max des six dimensions I5 = 15 ; brut Élevé, décision Critique. PlanchersI4/I5 et confiance distincte appliqués.",
+        "confidence": "C",
+        "confidence_rationale": "Une hypothèse déterminante de fréquence, population, durée ou efficacité reste non validée ; aucune acceptation ordinaire en confianceC.",
+        "bounds_interpretation": "Cas de travail bas/central/haut, pas intervalle statistique ; haut combine prudence V et I, sans probabilité jointe affirmée."
+      },
+      "target": {
+        "state_definition": "Estimation conditionnelle à finM12 vérifiée, annualisée sur les12 mois suivants ; aucune mesure déjà réalisée.",
+        "horizon": "12 mois après validation de la configuration cible àfinM12 ; date dépend deT0, pas l’exposition moyenne de l’année de déploiement",
+        "likelihood": {
+          "probability_working_range": {
+            "low": 0.02,
+            "central": 0.1,
+            "high": 0.35
+          },
+          "levels": {
+            "low": 1,
+            "central": 2,
+            "high": 3
+          },
+          "rationale": "Copies immuables administrées séparément, PAM et garde-fous réduiraient la probabilité de l’événement conjoint compromission+besoin de restauration sans copie fiable.",
+          "confidence": "C",
+          "assumption_id": "TR12"
+        },
+        "impact": {
+          "aggregation": "Maximum des six dimensions ; épisode identique au courant",
+          "dimensions": {
+            "operations": {
+              "low": 4,
+              "central": 5,
+              "high": 5,
+              "rationale": "Gravité conditionnelle conservée : Cas16/96/168 h ; déclaration8 h →4/5/5, sans garantie tirée du test cœur ordinaire. Aucun plafond de volume, durée ou dommage d’un épisode réussi démontré par ce portefeuille ; aucune baisse de cette dimension créditée.",
+              "confidence": "C"
+            },
+            "financial": {
+              "low": 4,
+              "central": 5,
+              "high": 5,
+              "rationale": "Gravité conditionnelle conservée : Repère F02 central96×120=11 520 kMAD →5 ; bas16×120=1 920 →4 ; haut20 160 →5. Composante d’un épisode parent, jamais total à ajouter au parent. Aucun plafond de volume, durée ou dommage d’un épisode réussi démontré par ce portefeuille ; aucune baisse de cette dimension créditée.",
+              "confidence": "C"
+            },
+            "privacy": {
+              "low": 1,
+              "central": 2,
+              "high": 3,
+              "rationale": "Gravité conditionnelle conservée : Accès à secrets de reprise au central2 ; pas exfiltration massive présumée. Aucun plafond de volume, durée ou dommage d’un épisode réussi démontré par ce portefeuille ; aucune baisse de cette dimension créditée.",
+              "confidence": "C"
+            },
+            "integrity": {
+              "low": 3,
+              "central": 4,
+              "high": 5,
+              "rationale": "Gravité conditionnelle conservée : Lot non fiable et rapprochement4 ; haut perte systémique irrécupérable5 est hypothèse de gravité, non fait observé. Aucun plafond de volume, durée ou dommage d’un épisode réussi démontré par ce portefeuille ; aucune baisse de cette dimension créditée.",
+              "confidence": "C"
+            },
+            "legal": {
+              "low": 2,
+              "central": 3,
+              "high": 4,
+              "rationale": "Gravité conditionnelle conservée : Obligation de reprise et maîtrise des risques, conséquence3 conditionnelle, pas sanction certaine. Aucun plafond de volume, durée ou dommage d’un épisode réussi démontré par ce portefeuille ; aucune baisse de cette dimension créditée.",
+              "confidence": "C"
+            },
+            "reputation": {
+              "low": 2,
+              "central": 4,
+              "high": 5,
+              "rationale": "Gravité conditionnelle conservée : La borne haute n’est retenue que sous hypothèse de défiance>90 jours ET départs/ruptures menaçant structurellement les services ; aucun tel fait établi. Aucun plafond de volume, durée ou dommage d’un épisode réussi démontré par ce portefeuille ; aucune baisse de cette dimension créditée.",
+              "confidence": "C"
+            }
+          },
+          "confidence": "C"
+        },
+        "confidence": "C",
+        "confidence_rationale": "Efficacité et périmètre non vérifiés ; nombres de cible sont hypothèses de conception, jamais une acceptation anticipée.",
+        "selected_measure_ids": [
+          "M02",
+          "M07",
+          "M09"
+        ],
+        "required_test_ids": [
+          "T-M02",
+          "T-M07",
+          "T-M09"
+        ],
+        "verification_required": "T-M02/T-M09, suppression adverse et restauration intègre ; I5 conservé si l’échec survient, IAM/DNS et retour métier complet restent des dépendances.",
+        "annual_probability_is_measured": false,
+        "all_prerequisites_required": [
+          "G00",
+          "G02",
+          "G03",
+          "GCIBLE"
+        ],
+        "results": {
+          "low": {
+            "score": 4,
+            "impact": 4,
+            "raw_band": "Faible",
+            "decision_band": "Élevé",
+            "confidence": "C",
+            "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+          },
+          "central": {
+            "score": 10,
+            "impact": 5,
+            "raw_band": "Élevé",
+            "decision_band": "Critique",
+            "confidence": "C",
+            "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+          },
+          "high": {
+            "score": 15,
+            "impact": 5,
+            "raw_band": "Élevé",
+            "decision_band": "Critique",
+            "confidence": "C",
+            "acceptance": "Pas d’acceptation ordinaire ; clarification et au moins DG"
+          }
+        },
+        "score": 10,
+        "impact_level": 5,
+        "status": "Cible estimée, non mise en œuvre, non testée, non acceptée",
+        "score_rationale": "V2 × I5 = 10, brut Élevé, décision Critique après planchers ; confianceC et borne haute Critique interdisent l’acceptation ordinaire ici.",
+        "effect_on_likelihood": -1,
+        "effect_on_impact": 0,
+        "failure_rule": "Si test/couverture/dépendance échoue, aucun crédit cible : utiliser la cotation actuelle et réévaluer ; aucune baisse de l’état actuel sur promesse."
+      },
+      "legal_obligation_ids": [
+        "J01",
+        "J08",
+        "J09",
+        "J10",
+        "J11"
+      ],
+      "ordinary_acceptance_now": false,
+      "central_moderate_eligibility_only": false
+    }
+  ],
+  "annual_residual_ale_computed": false,
+  "not_a_deployment_year_forecast": true,
+  "confidence_upgrade_requires": "Tests et observations représentatifs, validation métier des hypothèses et bornes ; aucun B automatique après installation."
+}

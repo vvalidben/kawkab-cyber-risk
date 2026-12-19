@@ -1,0 +1,111 @@
+[
+  {
+    "id": "SJ01",
+    "url": "https://www.cndp.ma/wp-content/uploads/2023/11/Loi-09-08-Fr.pdf",
+    "date": "2026-12-19",
+    "tls_verification": true,
+    "final_url": "https://www.cndp.ma/wp-content/uploads/2023/11/Loi-09-08-Fr.pdf",
+    "status": "DOWNLOADED_NOT_YET_READ",
+    "path": "sources/sprint8/SJ01.pdf",
+    "sha256": "4b5e910545336cc9d66e0a4f9af648f1b10f1c9dfb97059e610751783d2ad7ed",
+    "bytes": 399938
+  },
+  {
+    "id": "SJ02",
+    "url": "https://www.acaps.ma/sites/default/files/2025-02/Loi_17-99_Code%20des%20assurances%20consolid%C3%A9_FR.pdf",
+    "date": "2026-12-19",
+    "tls_verification": true,
+    "final_url": "https://www.acaps.ma/sites/default/files/2025-02/Loi_17-99_Code%20des%20assurances%20consolid%C3%A9_FR.pdf",
+    "status": "DOWNLOADED_NOT_YET_READ",
+    "path": "sources/sprint8/SJ02.pdf",
+    "sha256": "77147d96b77e5919bd05894fcc921636354798485c29aee78b023c4e6559ded4",
+    "bytes": 721422
+  },
+  {
+    "id": "SJ04",
+    "url": "https://acaps.ma/sites/default/files/publication_documents/acaps_instruction_p.in_.05_2023_du_20_decembre_2023_relative_a_la_gestion_des_risques_cyber.pdf",
+    "date": "2026-12-19",
+    "tls_verification": true,
+    "final_url": "https://acaps.ma/sites/default/files/publication_documents/acaps_instruction_p.in_.05_2023_du_20_decembre_2023_relative_a_la_gestion_des_risques_cyber.pdf",
+    "status": "DOWNLOADED_NOT_YET_READ",
+    "path": "sources/sprint8/SJ04.pdf",
+    "sha256": "f322054cfdf528d3f4db58aedd0a2568a386c2dc0151bc0d18c16295d0d84f08",
+    "bytes": 204765
+  },
+  {
+    "id": "SJ05",
+    "url": "https://www.dgssi.gov.ma/sites/default/files/legislative/brochure/2023-03/loi%2005-20.pdf",
+    "date": "2026-12-19",
+    "tls_verification": true,
+    "status": "DOWNLOAD_FAILED",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>"
+  },
+  {
+    "id": "SJ06",
+    "url": "https://www.dgssi.gov.ma/sites/default/files/legislative/brochure/2025-04/DECREE%202.24.921%20FR%20.pdf",
+    "date": "2026-12-19",
+    "tls_verification": true,
+    "status": "DOWNLOAD_FAILED",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>"
+  },
+  {
+    "id": "SJ07",
+    "url": "https://www.dgssi.gov.ma/sites/default/files/legislative/brochure/2025-09/Arre%CC%82te%CC%81%20du%20Chef%20du%20gouvernement%20n%C2%B0%203-17-25%20du%207%20safar%201447%20(1er%20aou%CC%82t%202025)%20fixant%20le%20re%CC%81fe%CC%81rentiel%20des%20exigences%20de%20qualification%20des%20prestataires%20de%20services%20Cloud.pdf",
+    "date": "2026-12-19",
+    "tls_verification": true,
+    "status": "DOWNLOAD_FAILED",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>"
+  },
+  {
+    "id": "SJ09",
+    "url": "https://acaps.ma/sites/default/files/2026-02/orientations%20aff%C3%A9rentes%20au%20syst%C3%A8me%20de%20gouvernance%20SBR%20pilier%202.pdf",
+    "date": "2026-12-19",
+    "tls_verification": true,
+    "final_url": "https://acaps.ma/sites/default/files/2026-02/orientations%20aff%C3%A9rentes%20au%20syst%C3%A8me%20de%20gouvernance%20SBR%20pilier%202.pdf",
+    "status": "DOWNLOADED_NOT_YET_READ",
+    "path": "sources/sprint8/SJ09.pdf",
+    "sha256": "d41625d4de0aef925247fbcf0b234870fecbe06c515c463916bc8f64295b953e",
+    "bytes": 1211188
+  },
+  {
+    "id": "SJ11",
+    "url": "https://www.acaps.ma/sites/default/files/2025-03/ACAPS%20Loi%2064-12_Recueil%20complet.pdf",
+    "date": "2026-12-19",
+    "tls_verification": true,
+    "final_url": "https://www.acaps.ma/sites/default/files/2025-03/ACAPS%20Loi%2064-12_Recueil%20complet.pdf",
+    "status": "DOWNLOADED_NOT_YET_READ",
+    "path": "sources/sprint8/SJ11.pdf",
+    "sha256": "5432ef987e7171cd3765c38371eada7fb660dc14a39b0cc4237abe89f0659d59",
+    "bytes": 1089561
+  },
+  {
+    "id": "SJ03_actualise",
+    "url": "https://www.acaps.ma/sites/default/files/2024-11/circulaire_de_lautorite_ndeg_01_as_19_du_02_janvier_2019_prise_pour_lapplication_de_certaines_dispositions_du_code_des_assurances_0.pdf",
+    "date": "2026-12-19",
+    "tls_verification": true,
+    "final_url": "https://www.acaps.ma/sites/default/files/2024-11/circulaire_de_lautorite_ndeg_01_as_19_du_02_janvier_2019_prise_pour_lapplication_de_certaines_dispositions_du_code_des_assurances_0.pdf",
+    "status": "DOWNLOADED_NOT_YET_READ",
+    "path": "sources/sprint8/SJ03_actualise.pdf",
+    "sha256": "1038f8660a2ead60c7bee96786f5fb1604a51f3cd88dd392b31696fe1ff7708d",
+    "bytes": 918487
+  },
+  {
+    "id": "SJ04_www",
+    "url": "https://www.acaps.ma/sites/default/files/publication_documents/acaps_instruction_p.in_.05_2023_du_20_decembre_2023_relative_a_la_gestion_des_risques_cyber.pdf",
+    "date": "2026-12-19",
+    "tls_verification": true,
+    "final_url": "https://www.acaps.ma/sites/default/files/publication_documents/acaps_instruction_p.in_.05_2023_du_20_decembre_2023_relative_a_la_gestion_des_risques_cyber.pdf",
+    "status": "DOWNLOADED_NOT_YET_READ",
+    "path": "sources/sprint8/SJ04_www.pdf",
+    "sha256": "f322054cfdf528d3f4db58aedd0a2568a386c2dc0151bc0d18c16295d0d84f08",
+    "bytes": 204765
+  },
+  {
+    "id": "SJ12_application",
+    "url": "https://www.dgssi.gov.ma/sites/default/files/legislative/brochure/2024-07/Decree%202-21-406-in%20french.pdf",
+    "date": "2026-12-19",
+    "tls_verification": true,
+    "status": "DOWNLOAD_FAILED",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>"
+  }
+]

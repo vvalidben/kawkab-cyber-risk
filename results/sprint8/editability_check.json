@@ -1,0 +1,13 @@
+﻿{
+    "application":  "PowerPoint/Excel COM",
+    "test_copy":  "C:\\projet magement des risques\\kawkab-cyber-risk\\slides\\build\\editability_test.pptx",
+    "delivered_file_modified":  false,
+    "source_sha256":  "70d17f2941c7afcaa57e0cbf2503b1cc8c485f37f68fd379ddb5670ea412532d",
+    "table_first_cell":  true,
+    "table_last_cell":  true,
+    "chart_value":  true,
+    "embedded_source":  true,
+    "original_value":  2565.2710819649,
+    "test_value":  2688.2710819649,
+    "expected_test_value":  2688.2710819649
+}

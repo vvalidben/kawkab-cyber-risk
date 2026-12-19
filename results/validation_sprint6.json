@@ -1,0 +1,691 @@
+{
+  "date": "2026-12-18",
+  "sprint": 6,
+  "checks_passed": 135,
+  "checks_total": 135,
+  "status": "PASS",
+  "scope": "Conservation, cohérence documentaire, arithmétique et jeux synthétiques.",
+  "limitations": [
+    "Aucun test de restauration, exercice de crise ou mesure KRI réel.",
+    "Aucune acceptation, signature, notification ou consultation réalisée.",
+    "Aucune certification juridique exhaustive ni preuve de capacité technique.",
+    "Les empreintes prouvent la conservation des fichiers, pas la véracité du cas."
+  ],
+  "checks": [
+    {
+      "check": "Conservation : sources/Kawkab_Assurances_Enonce_EMSI.pptx",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Conservation : data/audit_evidence.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Conservation : data/incidents.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Conservation : data/service_asset_inventory.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Conservation : data/candidate_measures.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Conservation : data/treatment_budget.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Conservation : data/treatment_portfolio.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Conservation : data/target_residual_register.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Conservation : data/risk_evaluation.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Conservation : data/assessment_decision_points.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Conservation : data/legal_register.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Conservation : data/scoring_framework.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Conservation : data/acceptance_framework.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Conservation : results/finance/annual_samples_R02.json.gz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Conservation : results/finance/annual_samples_R05.json.gz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Conservation : results/finance/charts_manifest.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Conservation : results/finance/chart_data.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Conservation : results/finance/chart_visual_review.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Conservation : results/finance/model_results.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Conservation : results/finance/plot_environment.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Conservation : results/finance/R02_results.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Conservation : results/finance/R05_results.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Conservation : results/finance/reproduction_check.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Conservation : results/finance/response_allocation_sensitivity.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Conservation : results/finance/sensitivity_ale.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Conservation : results/finance/sensitivity_tail.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Scénarios, scores, classement, finance et traitements inchangés",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Feuille de route historique préservée hors références Sprint 6",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Budget recalculé indépendamment : 2 120 kMAD, marge 80",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Faits P11/P13 conservés : 30 min, 12 h, 60 min",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "SV01 : tolérances P14 et objectifs distincts",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "SV01 : réserves et écarts arithmétiques corrects",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "SV01 : actifs, dépendances, limites et RTO métier inconnu",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "SV02 : tolérances P14 et objectifs distincts",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "SV02 : réserves et écarts arithmétiques corrects",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "SV02 : actifs, dépendances, limites et RTO métier inconnu",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "SV03 : tolérances P14 et objectifs distincts",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "SV03 : réserves et écarts arithmétiques corrects",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "SV03 : actifs, dépendances, limites et RTO métier inconnu",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Services sans BIA chiffrée : aucune tolérance inventée",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Point cohérent partagé et journalisation 15 min non démontrée",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "PRA R02 et dépendance R12, sans exécution ni aptitude présumée",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Treize capacités : statut, preuve/limite et aucune efficacité présumée",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Dix lacunes ouvertes : responsable, clôture et coûts inconnus visibles",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Douze phases avec portes et preuves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "RC00 : dépendances acycliques et capacités valides",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "RC01 : dépendances acycliques et capacités valides",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "RC02 : dépendances acycliques et capacités valides",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "RC03 : dépendances acycliques et capacités valides",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "RC04 : dépendances acycliques et capacités valides",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "RC05 : dépendances acycliques et capacités valides",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "RC06 : dépendances acycliques et capacités valides",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "RC07 : dépendances acycliques et capacités valides",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "RC08 : dépendances acycliques et capacités valides",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "RC09 : dépendances acycliques et capacités valides",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "RC10 : dépendances acycliques et capacités valides",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "RC11 : dépendances acycliques et capacités valides",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Identité puis copie puis cœur puis rapprochement puis visa puis ouverture",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Reconnexion bloquée sans propreté prouvée et mandats distincts",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "GED, mobile, banques exécutantes et API distingués",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Interdiction des interruptions planifiées pendant les deux ouvertures",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Crise : dix rôles fonctionnels sans annuaire inventé",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "EX01 technique partiel et EX02 complet distincts",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "M10 non financé : ajout 150, total 2 270, besoin minimal 70",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Exercice conçu : participants, prérequis, six injections, critères et aucun résultat réel",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Mesures techniques réelles séparées du temps virtuel",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Échec bloquant, correction/retest, annualité qualifiée et ouverture protégée",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Douze fiches uniques, tous les risques couverts",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Aucune acceptation ni date/signature/délégation réelle",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R01 : exposition cible et propriétaire fidèles au Sprint 5",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R01 : autorité, délai et revue selon borne haute, sous conditions",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R02 : exposition cible et propriétaire fidèles au Sprint 5",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R02 : autorité, délai et revue selon borne haute, sous conditions",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R03 : exposition cible et propriétaire fidèles au Sprint 5",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R03 : autorité, délai et revue selon borne haute, sous conditions",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R04 : exposition cible et propriétaire fidèles au Sprint 5",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R04 : autorité, délai et revue selon borne haute, sous conditions",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R05 : exposition cible et propriétaire fidèles au Sprint 5",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R05 : autorité, délai et revue selon borne haute, sous conditions",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R06 : exposition cible et propriétaire fidèles au Sprint 5",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R06 : autorité, délai et revue selon borne haute, sous conditions",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R07 : exposition cible et propriétaire fidèles au Sprint 5",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R07 : autorité, délai et revue selon borne haute, sous conditions",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R08 : exposition cible et propriétaire fidèles au Sprint 5",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R08 : autorité, délai et revue selon borne haute, sous conditions",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R09 : exposition cible et propriétaire fidèles au Sprint 5",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R09 : autorité, délai et revue selon borne haute, sous conditions",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R10 : exposition cible et propriétaire fidèles au Sprint 5",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R10 : autorité, délai et revue selon borne haute, sous conditions",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R11 : exposition cible et propriétaire fidèles au Sprint 5",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R11 : autorité, délai et revue selon borne haute, sous conditions",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R12 : exposition cible et propriétaire fidèles au Sprint 5",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R12 : autorité, délai et revue selon borne haute, sous conditions",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R08 : suspendre la pratique conditionnelle sans faux constat d’infraction",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R01 : cible modérée ne permet pas acceptation ordinaire",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Quatre sources officielles précises",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Huit règles sourcées avec déclencheur, champ, action, responsable et délai textuel",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Aucun délai numérique universel inventé",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "05-20 art.8/14,27,30,33 : branches explicitement conditionnelles",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "09-08 art.15 : changements déclaratifs séparés de violation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Trois exclusions documentées et aucune notification envoyée",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Empreinte PDF ACAPS et deux pages réellement relues conservées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Neuf circuits, six consultations, trois modèles, aucune action réelle",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Chaque circuit précise audience, déclencheur, délai, émetteur, visa et canal",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Gestion, équipes, prestataires, intermédiaires, assurés et autorités couverts",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Escalade interne ne retarde pas la notification applicable",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Annuaire fonctionnel : noms, canaux et mandats inconnus explicites",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Dix KRI couvrent les douze risques, sans collecte présumée",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Chaque KRI est mesurable, attribué, périodique et actionnable",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Source manquante jamais assimilée à zéro ; seuils analystes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Baselines historiques non extrapolées en mesures actuelles",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "K05 : âge du point propre, seuils par tolérance et objectif de service",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "K09 : alarme de canal distincte des objectifs métier",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Références KRI de chaque risque bidirectionnelles",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Cinq périodicités et huit déclencheurs attribués",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Horloges : conversion des fuseaux et durée totale de 6 h",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Horloges : valeur inconnue reste inconnue",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Horloges : dates naïves et chronologie inversée rejetées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Date D absente : aucune expiration ou revue effective fabriquée",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Signature fictive : plafonds calendaires Critique et Élevé corrects",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Échéance antérieure prime et condition déjà expirée rejetée",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Taux : périmètre absent ou vide reste non mesuré, taux valable exact",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "KRI : inconnu, zéro, alerte, critique et signal bloquant distingués",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "KRI : valeurs négatives, non finies et booléennes rejetées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "KRI : paramètres de seuil incohérents rejetés",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "K05 : 60 min est critique déclaration, alerte paiement, sous seuil émission",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "K09 : canal et service utilisent bien des seuils différents",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "67 exigences uniques et huit exigences Sprint 6 rattachées aux artefacts",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Historique conservé : analysis/registre_hypotheses.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Historique conservé : analysis/journal_decisions.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Historique conservé : sources/inventaire_sources.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Ancien inventaire intact, recherche officielle ajoutée séparément",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Neuf restitutions lisibles et README présents en UTF-8",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Liens Markdown locaux résolus",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "Tableaux des nouveaux livrables : colonnes et séparateurs cohérents",
+      "passed": true,
+      "detail": "[]"
+    }
+  ]
+}

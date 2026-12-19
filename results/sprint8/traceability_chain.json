@@ -1,0 +1,901 @@
+{
+  "date": "2026-12-19",
+  "note": "Montants par risque non additionnables : lots partagés facturés une fois au portefeuille. Propriétaires et acceptations proposés.",
+  "risks": [
+    {
+      "risk_id": "R01",
+      "source_slides": [
+        5,
+        6,
+        8
+      ],
+      "evidence_ids": [
+        "P01",
+        "P02",
+        "P09"
+      ],
+      "incident_ids": [
+        "I05"
+      ],
+      "scenario": "Consultation illicite par un compte intermédiaire compromis",
+      "inherent": "V5/I3/S15 Élevé",
+      "current": "V5/I3/S15 Élevé",
+      "priority": 6,
+      "funded_treatments": [
+        "M02"
+      ],
+      "unfunded_candidates": [
+        "M01",
+        "M11"
+      ],
+      "budget_kmad_not_additive_across_risks": 450,
+      "roadmap": [
+        {
+          "measure": "M02",
+          "months": [
+            1,
+            5
+          ],
+          "dependencies": [
+            "G00",
+            "M12-02"
+          ]
+        }
+      ],
+      "target": "V3/I3/S9 Modéré",
+      "target_credit_measures": [
+        "M02"
+      ],
+      "funded_without_numeric_credit": [],
+      "required_target_gates": [
+        "G00",
+        "G02",
+        "G03",
+        "GCIBLE"
+      ],
+      "owner": "Distribution",
+      "acceptance_record": "ACC-R01",
+      "authority_proposed": "Conseil ; procédure de décision urgente et suppléance àformaliser",
+      "acceptance_signed": false,
+      "kri_ids": [
+        "K02",
+        "K07"
+      ],
+      "risk_appendix": "A05",
+      "source_register": "data/risk_register.json"
+    },
+    {
+      "risk_id": "R02",
+      "source_slides": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "evidence_ids": [
+        "P01",
+        "P02",
+        "P05",
+        "P09",
+        "P11",
+        "P12",
+        "P13",
+        "P14",
+        "P15"
+      ],
+      "incident_ids": [
+        "I01"
+      ],
+      "scenario": "Rançongiciel sur le cœur métier à Casablanca",
+      "inherent": "V3/I5/S15 Critique",
+      "current": "V3/I5/S15 Critique",
+      "priority": 4,
+      "funded_treatments": [
+        "M02",
+        "M04",
+        "M09"
+      ],
+      "unfunded_candidates": [
+        "M01",
+        "M10",
+        "M11"
+      ],
+      "budget_kmad_not_additive_across_risks": 1230,
+      "roadmap": [
+        {
+          "measure": "M02",
+          "months": [
+            1,
+            5
+          ],
+          "dependencies": [
+            "G00",
+            "M12-02"
+          ]
+        },
+        {
+          "measure": "M04",
+          "months": [
+            1,
+            6
+          ],
+          "dependencies": [
+            "G00"
+          ]
+        },
+        {
+          "measure": "M09",
+          "months": [
+            3,
+            8
+          ],
+          "dependencies": [
+            "G00",
+            "M02-04",
+            "M04-03",
+            "M12-01"
+          ]
+        }
+      ],
+      "target": "V2/I5/S10 Critique",
+      "target_credit_measures": [
+        "M02",
+        "M04",
+        "M09"
+      ],
+      "funded_without_numeric_credit": [],
+      "required_target_gates": [
+        "G00",
+        "G02",
+        "G03",
+        "GCIBLE"
+      ],
+      "owner": "Sinistres ; coordination DG des services partagés",
+      "acceptance_record": "ACC-R02",
+      "authority_proposed": "Conseil ; procédure de décision urgente et suppléance àformaliser",
+      "acceptance_signed": false,
+      "kri_ids": [
+        "K01",
+        "K02",
+        "K05",
+        "K06",
+        "K07",
+        "K09"
+      ],
+      "risk_appendix": "A06",
+      "source_register": "data/risk_register.json"
+    },
+    {
+      "risk_id": "R03",
+      "source_slides": [
+        5,
+        6
+      ],
+      "evidence_ids": [
+        "P05",
+        "P09"
+      ],
+      "incident_ids": [],
+      "scenario": "Altération de garanties via un accès privilégié éditeur",
+      "inherent": "V3/I4/S12 Élevé",
+      "current": "V3/I4/S12 Élevé",
+      "priority": 9,
+      "funded_treatments": [
+        "M02",
+        "M04",
+        "M12"
+      ],
+      "unfunded_candidates": [
+        "M01"
+      ],
+      "budget_kmad_not_additive_across_risks": 890,
+      "roadmap": [
+        {
+          "measure": "M02",
+          "months": [
+            1,
+            5
+          ],
+          "dependencies": [
+            "G00",
+            "M12-02"
+          ]
+        },
+        {
+          "measure": "M04",
+          "months": [
+            1,
+            6
+          ],
+          "dependencies": [
+            "G00"
+          ]
+        },
+        {
+          "measure": "M12",
+          "months": [
+            1,
+            4
+          ],
+          "dependencies": [
+            "G00"
+          ]
+        }
+      ],
+      "target": "V2/I4/S8 Élevé",
+      "target_credit_measures": [
+        "M02",
+        "M04",
+        "M12"
+      ],
+      "funded_without_numeric_credit": [],
+      "required_target_gates": [
+        "G00",
+        "G02",
+        "G03",
+        "GCIBLE"
+      ],
+      "owner": "Distribution",
+      "acceptance_record": "ACC-R03",
+      "authority_proposed": "Conseil ; procédure de décision urgente et suppléance àformaliser",
+      "acceptance_signed": false,
+      "kri_ids": [
+        "K02",
+        "K07",
+        "K10"
+      ],
+      "risk_appendix": "A07",
+      "source_register": "data/risk_register.json"
+    },
+    {
+      "risk_id": "R04",
+      "source_slides": [
+        5,
+        6,
+        7
+      ],
+      "evidence_ids": [
+        "P01",
+        "P05",
+        "P09",
+        "P11",
+        "P13",
+        "P14"
+      ],
+      "incident_ids": [],
+      "scenario": "Panne du cœur par exploitation d’un correctif critique en retard",
+      "inherent": "V3/I5/S15 Critique",
+      "current": "V3/I5/S15 Critique",
+      "priority": 5,
+      "funded_treatments": [
+        "M04",
+        "M09"
+      ],
+      "unfunded_candidates": [
+        "M01",
+        "M10"
+      ],
+      "budget_kmad_not_additive_across_risks": 780,
+      "roadmap": [
+        {
+          "measure": "M04",
+          "months": [
+            1,
+            6
+          ],
+          "dependencies": [
+            "G00"
+          ]
+        },
+        {
+          "measure": "M09",
+          "months": [
+            3,
+            8
+          ],
+          "dependencies": [
+            "G00",
+            "M02-04",
+            "M04-03",
+            "M12-01"
+          ]
+        }
+      ],
+      "target": "V2/I5/S10 Critique",
+      "target_credit_measures": [
+        "M04",
+        "M09"
+      ],
+      "funded_without_numeric_credit": [],
+      "required_target_gates": [
+        "G00",
+        "G02",
+        "G03",
+        "GCIBLE"
+      ],
+      "owner": "Sinistres ; coordination DG des services partagés",
+      "acceptance_record": "ACC-R04",
+      "authority_proposed": "Conseil ; procédure de décision urgente et suppléance àformaliser",
+      "acceptance_signed": false,
+      "kri_ids": [
+        "K01",
+        "K05",
+        "K06",
+        "K07",
+        "K09"
+      ],
+      "risk_appendix": "A08",
+      "source_register": "data/risk_register.json"
+    },
+    {
+      "risk_id": "R05",
+      "source_slides": [
+        5,
+        6,
+        8
+      ],
+      "evidence_ids": [
+        "P03",
+        "P08"
+      ],
+      "incident_ids": [
+        "I02"
+      ],
+      "scenario": "Détournement d’un paiement par changement frauduleux de RIB",
+      "inherent": "V5/I3/S15 Élevé",
+      "current": "V5/I3/S15 Élevé",
+      "priority": 7,
+      "funded_treatments": [
+        "M02",
+        "M03",
+        "M12"
+      ],
+      "unfunded_candidates": [],
+      "budget_kmad_not_additive_across_risks": 790,
+      "roadmap": [
+        {
+          "measure": "M02",
+          "months": [
+            1,
+            5
+          ],
+          "dependencies": [
+            "G00",
+            "M12-02"
+          ]
+        },
+        {
+          "measure": "M03",
+          "months": [
+            2,
+            4
+          ],
+          "dependencies": [
+            "G00",
+            "M12-01"
+          ]
+        },
+        {
+          "measure": "M12",
+          "months": [
+            1,
+            4
+          ],
+          "dependencies": [
+            "G00"
+          ]
+        }
+      ],
+      "target": "V5/I3/S15 Élevé",
+      "target_credit_measures": [
+        "M02",
+        "M03",
+        "M12"
+      ],
+      "funded_without_numeric_credit": [],
+      "required_target_gates": [
+        "G00",
+        "G02",
+        "G03",
+        "GCIBLE"
+      ],
+      "owner": "Sinistres",
+      "acceptance_record": "ACC-R05",
+      "authority_proposed": "DG/directoire sous délégation écrite duConseil ; àdéfaut saisir leConseil",
+      "acceptance_signed": false,
+      "kri_ids": [
+        "K02",
+        "K03"
+      ],
+      "risk_appendix": "A09",
+      "source_register": "data/risk_register.json"
+    },
+    {
+      "risk_id": "R06",
+      "source_slides": [
+        6
+      ],
+      "evidence_ids": [
+        "P06",
+        "P09"
+      ],
+      "incident_ids": [],
+      "scenario": "Lecture inter-banques via l’autorisation défaillante des API",
+      "inherent": "V4/I4/S16 Critique",
+      "current": "V4/I4/S16 Critique",
+      "priority": 1,
+      "funded_treatments": [
+        "M05"
+      ],
+      "unfunded_candidates": [],
+      "budget_kmad_not_additive_across_risks": 300,
+      "roadmap": [
+        {
+          "measure": "M05",
+          "months": [
+            2,
+            4
+          ],
+          "dependencies": [
+            "G00",
+            "M12-01"
+          ]
+        }
+      ],
+      "target": "V2/I4/S8 Élevé",
+      "target_credit_measures": [
+        "M05"
+      ],
+      "funded_without_numeric_credit": [],
+      "required_target_gates": [
+        "G00",
+        "G02",
+        "G03",
+        "GCIBLE"
+      ],
+      "owner": "Distribution",
+      "acceptance_record": "ACC-R06",
+      "authority_proposed": "Conseil ; procédure de décision urgente et suppléance àformaliser",
+      "acceptance_signed": false,
+      "kri_ids": [
+        "K07",
+        "K08"
+      ],
+      "risk_appendix": "A10",
+      "source_register": "data/risk_register.json"
+    },
+    {
+      "risk_id": "R07",
+      "source_slides": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "evidence_ids": [
+        "P04",
+        "P09",
+        "P11",
+        "P13",
+        "P15"
+      ],
+      "incident_ids": [
+        "I04"
+      ],
+      "scenario": "Nouvelle exposition publique d’un espace GED cloud",
+      "inherent": "V4/I4/S16 Critique",
+      "current": "V4/I4/S16 Critique",
+      "priority": 2,
+      "funded_treatments": [
+        "M02",
+        "M07",
+        "M12"
+      ],
+      "unfunded_candidates": [
+        "M01",
+        "M10"
+      ],
+      "budget_kmad_not_additive_across_risks": 880,
+      "roadmap": [
+        {
+          "measure": "M02",
+          "months": [
+            1,
+            5
+          ],
+          "dependencies": [
+            "G00",
+            "M12-02"
+          ]
+        },
+        {
+          "measure": "M07",
+          "months": [
+            2,
+            6
+          ],
+          "dependencies": [
+            "G00",
+            "M02-04",
+            "M12-01"
+          ]
+        },
+        {
+          "measure": "M12",
+          "months": [
+            1,
+            4
+          ],
+          "dependencies": [
+            "G00"
+          ]
+        }
+      ],
+      "target": "V2/I4/S8 Élevé",
+      "target_credit_measures": [
+        "M02",
+        "M07",
+        "M12"
+      ],
+      "funded_without_numeric_credit": [],
+      "required_target_gates": [
+        "G00",
+        "G02",
+        "G03",
+        "GCIBLE"
+      ],
+      "owner": "Sinistres",
+      "acceptance_record": "ACC-R07",
+      "authority_proposed": "Conseil ; procédure de décision urgente et suppléance àformaliser",
+      "acceptance_signed": false,
+      "kri_ids": [
+        "K04",
+        "K07",
+        "K10"
+      ],
+      "risk_appendix": "A11",
+      "source_register": "data/risk_register.json"
+    },
+    {
+      "risk_id": "R08",
+      "source_slides": [
+        6,
+        7
+      ],
+      "evidence_ids": [
+        "P08",
+        "P10",
+        "P15"
+      ],
+      "incident_ids": [],
+      "scenario": "Réutilisation indue de données par le centre d’appels étranger",
+      "inherent": "V3/I4/S12 Élevé",
+      "current": "V3/I4/S12 Élevé",
+      "priority": 8,
+      "funded_treatments": [
+        "M12"
+      ],
+      "unfunded_candidates": [
+        "M10"
+      ],
+      "budget_kmad_not_additive_across_risks": 180,
+      "roadmap": [
+        {
+          "measure": "M12",
+          "months": [
+            1,
+            4
+          ],
+          "dependencies": [
+            "G00"
+          ]
+        }
+      ],
+      "target": "V3/I4/S12 Élevé",
+      "target_credit_measures": [
+        "M12"
+      ],
+      "funded_without_numeric_credit": [],
+      "required_target_gates": [
+        "G00",
+        "G02",
+        "G03",
+        "GCIBLE"
+      ],
+      "owner": "Distribution ; Sinistres associé pour les données RIB",
+      "acceptance_record": "ACC-R08",
+      "authority_proposed": "Conseil ; procédure de décision urgente et suppléance àformaliser",
+      "acceptance_signed": false,
+      "kri_ids": [
+        "K10"
+      ],
+      "risk_appendix": "A12",
+      "source_register": "data/risk_register.json"
+    },
+    {
+      "risk_id": "R09",
+      "source_slides": [
+        6,
+        7,
+        8
+      ],
+      "evidence_ids": [
+        "P09",
+        "P13",
+        "P14",
+        "P15"
+      ],
+      "incident_ids": [
+        "I03"
+      ],
+      "scenario": "Saturation malveillante du service mobile",
+      "inherent": "V4/I3/S12 Élevé",
+      "current": "V4/I3/S12 Élevé",
+      "priority": 11,
+      "funded_treatments": [],
+      "unfunded_candidates": [
+        "M01",
+        "M08",
+        "M10"
+      ],
+      "budget_kmad_not_additive_across_risks": 0,
+      "roadmap": [],
+      "target": "V4/I3/S12 Élevé",
+      "target_credit_measures": [],
+      "funded_without_numeric_credit": [],
+      "required_target_gates": [
+        "G00",
+        "G02",
+        "G03",
+        "GCIBLE"
+      ],
+      "owner": "Distribution",
+      "acceptance_record": "ACC-R09",
+      "authority_proposed": "Conseil ; procédure de décision urgente et suppléance àformaliser",
+      "acceptance_signed": false,
+      "kri_ids": [
+        "K07",
+        "K09"
+      ],
+      "risk_appendix": "A13",
+      "source_register": "data/risk_register.json"
+    },
+    {
+      "risk_id": "R10",
+      "source_slides": [
+        6
+      ],
+      "evidence_ids": [
+        "P07"
+      ],
+      "incident_ids": [],
+      "scenario": "Indemnisation d’un faux sinistre à partir d’images manipulées",
+      "inherent": "V4/I3/S12 Élevé",
+      "current": "V4/I3/S12 Élevé",
+      "priority": 12,
+      "funded_treatments": [],
+      "unfunded_candidates": [
+        "M06"
+      ],
+      "budget_kmad_not_additive_across_risks": 0,
+      "roadmap": [],
+      "target": "V4/I3/S12 Élevé",
+      "target_credit_measures": [],
+      "funded_without_numeric_credit": [],
+      "required_target_gates": [
+        "G00",
+        "G02",
+        "G03",
+        "GCIBLE"
+      ],
+      "owner": "Antifraude ; Sinistres responsable du paiement",
+      "acceptance_record": "ACC-R10",
+      "authority_proposed": "DG/directoire sous délégation écrite duConseil ; àdéfaut saisir leConseil",
+      "acceptance_signed": false,
+      "kri_ids": [
+        "K03"
+      ],
+      "risk_appendix": "A14",
+      "source_register": "data/risk_register.json"
+    },
+    {
+      "risk_id": "R11",
+      "source_slides": [
+        6,
+        7
+      ],
+      "evidence_ids": [
+        "P09",
+        "P11",
+        "P13",
+        "P14",
+        "P15"
+      ],
+      "incident_ids": [],
+      "scenario": "Panne du fournisseur cloud ou d’une dépendance d’accès",
+      "inherent": "V3/I4/S12 Élevé",
+      "current": "V3/I4/S12 Élevé",
+      "priority": 10,
+      "funded_treatments": [
+        "M09",
+        "M12"
+      ],
+      "unfunded_candidates": [
+        "M01",
+        "M10"
+      ],
+      "budget_kmad_not_additive_across_risks": 700,
+      "roadmap": [
+        {
+          "measure": "M09",
+          "months": [
+            3,
+            8
+          ],
+          "dependencies": [
+            "G00",
+            "M02-04",
+            "M04-03",
+            "M12-01"
+          ]
+        },
+        {
+          "measure": "M12",
+          "months": [
+            1,
+            4
+          ],
+          "dependencies": [
+            "G00"
+          ]
+        }
+      ],
+      "target": "V3/I4/S12 Élevé",
+      "target_credit_measures": [
+        "M09",
+        "M12"
+      ],
+      "funded_without_numeric_credit": [],
+      "required_target_gates": [
+        "G00",
+        "G02",
+        "G03",
+        "GCIBLE"
+      ],
+      "owner": "Sinistres ; Distribution associée et coordination DG",
+      "acceptance_record": "ACC-R11",
+      "authority_proposed": "Conseil ; procédure de décision urgente et suppléance àformaliser",
+      "acceptance_signed": false,
+      "kri_ids": [
+        "K05",
+        "K06",
+        "K07",
+        "K09",
+        "K10"
+      ],
+      "risk_appendix": "A15",
+      "source_register": "data/risk_register.json"
+    },
+    {
+      "risk_id": "R12",
+      "source_slides": [
+        5,
+        6,
+        7
+      ],
+      "evidence_ids": [
+        "P02",
+        "P09",
+        "P11",
+        "P12",
+        "P13",
+        "P14",
+        "P15"
+      ],
+      "incident_ids": [],
+      "scenario": "Compromission des copies et de l’identité de reprise",
+      "inherent": "V3/I5/S15 Critique",
+      "current": "V3/I5/S15 Critique",
+      "priority": 3,
+      "funded_treatments": [
+        "M02",
+        "M04",
+        "M07",
+        "M09",
+        "M12"
+      ],
+      "unfunded_candidates": [
+        "M01",
+        "M10"
+      ],
+      "budget_kmad_not_additive_across_risks": 1660,
+      "roadmap": [
+        {
+          "measure": "M02",
+          "months": [
+            1,
+            5
+          ],
+          "dependencies": [
+            "G00",
+            "M12-02"
+          ]
+        },
+        {
+          "measure": "M04",
+          "months": [
+            1,
+            6
+          ],
+          "dependencies": [
+            "G00"
+          ]
+        },
+        {
+          "measure": "M07",
+          "months": [
+            2,
+            6
+          ],
+          "dependencies": [
+            "G00",
+            "M02-04",
+            "M12-01"
+          ]
+        },
+        {
+          "measure": "M09",
+          "months": [
+            3,
+            8
+          ],
+          "dependencies": [
+            "G00",
+            "M02-04",
+            "M04-03",
+            "M12-01"
+          ]
+        },
+        {
+          "measure": "M12",
+          "months": [
+            1,
+            4
+          ],
+          "dependencies": [
+            "G00"
+          ]
+        }
+      ],
+      "target": "V2/I5/S10 Critique",
+      "target_credit_measures": [
+        "M02",
+        "M07",
+        "M09"
+      ],
+      "funded_without_numeric_credit": [
+        "M04",
+        "M12"
+      ],
+      "required_target_gates": [
+        "G00",
+        "G02",
+        "G03",
+        "GCIBLE"
+      ],
+      "owner": "Sinistres ; coordination DG des services partagés",
+      "acceptance_record": "ACC-R12",
+      "authority_proposed": "Conseil ; procédure de décision urgente et suppléance àformaliser",
+      "acceptance_signed": false,
+      "kri_ids": [
+        "K01",
+        "K02",
+        "K05",
+        "K06",
+        "K07"
+      ],
+      "risk_appendix": "A16",
+      "source_register": "data/risk_register.json"
+    }
+  ]
+}

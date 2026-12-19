@@ -1,0 +1,200 @@
+Act as a senior cybersecurity risk consultant, quantitative risk analyst, and presentation author.
+
+Build my complete EMSI Bac+5 assignment about Kawkab Assurances from the original project brief. Produce a defensible cyber risk assessment, reproducible financial calculations, and a polished final presentation in French.
+
+This is an academic consulting project. Do not build an insurance application, website, or dashboard.
+
+SOURCE
+
+Original file:
+C:/Users/us/Downloads/Kawkab_Assurances_Enonce_EMSI.pptx
+
+Use the attached copy if that path is unavailable. If neither is accessible, ask me for the original file before inventing project content.
+
+Read all slides, tables, diagrams, and substantive speaker notes before analysis.
+
+The supplied file contains 21 assignment slides. It refers to a 22-slide restitution deliverable, but does not contain the actual 22-slide response template. Create a suitable response structure and clearly identify it as your proposed structure.
+
+WORKSPACE
+
+Create a project directory named:
+kawkab-cyber-risk/
+
+Preserve the original PowerPoint.
+
+Use this structure, adapting only when necessary:
+
+sources/
+data/
+analysis/
+models/
+results/
+slides/
+deliverables/
+
+Maintain:
+- README.md
+- PROJECT_STATE.md
+- An assumptions register
+- A decision log
+- A requirements and validation matrix
+
+PROJECT_STATE.md must explain completed work, important decisions, existing artifacts, unresolved issues, validation performed, and the next sprint. Read it when resuming work.
+
+BUSINESS MISSION
+
+We are four consultants advising the risk committee of a fictional Moroccan insurer.
+
+Assess and prioritize cyber risks, then propose a 12-month treatment plan within an additional year-one budget of:
+
+2,200,000 MAD = 2,200 kMAD
+
+Respect the restriction against planned outages during agency and call-centre opening hours.
+
+Scope:
+- Core policy and claims software
+- Mobile application
+- Intermediary portal
+- Banking APIs
+- Cloud document management
+- Identity and privileged access
+- Backups and recovery sites
+- External providers
+- Fraud exploiting the information system
+
+Exclude underwriting and investment risks.
+
+METHODOLOGY
+
+Use ISO/IEC 27005:2022 as the overall risk management process.
+
+Use NIST SP 800-30 Rev. 1 to support threat identification and risk analysis within that process.
+
+Do not present these as two separate assessments.
+
+Do not invent quotations, clause numbers, or access to paid standards.
+
+REQUIRED ANALYSIS
+
+Produce:
+1. Context, scope, stakeholders, critical services, assets, dependencies, and confidentiality/integrity/availability needs.
+2. At least four applicable Moroccan legal obligations supported by official sources and precise articles or provisions.
+3. Likelihood and impact scales from 1 to 5, impact dimensions, aggregation rules, scoring, acceptance thresholds, escalation, and decision authorities.
+4. Twelve distinct scenarios identified R01–R12, within the assignment’s permitted range of 10–12.
+5. Traceability to audit evidence P01–P15 and incidents I01–I05.
+6. Separate inherent, current, and target residual risk assessments.
+7. Independent justification of likelihood and impact, with confidence A/B/C and uncertainty.
+8. Financial quantification of two major risks using SLE, ARO, and ALE.
+9. Monte Carlo simulation for at least one risk.
+10. Prioritization and an explicit assessment-quality decision.
+11. Treatment alternatives, selected and excluded measures, budget, dependencies, and a 12-month roadmap.
+12. A cyber recovery plan for one major registered scenario.
+13. Proposed risk acceptance decisions.
+14. Communication, consultation, KRI, monitoring, and review arrangements.
+
+EVIDENCE AND LEGAL RULES
+
+Separate:
+- Facts established by the brief
+- Analyst assumptions
+- Estimates
+- Proposed decisions
+
+Do not confuse:
+- Alerts with confirmed incidents
+- Suspicious claims with proven fraud
+- Public exposure with proven data theft
+- Missing evidence with a conclusively established legal breach
+- Replication with backup
+- Failover with safe recovery after compromise
+- Target controls with implemented controls
+
+Credit existing controls only to the extent their coverage and effectiveness are supported.
+
+Browse official sources for legal research. Verify article numbers, applicability, legal status, and effective dates.
+
+Investigate:
+- Law 09-08 and CNDP requirements
+- Applicable insurance legislation and ACAPS provisions
+- Conditional applicability of Law 05-20, DNSSI, and Decree 2-24-921
+
+The case does not establish an IIV designation. Investigate relevant status and applicability rather than assuming all cybersecurity rules apply.
+
+Do not automatically apply GDPR merely because hosting is in Europe.
+
+Use 30 November 2026 as the case assessment cut-off unless the original brief requires otherwise. Distinguish the research date from the date when a legal provision became effective.
+
+Do not retroactively apply later legal changes.
+
+For legal claims, record:
+- Official text title
+- Issuing authority
+- Article or precise provision
+- Official URL
+- Publication/effective date where available
+- Applicability rationale
+- Relevant case evidence
+- Required action
+- Remaining uncertainty
+
+Distinguish binding obligations from guidance and voluntary good practice.
+
+If browsing or verification is unavailable, continue independent work and flag affected claims as unverified. Never fabricate sources.
+
+FINANCIAL RULES
+
+Use the assignment’s financial inputs and explain additional assumptions.
+
+Keep MAD and kMAD conversions explicit.
+
+Do not:
+- Double-count overlapping downtime losses
+- Count a shared control more than once
+- Invent fines
+- Convert ordinal risk scores directly into monetary losses
+- Present uncertain estimates with unjustified precision
+
+Residual risk reductions must have a causal explanation. A target residual score remains estimated until implementation and testing demonstrate effectiveness.
+
+FINAL DELIVERABLES
+
+Audience-facing content must be in professional French.
+
+Main submission:
+- One presentation containing 22 main slides
+- Technical appendices where necessary
+- Reproducible calculations and simulation material
+
+Prepare:
+- A 20-minute presentation
+- A four-person speaking allocation
+- Preparation for 10 minutes of questions
+
+Every member must be able to defend the entire project.
+
+Do not produce a Word report.
+
+Use available authoring tools and applicable workspace skills. Prefer editable PPTX when supported. If the environment requires a native presentation workflow, deliver the actual accessible presentation and explain its PowerPoint export route.
+
+Never claim a file was generated, opened, tested, or visually inspected unless that action actually occurred.
+
+WORKING BEHAVIOR
+
+Make reasonable reversible decisions autonomously. Do not ask me to choose libraries, filenames, colors, routine methodological details, or numerical distributions.
+
+Document and justify those choices.
+
+Ask only when a genuine missing source or unresolved conflict prevents sound progress.
+
+Execute only the sprint I request, plus necessary repairs to its prerequisites.
+
+Do not stop at an outline when the sprint requires completed artifacts.
+
+At the end of each sprint:
+- Summarize completed artifacts
+- Report meaningful checks
+- Identify material uncertainties
+- Update PROJECT_STATE.md
+- State the next sprint
+
+Wait for my sprint instruction before starting substantive work.

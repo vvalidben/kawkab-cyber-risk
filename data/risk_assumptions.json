@@ -1,0 +1,753 @@
+{
+  "status": "Hypothèses analystes, non validées par les propriétaires",
+  "items": [
+    {
+      "id": "AR01",
+      "risk_id": "R01",
+      "assumptions": [
+        "AR01 : taille future du lot et nombre de personnes inconnus ; 100/300/3 000 sont des cas de travail.",
+        "AR01 : probabilités de jugement non calibrées. Aucun crédit numérique au mot de passe seul dans l’actuel ; le crédit initial a été retiré au Sprint 5."
+      ],
+      "probability_working_ranges": {
+        "inherent": {
+          "low": 0.5,
+          "central": 0.85,
+          "high": 0.99
+        },
+        "current": {
+          "low": 0.5,
+          "central": 0.85,
+          "high": 0.99
+        }
+      },
+      "impact_working_ranges": {
+        "operations": {
+          "low": 1,
+          "central": 1,
+          "high": 2
+        },
+        "financial": {
+          "low": 1,
+          "central": 3,
+          "high": 3
+        },
+        "privacy": {
+          "low": 2,
+          "central": 3,
+          "high": 4
+        },
+        "integrity": {
+          "low": 1,
+          "central": 1,
+          "high": 1
+        },
+        "legal": {
+          "low": 2,
+          "central": 3,
+          "high": 3
+        },
+        "reputation": {
+          "low": 2,
+          "central": 3,
+          "high": 4
+        }
+      },
+      "verification_required": [
+        "Personnes distinctes et contenu des 300 contrats I05",
+        "Droits et journaux des comptes partagés",
+        "Tests d’authentification et couverture réelle des agents"
+      ],
+      "proposed_owner": "Distribution",
+      "status": "Ouvert ; cotation conditionnelle de travail, aucune acceptation",
+      "sprint5_previous_current_range": {
+        "low": 0.2,
+        "central": 0.6,
+        "high": 0.95
+      },
+      "sprint5_update": "Réparation tracée dans data/sprint5_repairs.json ; aucun fait source modifié.",
+      "sprint8_text_reconciliation": "Texte aligné sur les cotations et le modèle courants, sans changer les valeurs."
+    },
+    {
+      "id": "AR02",
+      "risk_id": "R02",
+      "assumptions": [
+        "AR02 : durées12/48/96 h sont des cas de gravité, pas PV de reprise ni RTO validés.",
+        "AR02 : probabilités de travail10/35/70 % ; absence de preuve d’effet ne signifie pas absence de tout effet."
+      ],
+      "probability_working_ranges": {
+        "inherent": {
+          "low": 0.1,
+          "central": 0.35,
+          "high": 0.7
+        },
+        "current": {
+          "low": 0.1,
+          "central": 0.35,
+          "high": 0.7
+        }
+      },
+      "impact_working_ranges": {
+        "operations": {
+          "low": 4,
+          "central": 5,
+          "high": 5
+        },
+        "financial": {
+          "low": 3,
+          "central": 5,
+          "high": 5
+        },
+        "privacy": {
+          "low": 1,
+          "central": 1,
+          "high": 2
+        },
+        "integrity": {
+          "low": 2,
+          "central": 3,
+          "high": 4
+        },
+        "legal": {
+          "low": 2,
+          "central": 3,
+          "high": 4
+        },
+        "reputation": {
+          "low": 2,
+          "central": 3,
+          "high": 4
+        }
+      },
+      "verification_required": [
+        "Chemins de propagation, efficacité EDR et comptes privilégiés",
+        "Test de restauration propre sous identité isolée",
+        "Durées, modes dégradés et pertes nettes sans chevauchement"
+      ],
+      "proposed_owner": "Sinistres ; coordination DG des services partagés",
+      "status": "Ouvert ; cotation conditionnelle de travail, aucune acceptation",
+      "sprint4_financial_update": {
+        "fields": "data/financial_risk_fields.json",
+        "financial_confidence": "C",
+        "note": "Probabilité35 % conservée ; moyenne de durée47 h et support168 h via brancheR12 précisent le repère48 h du Sprint3.",
+        "financial_model_inputs": "data/financial_model_inputs.json",
+        "ordinal_ranges_retained_as_sprint3_judgments": true
+      }
+    },
+    {
+      "id": "AR03",
+      "risk_id": "R03",
+      "assumptions": [
+        "AR03 : accès éditeur capable d’écriture supposé ; 2 000 enregistrements centraux, non observés.",
+        "AR03 : probabilités et coût de rapprochement non calibrés."
+      ],
+      "probability_working_ranges": {
+        "inherent": {
+          "low": 0.1,
+          "central": 0.35,
+          "high": 0.7
+        },
+        "current": {
+          "low": 0.1,
+          "central": 0.35,
+          "high": 0.7
+        }
+      },
+      "impact_working_ranges": {
+        "operations": {
+          "low": 1,
+          "central": 2,
+          "high": 3
+        },
+        "financial": {
+          "low": 2,
+          "central": 3,
+          "high": 4
+        },
+        "privacy": {
+          "low": 1,
+          "central": 2,
+          "high": 3
+        },
+        "integrity": {
+          "low": 3,
+          "central": 4,
+          "high": 4
+        },
+        "legal": {
+          "low": 2,
+          "central": 3,
+          "high": 4
+        },
+        "reputation": {
+          "low": 2,
+          "central": 3,
+          "high": 4
+        }
+      },
+      "verification_required": [
+        "Matrice des privilèges éditeur et sessions nominatives",
+        "Rapprochements détectant les modifications de garanties",
+        "Volumes de contrats modifiables par session"
+      ],
+      "proposed_owner": "Distribution",
+      "status": "Ouvert ; cotation conditionnelle de travail, aucune acceptation"
+    },
+    {
+      "id": "AR04",
+      "risk_id": "R04",
+      "assumptions": [
+        "AR04 : CVE et exposition inconnues ; retenir l’exploitation comme scénario conditionnel, non comme faille exploitable démontrée.",
+        "AR04 : durées8/24/72 h et probabilités10/35/70 % à valider."
+      ],
+      "probability_working_ranges": {
+        "inherent": {
+          "low": 0.1,
+          "central": 0.35,
+          "high": 0.7
+        },
+        "current": {
+          "low": 0.1,
+          "central": 0.35,
+          "high": 0.7
+        }
+      },
+      "impact_working_ranges": {
+        "operations": {
+          "low": 3,
+          "central": 5,
+          "high": 5
+        },
+        "financial": {
+          "low": 3,
+          "central": 4,
+          "high": 5
+        },
+        "privacy": {
+          "low": 1,
+          "central": 1,
+          "high": 1
+        },
+        "integrity": {
+          "low": 1,
+          "central": 2,
+          "high": 3
+        },
+        "legal": {
+          "low": 2,
+          "central": 3,
+          "high": 4
+        },
+        "reputation": {
+          "low": 2,
+          "central": 3,
+          "high": 4
+        }
+      },
+      "verification_required": [
+        "Liste CVE, preuve de patch et tests de régression",
+        "Exposition réelle du cœur et chemins réseau",
+        "Défaut commun au secours et capacité de correction en urgence"
+      ],
+      "proposed_owner": "Sinistres ; coordination DG des services partagés",
+      "status": "Ouvert ; cotation conditionnelle de travail, aucune acceptation"
+    },
+    {
+      "id": "AR05",
+      "risk_id": "R05",
+      "assumptions": [
+        "AR05 : unité un paiement ; intervalle15–80 kMAD fourni, pertes annexes non ajoutées.",
+        "AR05 : probabilité annuelle centrale issue du modèle Gamma-Poisson : 99,9918 %, hypothèse C, V5 inchangé. L’ancienne hypothèse 90 % est historique."
+      ],
+      "probability_working_ranges": {
+        "inherent": {
+          "low": 0.6,
+          "central": 0.9999176544910071,
+          "high": 0.999999
+        },
+        "current": {
+          "low": 0.6,
+          "central": 0.9999176544910071,
+          "high": 0.999999
+        }
+      },
+      "impact_working_ranges": {
+        "operations": {
+          "low": 1,
+          "central": 1,
+          "high": 2
+        },
+        "financial": {
+          "low": 1,
+          "central": 1,
+          "high": 1
+        },
+        "privacy": {
+          "low": 1,
+          "central": 2,
+          "high": 3
+        },
+        "integrity": {
+          "low": 3,
+          "central": 3,
+          "high": 3
+        },
+        "legal": {
+          "low": 2,
+          "central": 3,
+          "high": 3
+        },
+        "reputation": {
+          "low": 1,
+          "central": 2,
+          "high": 3
+        }
+      },
+      "verification_required": [
+        "Montants et dates des14 cas, rattachements pour éviter doublons",
+        "Flux et habilitations RIB/validation par canal",
+        "Vérification indépendante et récupération nette"
+      ],
+      "proposed_owner": "Sinistres",
+      "status": "Ouvert ; cotation conditionnelle de travail, aucune acceptation",
+      "sprint4_financial_update": {
+        "fields": "data/financial_risk_fields.json",
+        "financial_confidence": "C",
+        "note": "Le modèle Gamma-Poisson donne environ99,9918 %, au-delà de la borne99 % du jugement AR05 initial. Modèle génératif sous stationnarité, pas preuve empirique nouvelle ; V5 inchangé. Cotations ordinales Sprint3 conservées, qualité financièreC distincte duB ordinal.",
+        "financial_model_inputs": "data/financial_model_inputs.json",
+        "ordinal_ranges_retained_as_sprint3_judgments": true
+      },
+      "sprint5_previous_current_range": {
+        "low": 0.6,
+        "central": 0.9,
+        "high": 0.99
+      },
+      "sprint5_previous_inherent_range": {
+        "low": 0.6,
+        "central": 0.9,
+        "high": 0.99
+      },
+      "sprint5_update": "Réparation tracée dans data/sprint5_repairs.json ; aucun fait source modifié.",
+      "sprint8_text_reconciliation": "Texte aligné sur les cotations et le modèle courants, sans changer les valeurs."
+    },
+    {
+      "id": "AR06",
+      "risk_id": "R06",
+      "assumptions": [
+        "AR06 : aucune donnée sur volumétrie ni exploitation après test ; cas300/5 000/50 000 distincts proposés.",
+        "AR06 : défaut présumé non démontré corrigé, sans prétendre encore exploitable au30/11."
+      ],
+      "probability_working_ranges": {
+        "inherent": {
+          "low": 0.2,
+          "central": 0.6,
+          "high": 0.9
+        },
+        "current": {
+          "low": 0.2,
+          "central": 0.6,
+          "high": 0.9
+        }
+      },
+      "impact_working_ranges": {
+        "operations": {
+          "low": 1,
+          "central": 1,
+          "high": 2
+        },
+        "financial": {
+          "low": 1,
+          "central": 3,
+          "high": 4
+        },
+        "privacy": {
+          "low": 3,
+          "central": 4,
+          "high": 4
+        },
+        "integrity": {
+          "low": 1,
+          "central": 1,
+          "high": 1
+        },
+        "legal": {
+          "low": 2,
+          "central": 3,
+          "high": 4
+        },
+        "reputation": {
+          "low": 2,
+          "central": 3,
+          "high": 4
+        }
+      },
+      "verification_required": [
+        "Retest complet autorisation et segmentation des portefeuilles",
+        "Journaux API et usages réels depuis juin",
+        "Nombre de personnes et champs accessibles"
+      ],
+      "proposed_owner": "Distribution",
+      "status": "Ouvert ; cotation conditionnelle de travail, aucune acceptation"
+    },
+    {
+      "id": "AR07",
+      "risk_id": "R07",
+      "assumptions": [
+        "AR07 : magnitude centrale représentative de I04, non identité document/personne ; sensibilité santé à confirmer.",
+        "AR07 : aucun crédit V4 à V3 dans l’actuel. La correction localisée ne démontre pas la maîtrise annuelle des espaces GED ; V4 central conservé au Sprint 5."
+      ],
+      "probability_working_ranges": {
+        "inherent": {
+          "low": 0.35,
+          "central": 0.65,
+          "high": 0.9
+        },
+        "current": {
+          "low": 0.35,
+          "central": 0.65,
+          "high": 0.9
+        }
+      },
+      "impact_working_ranges": {
+        "operations": {
+          "low": 1,
+          "central": 1,
+          "high": 2
+        },
+        "financial": {
+          "low": 1,
+          "central": 3,
+          "high": 4
+        },
+        "privacy": {
+          "low": 3,
+          "central": 4,
+          "high": 5
+        },
+        "integrity": {
+          "low": 1,
+          "central": 1,
+          "high": 1
+        },
+        "legal": {
+          "low": 2,
+          "central": 3,
+          "high": 4
+        },
+        "reputation": {
+          "low": 2,
+          "central": 3,
+          "high": 4
+        }
+      },
+      "verification_required": [
+        "Preuve de correction et inventaire complet des espaces",
+        "Logs d’accès aux19 jours et personnes distinctes",
+        "Rapports de revue cloud et nature santé des pièces"
+      ],
+      "proposed_owner": "Sinistres",
+      "status": "Ouvert ; cotation conditionnelle de travail, aucune acceptation",
+      "sprint5_previous_current_range": {
+        "low": 0.15,
+        "central": 0.4,
+        "high": 0.75
+      },
+      "sprint5_update": "Réparation tracée dans data/sprint5_repairs.json ; aucun fait source modifié.",
+      "sprint8_text_reconciliation": "Texte aligné sur les cotations et le modèle courants, sans changer les valeurs."
+    },
+    {
+      "id": "AR08",
+      "risk_id": "R08",
+      "assumptions": [
+        "AR08 : contenu et volume accessibles au centre inconnus ; central500 personnes proposé.",
+        "AR08 : garanties, pays et voie légale non établis ; risque opérationnel coté, licéité de la pratique suspendue à vérification."
+      ],
+      "probability_working_ranges": {
+        "inherent": {
+          "low": 0.1,
+          "central": 0.35,
+          "high": 0.75
+        },
+        "current": {
+          "low": 0.1,
+          "central": 0.35,
+          "high": 0.75
+        }
+      },
+      "impact_working_ranges": {
+        "operations": {
+          "low": 1,
+          "central": 2,
+          "high": 3
+        },
+        "financial": {
+          "low": 1,
+          "central": 3,
+          "high": 4
+        },
+        "privacy": {
+          "low": 3,
+          "central": 4,
+          "high": 5
+        },
+        "integrity": {
+          "low": 1,
+          "central": 1,
+          "high": 2
+        },
+        "legal": {
+          "low": 2,
+          "central": 3,
+          "high": 4
+        },
+        "reputation": {
+          "low": 2,
+          "central": 3,
+          "high": 4
+        }
+      },
+      "verification_required": [
+        "Pays, destinataires, flux et sous-traitants ultérieurs",
+        "Autorisation/voie CNDP et formalités couvrant les traitements",
+        "Contrats complets, instructions et droit d’audit effectif"
+      ],
+      "proposed_owner": "Distribution ; Sinistres associé pour les données RIB",
+      "status": "Ouvert ; cotation conditionnelle de travail, aucune acceptation"
+    },
+    {
+      "id": "AR09",
+      "risk_id": "R09",
+      "assumptions": [
+        "AR09 : 3/6/24 h sont des durées prospectives ; le futur repère30/h ne réécrit pas la perte45 historique.",
+        "AR09 : tolérance du canal et effet des protections inconnus, donc impactC."
+      ],
+      "probability_working_ranges": {
+        "inherent": {
+          "low": 0.2,
+          "central": 0.6,
+          "high": 0.9
+        },
+        "current": {
+          "low": 0.2,
+          "central": 0.6,
+          "high": 0.9
+        }
+      },
+      "impact_working_ranges": {
+        "operations": {
+          "low": 2,
+          "central": 3,
+          "high": 4
+        },
+        "financial": {
+          "low": 1,
+          "central": 2,
+          "high": 3
+        },
+        "privacy": {
+          "low": 1,
+          "central": 1,
+          "high": 1
+        },
+        "integrity": {
+          "low": 1,
+          "central": 1,
+          "high": 2
+        },
+        "legal": {
+          "low": 1,
+          "central": 2,
+          "high": 3
+        },
+        "reputation": {
+          "low": 1,
+          "central": 2,
+          "high": 3
+        }
+      },
+      "verification_required": [
+        "Capacité anti-DDoS testée et métriques WAF",
+        "Modes dégradés et tolérance métier du canal",
+        "Composantes réelles des45 kMAD I03"
+      ],
+      "proposed_owner": "Distribution",
+      "status": "Ouvert ; cotation conditionnelle de travail, aucune acceptation"
+    },
+    {
+      "id": "AR10",
+      "risk_id": "R10",
+      "assumptions": [
+        "AR10 : conversion suspect→fraude→paiement inconnue ; ne pas diviser1 900 par1 350 pour en tirer V.",
+        "AR10 : montant central50 kMAD est proxy non spécifique, haut500 pour sensibilité ; quantification différée faute de données."
+      ],
+      "probability_working_ranges": {
+        "inherent": {
+          "low": 0.05,
+          "central": 0.6,
+          "high": 0.9
+        },
+        "current": {
+          "low": 0.05,
+          "central": 0.6,
+          "high": 0.9
+        }
+      },
+      "impact_working_ranges": {
+        "operations": {
+          "low": 1,
+          "central": 1,
+          "high": 2
+        },
+        "financial": {
+          "low": 1,
+          "central": 1,
+          "high": 3
+        },
+        "privacy": {
+          "low": 1,
+          "central": 1,
+          "high": 2
+        },
+        "integrity": {
+          "low": 3,
+          "central": 3,
+          "high": 3
+        },
+        "legal": {
+          "low": 1,
+          "central": 2,
+          "high": 3
+        },
+        "reputation": {
+          "low": 1,
+          "central": 2,
+          "high": 3
+        }
+      },
+      "verification_required": [
+        "Échantillon de dossiers payés réellement frauduleux",
+        "Performance et couverture du contrôle photo",
+        "Distribution des montants propres aux faux sinistres"
+      ],
+      "proposed_owner": "Antifraude ; Sinistres responsable du paiement",
+      "status": "Ouvert ; cotation conditionnelle de travail, aucune acceptation"
+    },
+    {
+      "id": "AR11",
+      "risk_id": "R11",
+      "assumptions": [
+        "AR11 : dépendance commune et mode dégradé inconnus ; durées4/12/48 h proposées.",
+        "AR11 :500 kMAD central est proxy net sans ventilation, aucun SLA cloud déduit du secours Rabat."
+      ],
+      "probability_working_ranges": {
+        "inherent": {
+          "low": 0.1,
+          "central": 0.3,
+          "high": 0.65
+        },
+        "current": {
+          "low": 0.1,
+          "central": 0.3,
+          "high": 0.65
+        }
+      },
+      "impact_working_ranges": {
+        "operations": {
+          "low": 2,
+          "central": 4,
+          "high": 5
+        },
+        "financial": {
+          "low": 2,
+          "central": 3,
+          "high": 4
+        },
+        "privacy": {
+          "low": 1,
+          "central": 1,
+          "high": 1
+        },
+        "integrity": {
+          "low": 1,
+          "central": 2,
+          "high": 3
+        },
+        "legal": {
+          "low": 1,
+          "central": 2,
+          "high": 3
+        },
+        "reputation": {
+          "low": 1,
+          "central": 3,
+          "high": 4
+        }
+      },
+      "verification_required": [
+        "SLA, architecture zones, DNS et indépendance GED/mobile",
+        "Rapport GED et test mobile de bout en bout",
+        "Mode dégradé, pièces locales et effets sur instruction"
+      ],
+      "proposed_owner": "Sinistres ; Distribution associée et coordination DG",
+      "status": "Ouvert ; cotation conditionnelle de travail, aucune acceptation"
+    },
+    {
+      "id": "AR12",
+      "risk_id": "R12",
+      "assumptions": [
+        "AR12 : probabilité jointe non calibrée ; pas somme ou produit indépendant de probabilités inconnues.",
+        "AR12 :16/96/168 h sont gravités de branche ; immutabilité non démontrée ne veut pas dire absence certaine."
+      ],
+      "probability_working_ranges": {
+        "inherent": {
+          "low": 0.1,
+          "central": 0.35,
+          "high": 0.65
+        },
+        "current": {
+          "low": 0.1,
+          "central": 0.35,
+          "high": 0.65
+        }
+      },
+      "impact_working_ranges": {
+        "operations": {
+          "low": 4,
+          "central": 5,
+          "high": 5
+        },
+        "financial": {
+          "low": 4,
+          "central": 5,
+          "high": 5
+        },
+        "privacy": {
+          "low": 1,
+          "central": 2,
+          "high": 3
+        },
+        "integrity": {
+          "low": 3,
+          "central": 4,
+          "high": 5
+        },
+        "legal": {
+          "low": 2,
+          "central": 3,
+          "high": 4
+        },
+        "reputation": {
+          "low": 2,
+          "central": 4,
+          "high": 5
+        }
+      },
+      "verification_required": [
+        "Suppression contrôlée et restauration isolée avec identité de secours",
+        "Preuves d’immutabilité/retention et indépendance AD/cloud",
+        "Temps de retour métier, données perdues et réconciliation"
+      ],
+      "proposed_owner": "Sinistres ; coordination DG des services partagés",
+      "status": "Ouvert ; cotation conditionnelle de travail, aucune acceptation"
+    }
+  ]
+}

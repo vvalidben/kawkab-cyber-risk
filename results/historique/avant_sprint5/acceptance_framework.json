@@ -1,0 +1,23 @@
+{
+  "version": "1.0",
+  "status": "Délégations et délais proposés H23, à adopter ; aucune acceptation effective",
+  "policy_approver": "Conseil d’administration ou de surveillance, organe exact à confirmer",
+  "risk_committee_role": "Examen/recommandation ; décision uniquement sur délégation écrite",
+  "consultants_can_accept": false,
+  "reference_date_symbol": "D = date réelle de la décision signée",
+  "duration_and_review_unit": "jours calendaires, sauf escalades explicitement ouvrées",
+  "initial_framework_review_proposed": "2027-01-31",
+  "bands": [
+    {"band": "Faible", "authority": "Propriétaire métier sous délégation écrite", "max_days": 365, "review_days": 180, "conditions": "A/B, avis risques/RSSI/conformité, pas d’écart impératif ni d’incertitude matérielle non bornée"},
+    {"band": "Modéré", "authority": "DG/directoire et propriétaire métier", "max_days": 180, "review_days": 90, "conditions": "Avis risques/RSSI/conformité, justification et surveillance financée"},
+    {"band": "Élevé", "authority": "DG/directoire pour maintien temporaire sous délégation Conseil", "max_days": 90, "review_days": 30, "conditions": "Plan de réduction et compensations ; saisine DG sous deux jours ouvrés, comité/Conseil sous dix jours ouvrés"},
+    {"band": "Critique", "authority": "Conseil, exception temporaire licite seulement", "max_days": 30, "review_days": 7, "conditions": "Pas d’acceptation ordinaire ; DG/RSSI immédiat, Conseil sous 24 h ; surveillance quotidienne"}
+  ],
+  "legal_override": "Obligation impérative non satisfaite : non acceptable en l’état, aucune dérogation interne qui rendrait licite une interdiction",
+  "confidence_c_override": "Pas d’acceptation ordinaire ; clarification/bornes défendables et circuit au moins DG",
+  "expiry_rule": "Plus proche du plafond, échéance de traitement, autorisation/preuve pertinente et revue déclenchée",
+  "target_acceptance": "Intention conditionnelle jusqu’à mise en œuvre, tests et recotation ; ne réduit pas le risque actuel",
+  "automatic_renewal_allowed": false,
+  "effective_decisions": [],
+  "detailed_framework": "analysis/cadre_acceptation.md"
+}

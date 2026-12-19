@@ -1,0 +1,2 @@
+# Preserve exact bytes for reproducible results and submission hashes.
+* -text

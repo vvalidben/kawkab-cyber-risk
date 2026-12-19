@@ -1,0 +1,62 @@
+{
+  "mad_per_kmad": 1000,
+  "budget_year_one_kmad": 2200,
+  "budget_source_slide": 2,
+  "inputs": [
+    {
+      "id": "F01",
+      "source_slide": 9,
+      "item_verbatim": "Indisponibilité appli / portail",
+      "value_verbatim": "30 kMAD / heure",
+      "caution_verbatim": "Coût net estimé ; exclut les déclarations simplement différées.",
+      "low": 30,
+      "high": 30,
+      "unit": "kMAD/heure",
+      "nature": "Estimation indicative fournie par l’énoncé, pas perte observée"
+    },
+    {
+      "id": "F02",
+      "source_slide": 9,
+      "item_verbatim": "Interruption du progiciel central",
+      "value_verbatim": "120 kMAD / heure",
+      "caution_verbatim": "Coûts métiers et IT ; éviter le double comptage avec l’appli et le portail.",
+      "low": 120,
+      "high": 120,
+      "unit": "kMAD/heure",
+      "nature": "Estimation indicative fournie par l’énoncé, pas perte observée"
+    },
+    {
+      "id": "F03",
+      "source_slide": 9,
+      "item_verbatim": "Réponse à incident majeur",
+      "value_verbatim": "300 à 800 kMAD / événement",
+      "caution_verbatim": "Investigation, assistance, remédiation initiale.",
+      "low": 300,
+      "high": 800,
+      "unit": "kMAD/événement",
+      "nature": "Estimation indicative fournie par l’énoncé, pas perte observée"
+    },
+    {
+      "id": "F04",
+      "source_slide": 9,
+      "item_verbatim": "Fraude au règlement de sinistre",
+      "value_verbatim": "15 à 80 kMAD / cas",
+      "caution_verbatim": "Perte nette par cas ; historique I02 comme point de calibration.",
+      "low": 15,
+      "high": 80,
+      "unit": "kMAD/cas",
+      "nature": "Estimation indicative fournie par l’énoncé, pas perte observée"
+    },
+    {
+      "id": "F05",
+      "source_slide": 9,
+      "item_verbatim": "Exposition de données",
+      "value_verbatim": "50 à 150 MAD / dossier concerné",
+      "caution_verbatim": "Gestion et information des assurés ; pas de sanction présumée.",
+      "low": 50,
+      "high": 150,
+      "unit": "MAD/dossier concerné",
+      "nature": "Estimation indicative fournie par l’énoncé, pas perte observée"
+    }
+  ]
+}

@@ -1,0 +1,274 @@
+{
+  "date": "2026-12-18",
+  "case_cutoff": "2026-11-30",
+  "assets": [
+    {
+      "path": "sources/Kawkab_Assurances_Enonce_EMSI.pptx",
+      "role": "Énoncé original, copie de travail non modifiée",
+      "bytes": 89927,
+      "sha256": "ca0924bde0508a08057916c014d69e8ccd8f727be1285567ec13569fd379fc3a"
+    },
+    {
+      "path": "sources/instructions_utilisateur.txt",
+      "role": "Master prompt reçu",
+      "bytes": 7410,
+      "sha256": "d7b35180ef25c89c725ac637233a9600bdc8b603f0219a38e797451544dbe5e2"
+    },
+    {
+      "path": "sources/consigne_sprint1.md",
+      "role": "Relevé de la consigne Sprint 1",
+      "bytes": 2240,
+      "sha256": "9f215a519fdf4998d3927d18105bb751c82255eeb93eba2224a86645df201bfa"
+    }
+  ],
+  "source_slides": [
+    {
+      "source_slide": 1,
+      "title": "Kawkab Assurances : évaluer et réduire l’exposition aux risques cyber",
+      "content_accounted_for": "Cadre académique, quatre consultants, ISO/NIST, PRA/fraude/réglementation.",
+      "extracted_to": "analysis/comprehension_projet.md",
+      "notes_substantive_count": 0,
+      "status": "Texte et données inspectés",
+      "visual_review_path": null
+    },
+    {
+      "source_slide": 2,
+      "title": "Le comité des risques vous mandate",
+      "content_accounted_for": "Mandat, périmètre/exclusions, budget 2,2 MMAD et interdiction d’arrêt en ouverture.",
+      "extracted_to": "analysis/comprehension_projet.md",
+      "notes_substantive_count": 0,
+      "status": "Texte et données inspectés",
+      "visual_review_path": null
+    },
+    {
+      "source_slide": 3,
+      "title": "Un assureur multibranche en transformation",
+      "content_accounted_for": "1,1 M assurés ; 300 000 utilisateurs ; 55 % primes auto ; 420 intermédiaires ; 900 salariés ; trois banques ; 1 200 déclarations/jour ; 70 % santé ; deux sites + cloud.",
+      "extracted_to": "analysis/comprehension_projet.md",
+      "notes_substantive_count": 0,
+      "status": "Texte et données inspectés",
+      "visual_review_path": null
+    },
+    {
+      "source_slide": 4,
+      "title": "Architecture fonctionnelle simplifiée",
+      "content_accounted_for": "Neuf blocs ; six flèches ; sept dépendances transversales ; architecture non technique.",
+      "extracted_to": "analysis/architecture_dependances.md",
+      "notes_substantive_count": 0,
+      "status": "Texte et sens du schéma inspectés",
+      "visual_review_path": "sources/lecture_formes/source_04.png"
+    },
+    {
+      "source_slide": 5,
+      "title": "Éléments d’audit : postes, identité et cloud",
+      "content_accounted_for": "P01–P05 : EDR, IAM, droits, GED et correctifs.",
+      "extracted_to": "data/audit_evidence.json",
+      "notes_substantive_count": 0,
+      "status": "Texte et données inspectés",
+      "visual_review_path": null
+    },
+    {
+      "source_slide": 6,
+      "title": "Éléments d’audit : canaux digitaux et tiers",
+      "content_accounted_for": "P06–P10 : API, signaux antifraude, centre d’appels, SOC et formalités.",
+      "extracted_to": "data/audit_evidence.json",
+      "notes_substantive_count": 0,
+      "status": "Texte et données inspectés",
+      "visual_review_path": null
+    },
+    {
+      "source_slide": 7,
+      "title": "Sauvegardes et reprise",
+      "content_accounted_for": "P11–P15 : réplication, sauvegardes, tests, tolérances métier et crise.",
+      "extracted_to": "data/audit_evidence.json",
+      "notes_substantive_count": 0,
+      "status": "Texte et données inspectés",
+      "visual_review_path": null
+    },
+    {
+      "source_slide": 8,
+      "title": "Incidents et signaux sur les 12 derniers mois",
+      "content_accounted_for": "I01–I05 : incidents avérés et signaux distingués ; pertes et populations.",
+      "extracted_to": "data/incidents.json",
+      "notes_substantive_count": 0,
+      "status": "Texte et données inspectés",
+      "visual_review_path": null
+    },
+    {
+      "source_slide": 9,
+      "title": "Chiffrer deux risques cyber majeurs",
+      "content_accounted_for": "Cinq paramètres de coût indicatifs, unités et précautions ; fréquences à justifier.",
+      "extracted_to": "data/financial_inputs.json",
+      "notes_substantive_count": 0,
+      "status": "Texte et données inspectés",
+      "visual_review_path": null
+    },
+    {
+      "source_slide": 10,
+      "title": "Catalogue de mesures envisageables",
+      "content_accounted_for": "Douze mesures en deux colonnes ; coûts CAPEX + OPEX année 1 ; 2 200 kMAD disponibles.",
+      "extracted_to": "data/candidate_measures.json",
+      "notes_substantive_count": 0,
+      "status": "Texte et tableau de coûts inspectés",
+      "visual_review_path": "sources/lecture_formes/source_10.png"
+    },
+    {
+      "source_slide": 11,
+      "title": "Réglementation et référentiels à investiguer",
+      "content_accounted_for": "ISO, NIST, CNDP/DGSSI et ACAPS ; textes et champs à vérifier.",
+      "extracted_to": "data/references_extraites.json",
+      "notes_substantive_count": 0,
+      "status": "Texte et données inspectés",
+      "visual_review_path": null
+    },
+    {
+      "source_slide": 12,
+      "title": "La démarche à suivre",
+      "content_accounted_for": "Une démarche ; appréciation 2–4 ; deux décisions ; activités transversales.",
+      "extracted_to": "analysis/architecture_dependances.md",
+      "notes_substantive_count": 0,
+      "status": "Texte et sens du schéma inspectés",
+      "visual_review_path": "sources/lecture_formes/source_12.png"
+    },
+    {
+      "source_slide": 13,
+      "title": "Établir le contexte de l’étude",
+      "content_accounted_for": "Contexte et critères, au moins quatre obligations ; réponse 03–05.",
+      "extracted_to": "analysis/matrice_exigences_validation.md",
+      "notes_substantive_count": 0,
+      "status": "Texte et données inspectés",
+      "visual_review_path": null
+    },
+    {
+      "source_slide": 14,
+      "title": "Identifier les risques cyber",
+      "content_accounted_for": "Actifs/CID, dépendances, 10–12 scénarios, traçabilité ; réponse 06–08.",
+      "extracted_to": "analysis/matrice_exigences_validation.md",
+      "notes_substantive_count": 0,
+      "status": "Texte et données inspectés",
+      "visual_review_path": null
+    },
+    {
+      "source_slide": 15,
+      "title": "Analyser les risques",
+      "content_accounted_for": "Inhérent/actuel, V/I, A/B/C, deux SLE/ARO/ALE, Monte-Carlo ; réponse 09–12.",
+      "extracted_to": "analysis/matrice_exigences_validation.md",
+      "notes_substantive_count": 0,
+      "status": "Texte et données inspectés",
+      "visual_review_path": null
+    },
+    {
+      "source_slide": 16,
+      "title": "Évaluer et prioriser les risques",
+      "content_accounted_for": "Matrices, seuils, priorités, décision de qualité et itération ; réponse 13–14.",
+      "extracted_to": "analysis/matrice_exigences_validation.md",
+      "notes_substantive_count": 0,
+      "status": "Texte et données inspectés",
+      "visual_review_path": null
+    },
+    {
+      "source_slide": 17,
+      "title": "Traiter les risques et arbitrer",
+      "content_accounted_for": "Alternatives, coûts, 12 mois, PRA et cible ; réponse 15–18.",
+      "extracted_to": "analysis/matrice_exigences_validation.md",
+      "notes_substantive_count": 0,
+      "status": "Texte et données inspectés",
+      "visual_review_path": null
+    },
+    {
+      "source_slide": 18,
+      "title": "Soumettre les risques à acceptation",
+      "content_accounted_for": "Propriétaires, autorité, conditions et réexamen ; réponse 19.",
+      "extracted_to": "analysis/matrice_exigences_validation.md",
+      "notes_substantive_count": 0,
+      "status": "Texte et données inspectés",
+      "visual_review_path": null
+    },
+    {
+      "source_slide": 19,
+      "title": "Maintenir la maîtrise des risques",
+      "content_accounted_for": "Communication, consultation, KRI et revue ; réponse 20–21.",
+      "extracted_to": "analysis/matrice_exigences_validation.md",
+      "notes_substantive_count": 0,
+      "status": "Texte et données inspectés",
+      "visual_review_path": null
+    },
+    {
+      "source_slide": 20,
+      "title": "Le travail à rendre",
+      "content_accounted_for": "22 slides hors annexes ; 20 min + 10 min de questions ; quatre membres ; aucun Word.",
+      "extracted_to": "slides/structure_proposee_22_slides.md",
+      "notes_substantive_count": 0,
+      "status": "Texte et données inspectés",
+      "visual_review_path": null
+    },
+    {
+      "source_slide": 21,
+      "title": "Critères d’évaluation",
+      "content_accounted_for": "Huit critères ; points 2 + 3 + 4 + 3 + 4 + 1 + 1 + 2 = 20.",
+      "extracted_to": "data/grading_rubric.json",
+      "notes_substantive_count": 0,
+      "status": "Texte et données inspectés",
+      "visual_review_path": null
+    }
+  ],
+  "native_notes_parts": 11,
+  "missing_sources": [
+    "Gabarit officiel de réponse de 22 slides",
+    "Rapports détaillés P01–P15, contrats et exports sous-jacents",
+    "Textes juridiques officiels vérifiés à l’arrêté du cas"
+  ],
+  "references": [
+    {
+      "id": "REF01",
+      "source_slide": 11,
+      "label": "ISO/IEC 27005:2022",
+      "description_verbatim": "Cadre de gestion des risques liés à la sécurité de l’information.",
+      "references_verbatim": [
+        "iso.org/fr/standard/80585.html"
+      ],
+      "verification_status": "Référence transcrite de l’énoncé ; contenu externe, articles, version et dates non vérifiés dans le Sprint 1"
+    },
+    {
+      "id": "REF02",
+      "source_slide": 11,
+      "label": "NIST SP 800-30 Rev. 1",
+      "description_verbatim": "Guide d’appréciation des risques : sources de menace, événements, vulnérabilités, vraisemblance, impact et incertitude.",
+      "references_verbatim": [
+        "csrc.nist.gov/pubs/sp/800/30/r1/final"
+      ],
+      "verification_status": "Référence transcrite de l’énoncé ; contenu externe, articles, version et dates non vérifiés dans le Sprint 1"
+    },
+    {
+      "id": "REF03",
+      "source_slide": 11,
+      "label": "CNDP / DGSSI",
+      "description_verbatim": "Loi 09-08 : sécurité des traitements, sous-traitants et transferts à l’étranger. Loi 05-20 et DNSSI : vérifier le statut IIV/SIS (et le décret cloud 2-24-921). Le cas ne fournit pas de désignation IIV.",
+      "references_verbatim": [
+        "cndp.ma",
+        "dgssi.gov.ma"
+      ],
+      "verification_status": "Référence transcrite de l’énoncé ; contenu externe, articles, version et dates non vérifiés dans le Sprint 1"
+    },
+    {
+      "id": "REF04",
+      "source_slide": 11,
+      "label": "ACAPS",
+      "description_verbatim": "Loi 17-99, loi 64-12 et circulaires ACAPS en vigueur. Orientations SBR Pilier 2 (contrôle interne, PCA, sous-traitance) : point de départ, pas preuve d’obligation.",
+      "references_verbatim": [
+        "acaps.ma"
+      ],
+      "verification_status": "Référence transcrite de l’énoncé ; contenu externe, articles, version et dates non vérifiés dans le Sprint 1"
+    }
+  ],
+  "sprint2_legal_update": {
+    "research_date": "2026-12-18",
+    "cutoff": "2026-11-30",
+    "register": "data/legal_register.json",
+    "archive_manifest": "sources/juridique/download_manifest.json",
+    "reading_log": "analysis/sources_juridiques_lecture.md",
+    "retained_obligations": 12,
+    "conditional_branches": 4,
+    "legal_verified_does_not_mean_case_compliance": true
+  }
+}

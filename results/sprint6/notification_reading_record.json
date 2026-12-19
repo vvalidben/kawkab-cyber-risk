@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-18",
+  "method": "Sources officielles ouvertes via web ; pages5/6 du PDF ACAPS réellement réaffichées dans leurs PNG locaux avec view_image et lues.",
+  "source_pdf": "sources/juridique/acaps_instruction_cyber_2023.pdf",
+  "source_pdf_sha256": "f322054cfdf528d3f4db58aedd0a2568a386c2dc0151bc0d18c16295d0d84f08",
+  "images_seen": [
+    {"page": 5, "file": "sources/juridique/lecture_instruction/page_5.png", "sha256": "d326b395a66e2483e265fe33207e4cba380e33e306ad4fcd6fa24c1488934e66", "inspected": true},
+    {"page": 6, "file": "sources/juridique/lecture_instruction/page_6.png", "sha256": "00738d477fe7e68a33c89f1db37c9ffd38788d8cf8694b27bc8b23b8b539c0ee", "inspected": true}
+  ],
+  "official_web_reading": [
+    {"source_id": "SN01", "provisions": "ACAPS P.IN.05/2023 art.16–18,20,22", "scope": "Communication appropriée/opportune, test annuel, contrats, partage et effet01/01/2024"},
+    {"source_id": "SN02", "provisions": "Loi05-20 art.1–2,8,14,27,30,33,53", "scope": "Branches conditionnelles entité/IIV/opérateurs et prestataire numérique ; pas de délai numérique générique"},
+    {"source_id": "SN03", "provisions": "Loi09-08 art.15,19,23 et recherche ciblée du texte", "scope": "Sécurité, modifications de déclaration et distinction du récépissé24 h ; aucune règle générale de violation72 h identifiée"},
+    {"source_id": "SN04", "provisions": "Page officielle DGSSI déclaration d’incidents", "scope": "Canal courant àrevérifier àl’usage, pas contacts historiques certifiés"}
+  ],
+  "limits": "Pas audit exhaustif des décisions individuelles, contrats ou de toute modification réglementaire ; pas copie locale nouvelle de la loi05-20 prétendue ni mise àjour juridique rétroactive. Aucun message envoyé."
+}

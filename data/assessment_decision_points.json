@@ -1,0 +1,208 @@
+{
+  "DP1": {
+    "id": "DP1",
+    "decision": "OUI CONDITIONNEL pour prioriser et recommander le portefeuille ; NON pour certifier l’exposition ou accepter les risques.",
+    "repairs_completed": [
+      "IR01",
+      "IR02",
+      "IR03",
+      "IR04",
+      "IR05",
+      "IR06"
+    ],
+    "fragile_assumptions": [
+      "p cœur35 % non observé ; incidentI01 limité à un agent",
+      "Prior/dispersion/gravité de fraude fondés sur une année agrégée",
+      "Volumes/personnes, taux d’effet des contrôles et tolérancesGED/mobile non validés",
+      "Indépendances et supports de queue des modèles, coûts linéaires et ventilation F02/F03 inconnue",
+      "Capacité des responsables, périmètre all-in et récurrence non chiffrés"
+    ],
+    "missing_evidence": [
+      {
+        "id": "E01",
+        "source_ids": [
+          "P01",
+          "P02",
+          "I05"
+        ],
+        "owner": "RSSI/Distribution",
+        "required": "Couverture réelle, sessions, MFA et comptes partagés ; tests T-M02",
+        "due_milestone": "M02-02",
+        "blocking": "Bloque crédit cible/acceptation, pas la conception du lot",
+        "status": "Non obtenu ; demande proposée"
+      },
+      {
+        "id": "E02",
+        "source_ids": [
+          "P05"
+        ],
+        "owner": "DSI/éditeur",
+        "required": "CVE/exposition, preuves des8 correctifs cœur et droits éditeur",
+        "due_milestone": "M04-01",
+        "blocking": "Bloque choix de changement précis et contrôle de sécurité, urgence à qualifier",
+        "status": "Non obtenu ; demande proposée"
+      },
+      {
+        "id": "E03",
+        "source_ids": [
+          "P06"
+        ],
+        "owner": "DSI/API/banques",
+        "required": "Rapport de test et retest de toutes autorisations, population exposable",
+        "due_milestone": "M05-03",
+        "blocking": "Bloque clôture R06 et tout crédit cible",
+        "status": "Non obtenu ; demande proposée"
+      },
+      {
+        "id": "E04",
+        "source_ids": [
+          "P04",
+          "I04",
+          "P09"
+        ],
+        "owner": "DSI/cloud/Sinistres",
+        "required": "Tous espaces, personnes distinctes, sensibilité, journaux et revues ; consultation non établie",
+        "due_milestone": "M07-01",
+        "blocking": "Bloque confiance sur impact et crédit de couverture",
+        "status": "Non obtenu ; demande proposée"
+      },
+      {
+        "id": "E05",
+        "source_ids": [
+          "P08",
+          "P10"
+        ],
+        "owner": "Conformité/juridique",
+        "required": "Pays, flux, récépissés/voies CNDP, contrats et champ exact SI du centre",
+        "due_milestone": "M12-01",
+        "blocking": "Bloque acceptation de la pratique dépendante, pas constat automatique d’illégalité",
+        "status": "Non obtenu ; demande proposée"
+      },
+      {
+        "id": "E06",
+        "source_ids": [
+          "P11",
+          "P12",
+          "P13",
+          "P14"
+        ],
+        "owner": "DSI/PRA et métiers",
+        "required": "Suppression adverse, copie propre, identité isolée, temps/RPO, IAM/DNS et mobile ; pas seulement bascule",
+        "due_milestone": "M09-03",
+        "blocking": "Bloque baisse d’impact, acceptation et preuve de reprise métier",
+        "status": "Non obtenu ; demande proposée"
+      },
+      {
+        "id": "E07",
+        "source_ids": [
+          "I02",
+          "P03",
+          "P07"
+        ],
+        "owner": "Sinistres/antifraude/Finance",
+        "required": "Dates/montants et regroupements des14 cas, voies inconnues, opportunités, fraude image payée",
+        "due_milestone": "M03-01",
+        "blocking": "Bloque rendement financier/efficacité et baisse V deR05/R10",
+        "status": "Non obtenu ; demande proposée"
+      },
+      {
+        "id": "E08",
+        "source_ids": [
+          "P09",
+          "P13",
+          "P15"
+        ],
+        "owner": "Audit interne/Conseil",
+        "required": "Date/cycle audit indépendant, transmission et devis si besoin ; ressources et engagements récurrents",
+        "due_milestone": "G02",
+        "blocking": "Bloque déclaration de budget complet et engagement si obligations à échéance non financées",
+        "status": "Non obtenu ; demande proposée"
+      },
+      {
+        "id": "E09",
+        "source_ids": [
+          "P15"
+        ],
+        "owner": "DG/crise/conformité",
+        "required": "Procédure communication, contacts, autorités, modalités/délais applicables ; exerciceM10 non financé",
+        "due_milestone": "G03",
+        "blocking": "Bloque déclaration de préparation crise complète et éventuelle baisse I",
+        "status": "Non obtenu ; demande proposée"
+      },
+      {
+        "id": "E10",
+        "source_ids": [
+          "P09",
+          "I03"
+        ],
+        "owner": "DSI/achats/métiers",
+        "required": "Capacité SOC hors lots, disponibilité cloud/mobile, SLA, profils de coût et fenêtres d’ouverture",
+        "due_milestone": "G00",
+        "blocking": "Bloque garantie de capacité, RTO et respect effectif des fenêtres",
+        "status": "Non obtenu ; demande proposée"
+      }
+    ],
+    "can_proceed": [
+      "Recommandation et comparaison de lots catalogue sans réduction arbitraire de prix",
+      "Collecte des pièces et conception des contrôles ciblant des conditions directement observées",
+      "Préparation du phasage, critères de réception et demandes de ressources, sous visas G00/G02"
+    ],
+    "cannot_proceed_without_gate": [
+      "Engagement contractuel si capacité, scope, coûts légaux et obligations à échéance non financés",
+      "Acceptation ordinaire, déclaration de conformité ou baisse effective de l’actuel",
+      "Réduction financière garantie, promesse deRTO ou remise à zéro des risques après achat",
+      "Maintien d’une pratique dont la licéité demeure non établie sans instruction et décision de l’autorité"
+    ],
+    "follow_up_analysis": [
+      "Requalifier toutes les bornes avec propriétaires et rapports détaillés",
+      "Recalibrer fréquence/gravité de fraude, campagnes et taux de succès après contrôle ; pas zéro incident⇒risque nul",
+      "Évaluer les scénarios de panne longue et les dépendances de reprise avant baisse I",
+      "Chiffrer U01–U05 et dater les obligations à échéance avant achats"
+    ],
+    "consultants_decision_only": true
+  },
+  "DP2": {
+    "id": "DP2",
+    "decision": "NON : le portefeuille ne démontre pas l’acceptabilité globale des cibles.",
+    "accepted_risk_ids": [],
+    "central_critical_ids": [
+      "R02",
+      "R04",
+      "R12"
+    ],
+    "central_high_ids": [
+      "R03",
+      "R05",
+      "R06",
+      "R07",
+      "R08",
+      "R09",
+      "R10",
+      "R11"
+    ],
+    "central_moderate_ids": [
+      "R01"
+    ],
+    "all_target_confidence": "C",
+    "upper_band_route_required": true,
+    "reason": "Planchers I4/I5 inchangés ; cibleC et bornes hautes interdisent l’acceptation ordinaire, y compris R01 central Modéré. Les points centraux seuls ne suffisent pas.",
+    "additional_needs": [
+      "R02/R04/R12 : limiter la gravité par reprise métier complète vérifiée ; M10 et besoins d’architecture/capacité à chiffrer, pas garantie de réduction deI5",
+      "R01 : télémétrie et protection des intermédiaires M01/M11, vol de session et bornes à qualifier",
+      "R07/R08 : prouver périmètre cloud, flux licites et contrôles sur copies/tiers ; formalités obligatoires indépendantes des scores",
+      "R09 : protection DDoS M08 ou évitement ciblé sous capacité de secours prouvée",
+      "R10 : qualifier pertes et arbitrer M06 ou contrôles métier chiffrés",
+      "R11 : dépendances/redondance et délaisGED/mobile à établir, au-delà d’un seul test de copie"
+    ],
+    "escalation_requests": [
+      "Conseil : exposition critique actuelle/cible de borne haute, financement manquant, nécessité d’évitement et limitations temporaires licites",
+      "DG : maintien temporaire des bandesÉlevées, moyens de preuve et capacités internes, jalons et expirations",
+      "Conformité : pièces et licéité des flux avant toute décision sur la pratique ; tout écart obligatoire confirmé doit être régularisé",
+      "Risques : requalifier àfinM12 ; si une borne ne peut être défendue, laisser indéterminé et suspendre acceptation plutôt que forcer un score"
+    ],
+    "conditional_moderate_path": "Pour R01 seulement au point central : DG<=180 jours, revue<=90 jours si preuvesA/B, périmètre licite et borne haute ramenée àModéré ; ces conditions ne sont pas satisfaites ici.",
+    "no_automatic_renewal": true,
+    "no_waiver_for_budget_or_catalogue_exclusion": true,
+    "approval_status": "Aucune décision signée ; propositions des consultants."
+  }
+}

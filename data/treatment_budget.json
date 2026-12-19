@@ -1,0 +1,171 @@
+{
+  "unit": "kMAD",
+  "mad_per_kmad": 1000,
+  "cap_year_one_kmad": 2200,
+  "selected_measure_ids": [
+    "M02",
+    "M03",
+    "M04",
+    "M05",
+    "M07",
+    "M09",
+    "M12"
+  ],
+  "selected_total_kmad": 2120,
+  "selected_total_mad": 2120000,
+  "headroom_kmad": 80,
+  "headroom_mad": 80000,
+  "headroom_status": "Marge non affectée ; pas un contrôle ni un coût estimé des obligations non chiffrées.",
+  "cost_lines": [
+    {
+      "measure_id": "M02",
+      "cost_year_one_kmad": 450,
+      "source_slide": 10,
+      "charged_once": true
+    },
+    {
+      "measure_id": "M03",
+      "cost_year_one_kmad": 160,
+      "source_slide": 10,
+      "charged_once": true
+    },
+    {
+      "measure_id": "M04",
+      "cost_year_one_kmad": 260,
+      "source_slide": 10,
+      "charged_once": true
+    },
+    {
+      "measure_id": "M05",
+      "cost_year_one_kmad": 300,
+      "source_slide": 10,
+      "charged_once": true
+    },
+    {
+      "measure_id": "M07",
+      "cost_year_one_kmad": 250,
+      "source_slide": 10,
+      "charged_once": true
+    },
+    {
+      "measure_id": "M09",
+      "cost_year_one_kmad": 520,
+      "source_slide": 10,
+      "charged_once": true
+    },
+    {
+      "measure_id": "M12",
+      "cost_year_one_kmad": 180,
+      "source_slide": 10,
+      "charged_once": true
+    }
+  ],
+  "catalogue_total_kmad": 3670,
+  "unselected_catalogue_kmad": 1550,
+  "full_catalogue_shortfall_kmad": 1470,
+  "discounts": [],
+  "unpriced_commitments": [
+    {
+      "id": "U01",
+      "item": "Capacité interne, pilotage, traitement des alertes locales, validation métier et juridique",
+      "amount_kmad": null,
+      "owner": "DG/DSI/métiers/conformité",
+      "action": "Confirmer charge et budget existant au jalon G00 ; pas assimilation à une ressource gratuite."
+    },
+    {
+      "id": "U02",
+      "item": "Audit cyber indépendant J12 si échéance dans la période",
+      "amount_kmad": null,
+      "owner": "Conseil/audit interne",
+      "action": "G02 : dates, cycle, accord éventuel et devis indépendant ; M12 audit tiers ne le couvre pas par défaut."
+    },
+    {
+      "id": "U03",
+      "item": "Régularisations, éventuels frais et remédiations au-delà de la revue M12",
+      "amount_kmad": null,
+      "owner": "Conformité/juridique/achats",
+      "action": "Chiffrer selon voie CNDP/contrats et exigences applicables ; JC01–JC04 restent conditionnelles."
+    },
+    {
+      "id": "U04",
+      "item": "Renouvellements et croissance après année1 : licences MFA/PAM/CSPM, stockage immuable, support",
+      "amount_kmad": null,
+      "owner": "Finance/DSI/achats",
+      "action": "Obtenir engagements récurrents et clauses de sortie ; aucun montant année2 inventé."
+    },
+    {
+      "id": "U05",
+      "item": "Écarts de périmètre/devise/fiscalité/volumétrie des devis face au catalogue",
+      "amount_kmad": null,
+      "owner": "Finance/achats",
+      "action": "Vérifier que le devis couvre intégralement les périmètres et tests demandés au prix all-in ; ne pas ajouter une TVA spéculative ni cacher un supplément."
+    }
+  ],
+  "budget_completeness": "Total des lots catalogue retenus complet ; coût total de toutes obligations/capacités non certifié tant que U01–U05 ne sont pas résolus.",
+  "release_gate": "Avant engagement : devis comparables, capacité et obligations à échéance financées. Si besoins additionnels année1>80 kMAD sans budget existant prouvé, nouvel arbitrage/escalade ; aucune obligation supprimée.",
+  "alternatives": [
+    {
+      "id": "PA",
+      "name": "Prévention ciblée, données et reprise",
+      "measure_ids": [
+        "M02",
+        "M03",
+        "M04",
+        "M05",
+        "M07",
+        "M09",
+        "M12"
+      ],
+      "selected": true,
+      "rationale": "Traite autorisation API non retestée, exposition GED et revue, privilèges, correctifs cœur, fraude confirmée, copies et tiers. Couverture causale et obligations, pas nombre de contrôles ni somme de scores.",
+      "remaining": "Détection cloud/portail et EDR, DDoS, images, postes agents, crise complète ; reprises longues encore possibles.",
+      "cost_year_one_kmad": 2120,
+      "headroom_kmad": 80,
+      "partial_scopes_or_discounts": false
+    },
+    {
+      "id": "PB",
+      "name": "Exercice cyber à la place de CSPM",
+      "measure_ids": [
+        "M02",
+        "M03",
+        "M04",
+        "M05",
+        "M09",
+        "M10",
+        "M12"
+      ],
+      "selected": false,
+      "rationale": "Alternative plausible privilégiant coordination/reprise de bout en bout ; coût inférieur. Non retenue car P04/I04 et absence de revue restent une exposition directe des données sans garde-fou systématique.",
+      "remaining": "M07 absent, publication GED toujours possible ; M10 ne remplace pas les permissions cloud. À reconsidérer si contrôle équivalent de posture est prouvé et financé.",
+      "cost_year_one_kmad": 2020,
+      "headroom_kmad": 180,
+      "partial_scopes_or_discounts": false
+    },
+    {
+      "id": "PC",
+      "name": "Détection renforcée plutôt que correctifs/CSPM",
+      "measure_ids": [
+        "M01",
+        "M02",
+        "M03",
+        "M05",
+        "M09",
+        "M10",
+        "M12"
+      ],
+      "selected": false,
+      "rationale": "Alternative plausible orientée détection/réponse ; non retenue avec les41 correctifs critiques dont8 cœur non démontrés corrigés et revue cloud non prouvée.",
+      "remaining": "M04/M07 absents ; admissible à réexaminer seulement après preuve de correction et de contrôle cloud équivalent sous financement confirmé.",
+      "cost_year_one_kmad": 2140,
+      "headroom_kmad": 60,
+      "partial_scopes_or_discounts": false
+    }
+  ],
+  "not_computed": [
+    "ROI garanti",
+    "ALE résiduelle",
+    "somme de réductions ordinales",
+    "optimisation par nombre de mesures"
+  ]
+}

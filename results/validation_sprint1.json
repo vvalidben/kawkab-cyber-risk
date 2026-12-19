@@ -1,0 +1,194 @@
+{
+  "date": "2026-12-18",
+  "sprint": 1,
+  "scope": "Fondation documentaire uniquement",
+  "checks_total": 36,
+  "checks_passed": 36,
+  "limitations": [
+    "Vues de lecture OOXML, pas ouverture ni rendu natif PowerPoint.",
+    "Textes juridiques externes et pièces techniques détaillées non vérifiés.",
+    "Aucun score, fréquence, ALE, sélection de mesure ou acceptation de risque produit."
+  ],
+  "checks": [
+    {
+      "check": "Original et copie identiques",
+      "passed": true,
+      "evidence": "Comparaison SHA-256 aux deux chemins réels"
+    },
+    {
+      "check": "Extraction et disposition liées à la source",
+      "passed": true,
+      "evidence": "ca0924bde0508a08057916c014d69e8ccd8f727be1285567ec13569fd379fc3a"
+    },
+    {
+      "check": "Paquet PowerPoint intègre",
+      "passed": true,
+      "evidence": "CRC de toutes les entrées ZIP"
+    },
+    {
+      "check": "21 slides sources dans l’ordre réel",
+      "passed": true,
+      "evidence": "presentation.xml et relations"
+    },
+    {
+      "check": "Inventaire complet et titres exacts",
+      "passed": true,
+      "evidence": "21 entrées numérotées, titres confrontés à l’OOXML"
+    },
+    {
+      "check": "Texte conservé dans l’ordre de lecture",
+      "passed": true,
+      "evidence": "Aucun paragraphe source non vide absent de la version de lecture"
+    },
+    {
+      "check": "Notes substantielles inventoriées",
+      "passed": true,
+      "evidence": "11 parties de notes ; aucun contenu substantiel détecté"
+    },
+    {
+      "check": "Aucun objet visuel embarqué omis",
+      "passed": true,
+      "evidence": "Pas de média, SmartArt ni graphique ; géométrie des formes conservée"
+    },
+    {
+      "check": "Sept tableaux documentaires",
+      "passed": true,
+      "evidence": "Trois audits, incidents, finances, catalogue, barème"
+    },
+    {
+      "check": "15 observations P uniques",
+      "passed": true,
+      "evidence": "P01–P15"
+    },
+    {
+      "check": "5 incidents/signaux I uniques",
+      "passed": true,
+      "evidence": "I01–I05"
+    },
+    {
+      "check": "Champs complets des vingt entrées",
+      "passed": true,
+      "evidence": "Source/date, observation, slide, étaye, limites et questions"
+    },
+    {
+      "check": "Constats P transcrits exactement",
+      "passed": true,
+      "evidence": "Comparaison au texte brut, sans reformuler les observations"
+    },
+    {
+      "check": "Faits I et conséquences transcrits exactement",
+      "passed": true,
+      "evidence": "Comparaison des deux champs à la source 08"
+    },
+    {
+      "check": "Dates inconnues conservées",
+      "passed": true,
+      "evidence": "Aucune date individuelle d’incident ni de rapport non daté inventée"
+    },
+    {
+      "check": "Aucune cotation dans les registres P/I",
+      "passed": true,
+      "evidence": "Les registres contiennent des preuves et questions, aucun score"
+    },
+    {
+      "check": "Inspection des schémas et du catalogue tracée",
+      "passed": true,
+      "evidence": "Revues réellement effectuées, images et source reliées par empreintes ; pas rendu natif"
+    },
+    {
+      "check": "Six flèches du schéma conservées",
+      "passed": true,
+      "evidence": "Source 04 : six flèches horizontales vers la droite, sans liaison verticale inventée"
+    },
+    {
+      "check": "Références transcrites sans vérification inventée",
+      "passed": true,
+      "evidence": "Quatre blocs de références source 11 ; aucun article juridique validé dans ce sprint"
+    },
+    {
+      "check": "Cinq coûts indicatifs et unités exactes",
+      "passed": true,
+      "evidence": "MAD pour exposition ; kMAD pour autres taux/coûts ; source 09"
+    },
+    {
+      "check": "Montants complémentaires conservés",
+      "passed": true,
+      "evidence": "Budget, seuil P03, pertes I02 et coût I03 ; aucun zéro attribué à I01"
+    },
+    {
+      "check": "Conversion explicite du budget",
+      "passed": true,
+      "evidence": "2 200 kMAD = 2 200 000 MAD"
+    },
+    {
+      "check": "Douze mesures, coûts et unités présents",
+      "passed": true,
+      "evidence": "Année 1, CAPEX + OPEX"
+    },
+    {
+      "check": "Recalcul direct des cellules sources",
+      "passed": true,
+      "evidence": "Douze cellules numériques du source, sans utiliser le total attendu comme entrée"
+    },
+    {
+      "check": "Deux méthodes de somme concordantes",
+      "passed": true,
+      "evidence": "1 830 + 1 840 = 3 670 kMAD ; écart au total attendu nul"
+    },
+    {
+      "check": "Écart au budget documenté",
+      "passed": true,
+      "evidence": "Catalogue supérieur de 1 470 kMAD ; pas de prix forcé"
+    },
+    {
+      "check": "Aucune mesure sélectionnée",
+      "passed": true,
+      "evidence": "Catalogue séparé du futur plan"
+    },
+    {
+      "check": "Barème de 20 points exact",
+      "passed": true,
+      "evidence": "2 + 3 + 4 + 3 + 4 + 1 + 1 + 2"
+    },
+    {
+      "check": "36 exigences et champs de traçabilité",
+      "passed": true,
+      "evidence": "EX01–EX32 conservés ; EX33–EX36 ajoutés"
+    },
+    {
+      "check": "Numéros source/réponse valides",
+      "passed": true,
+      "evidence": "Sources 01–21, réponses 01–22 ; hors-slides explicite si liste vide"
+    },
+    {
+      "check": "Preuves disponibles effectivement présentes",
+      "passed": true,
+      "evidence": "Fichiers de preuve existants ; ce rapport est écrit à la fin du contrôle"
+    },
+    {
+      "check": "Structure de 22 slides et sujets 07/08",
+      "passed": true,
+      "evidence": "Structure explicite du Sprint 1 ; registres complets en annexe"
+    },
+    {
+      "check": "20 minutes et quatre voix",
+      "passed": true,
+      "evidence": "1 200 secondes ; 300 par voix ; 10 minutes de questions prévues"
+    },
+    {
+      "check": "Fondation et lacunes documentées",
+      "passed": true,
+      "evidence": "Mandat, exigences, sources et incertitudes maintenus"
+    },
+    {
+      "check": "Travaux antérieurs préservés",
+      "passed": true,
+      "evidence": "Historique avant augmentation du Sprint 1"
+    },
+    {
+      "check": "Aucune présentation finale ni modèle de risque produit",
+      "passed": true,
+      "evidence": "Le Sprint 1 ne produit que la fondation documentaire et les vues de lecture source"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "periodic_reviews": [
+    {
+      "id": "REV01",
+      "frequency": "Au moins quotidienne pendant dérogationCritique ; revue formelle<=7 jours",
+      "owner": "DG/RSSI/propriétaire etConseil selon exception",
+      "evidence": "Incidents, bornes, KRI, échéance et décisions ; pas renouvellement tacite"
+    },
+    {
+      "id": "REV02",
+      "frequency": "Mensuelle",
+      "owner": "Risques/RSSI, DSI et métiers",
+      "evidence": "KRI et qualité des sources, contrôles détériorés, actions et ressources"
+    },
+    {
+      "id": "REV03",
+      "frequency": "Trimestrielle, M3/M6/M9/M12 aprèsT0",
+      "owner": "Comité des risques recommande, autorités décident",
+      "evidence": "Portefeuille, risques, coûts/gaps, contrats et acceptations ; réunion maintenue même si lot en retard"
+    },
+    {
+      "id": "REV04",
+      "frequency": "Au moins annuelle pour réponse/rétablissement PCA dans le champ applicable ; vérifier date et couverture du dernier cycle",
+      "owner": "DSI/RSSI/DG/conformité",
+      "evidence": "EX02 ou dispositif équivalent financé et preuve de couverture, PV et corrections ; art.16ACAPS, pas simple présence d’un calendrier"
+    },
+    {
+      "id": "REV05",
+      "frequency": "Audit indépendant au moins triennal selon texte et dates réelles àobtenir",
+      "owner": "Conseil/audit interne",
+      "evidence": "J12, coût et rapport/validation/transmission distincts deM12 ; aucune échéance calculée sans historique"
+    }
+  ],
+  "triggers": [
+    {
+      "id": "TG01",
+      "trigger": "Incident confirmé, signal matériel ou perte de confiance",
+      "owner": "RSSI/DSI",
+      "response": "Escalade immédiate, requalifier scénario, capacité et notifications ; pas attente d’unKRI ou du comité."
+    },
+    {
+      "id": "TG02",
+      "trigger": "Changement système, annuaire, clés, réseau ou version/API",
+      "owner": "DSI/RSSI/propriétaire",
+      "response": "Avant go-live : tests de sécurité/reprise affectés, dépendances et bornes revues ; pas ancienPV transposé."
+    },
+    {
+      "id": "TG03",
+      "trigger": "Nouveau fournisseur, pays, flux ou contrat",
+      "owner": "Achats/conformité/DSI",
+      "response": "Qualifier champ et clauses, formalitésNL07 et sources de données, devis et capacité avant migration."
+    },
+    {
+      "id": "TG04",
+      "trigger": "Nouveau texte, instruction individuelle ou changement de droit",
+      "owner": "Conformité/juridique",
+      "response": "Veille mensuelle et au signal officiel, comparer publication/effet/champ ; pas application rétroactive àl’arrêté ni délai générique."
+    },
+    {
+      "id": "TG05",
+      "trigger": "Test échoué ou critère de confiance/reprise non satisfait",
+      "owner": "DSI/RSSI/métier",
+      "response": "Bloquer crédit/reconnexion concernés, ouvrir correction et retest avant décision ; cible10 jours ouvrés après correction sans reporter une échéance plus proche."
+    },
+    {
+      "id": "TG06",
+      "trigger": "Contrôle détérioré : MFA/PAM, copie, logs, EDR, permission",
+      "owner": "Propriétaire technique etRSSI",
+      "response": "Mesure compensatoire justifiée, escalade suivant impact ; recoter si couverture/efficacité perdue."
+    },
+    {
+      "id": "TG07",
+      "trigger": "SeuilKRI franchi ou source critique non mesurable",
+      "owner": "PropriétaireKRI",
+      "response": "Appliquer réponse d’alerte le jour ouvré même, critique immédiatement ; absence de mesure pas0/vert."
+    },
+    {
+      "id": "TG08",
+      "trigger": "Expiration de décision, autorisation/preuve ou dérive de coût/jalon",
+      "owner": "Risques/propriétaire/Finance/conformité",
+      "response": "Revenir àl’autorité compétente avant maintien ; aucune prolongation automatique par silence ou plan12 mois."
+    }
+  ],
+  "status": "Calendrier et règles proposés, aucune réunion ou automatisation créée",
+  "risk_reassessment": "Toute modification exige dossier versionné et preuve ; rédaction ou achat seul ne réduit pas l’actuel."
+}

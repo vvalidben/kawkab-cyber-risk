@@ -1,0 +1,47 @@
+{
+  "selected_risk_ids": [
+    "R02",
+    "R05"
+  ],
+  "status": "Sélection seulement ; modèles financiers à réaliser au sprint autorisé suivant",
+  "selection": [
+    {
+      "risk_id": "R02",
+      "materiality": "Cœur commun, tolérance déclaration8 h, paiement24 h et émission48 h ; gravitéI5 et dépendance de reprise. Risque systémique, même si R06 a un S central supérieur.",
+      "usable_inputs": [
+        "F02 :120 kMAD/h cœur",
+        "F03 :300–800 kMAD incident majeur, chevauchements à lever",
+        "P13 :test12 h, perte1 h, non test cyber",
+        "P14 :tolérances métier"
+      ],
+      "missing": [
+        "Fréquence centrale non calibrée ; I01 n’est pas observation du cœur",
+        "Durée cyber et probabilité conditionnelle de la branche R12",
+        "Ventilation pertes/réponse, différé vs perdu"
+      ],
+      "model_boundary": "Un épisode central incluant branche R12. Ne pas ajouter ALE R12 ou canaux F01 pour même interruption."
+    },
+    {
+      "risk_id": "R05",
+      "materiality": "14 paiements confirmés et520 kMAD nets observés ; processus cœur de règlement et répétition, malgré perte unitaire inférieure à la panne centrale.",
+      "usable_inputs": [
+        "I02 :14 cas, total520 kMAD,6 centre/5 mobile/3 inconnus",
+        "F04 :15–80 kMAD nets par cas",
+        "P03 :seuil de validation seule50 kMAD, pas plafond général"
+      ],
+      "missing": [
+        "Dates et montants individuels, dépendance des cas/campagnes",
+        "Récupération nette et pertes annexes sans doublon",
+        "Volumes d’opportunités et changements de processus"
+      ],
+      "model_boundary": "SLE future par paiement détourné, fréquence future en cas/an ;520 kMAD n’est pas SLE. Pas de fréquence de fraude image déduite de I02."
+    }
+  ],
+  "not_selected_now": {
+    "R06": "Prioritaire ordinal et juridique mais personnes, exploitation réelle et pertes par dossier inconnues ; sélection financière ne vaut pas déclassement.",
+    "R07": "Épisode factuel utile mais consultation non établie et dénominateur du tarif par dossier non résolu.",
+    "R10": "Signalements suspects sans nombre de faux dossiers effectivement payés ni montants spécifiques.",
+    "R09": "Incident mobile45 kMAD matériel à conserver, portée plus circonscrite que cœur ; ne pas recalculer son historique avec30/h.",
+    "R12": "Conservé comme branche de gravité du modèle R02, pas troisième modèle ou perte autonome."
+  }
+}

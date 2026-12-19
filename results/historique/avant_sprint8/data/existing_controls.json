@@ -1,0 +1,416 @@
+{
+  "cutoff": "2026-11-30",
+  "controls": [
+    {
+      "id": "C01",
+      "name": "EDR partiellement déployé",
+      "type": "Prévention/détection",
+      "status": "Existant décrit à l’arrêté, selon le niveau de preuve indiqué",
+      "scope": "Postes compagnie et serveurs",
+      "evidence_ids": [
+        "P01"
+      ],
+      "source_slides": [
+        5
+      ],
+      "risk_ids": [
+        "R02",
+        "R03",
+        "R04"
+      ],
+      "evidence_of_operation": "Inventaire 11/2026 : 88 % des postes et 65 % des serveurs couverts.",
+      "demonstrated_effectiveness": "Couverture déclarée établie ; ni fonctionnement de chaque agent ni arrêt d’une attaque mesurés.",
+      "coverage_limitations": "Postes agents hors domaine non gérés par la compagnie ; protection locale de ces agents inconnue.",
+      "remaining_gaps_and_uncertainty": "Vérifier santé des agents, périmètres exclus, règles et tests ; aucun taux de réduction repris du taux de couverture.",
+      "scoring_credit": "Aucune baisse centrale V/I attribuée ; barrière présente mais efficacité contre chaque chaîne non démontrée.",
+      "catalogue_measure_implemented": false
+    },
+    {
+      "id": "C02",
+      "name": "MFA sur le VPN salariés",
+      "type": "Authentification",
+      "status": "Existant décrit à l’arrêté, selon le niveau de preuve indiqué",
+      "scope": "VPN salariés uniquement",
+      "evidence_ids": [
+        "P02"
+      ],
+      "source_slides": [
+        5
+      ],
+      "risk_ids": [
+        "R02",
+        "R03",
+        "R04",
+        "R12"
+      ],
+      "evidence_of_operation": "Export IAM 11/2026 indique la MFA VPN.",
+      "demonstrated_effectiveness": "Existence de la barrière sur ce vecteur ; aucun test de contournement ou statistique fourni.",
+      "coverage_limitations": "Ni portail, ni accès éditeur, ni console cloud couverts par extension implicite.",
+      "remaining_gaps_and_uncertainty": "Confirmer les chemins d’entrée et comptes ; ne pas créditer contre une charge exécutée sur un poste déjà connecté.",
+      "scoring_credit": "Pas de réduction générale du scénario ; la répartition des vecteurs et la couverture des comptes privilégiés sont inconnues.",
+      "catalogue_measure_implemented": false
+    },
+    {
+      "id": "C03",
+      "name": "Mot de passe du portail",
+      "type": "Authentification",
+      "status": "Existant décrit à l’arrêté, selon le niveau de preuve indiqué",
+      "scope": "Connexion au portail intermédiaires",
+      "evidence_ids": [
+        "P02"
+      ],
+      "source_slides": [
+        5
+      ],
+      "risk_ids": [
+        "R01"
+      ],
+      "evidence_of_operation": "P02 décrit un accès par mot de passe seul ; I05 confirme au moins une compromission.",
+      "demonstrated_effectiveness": "Une authentification est exigée ; elle n’est pas équivalente à un portail ouvert. Résistance du secret non mesurée.",
+      "coverage_limitations": "Pas de MFA établie ; 140 comptes partagés ; périmètres des autorisations et règles des secrets inconnus.",
+      "remaining_gaps_and_uncertainty": "Confirmer politique des mots de passe, comptes, droits et journaux ; absence de mesure de résistance.",
+      "scoring_credit": "Sprint5 : aucun crédit numérique actuel. Présence/correction locale reconnue ; ampleur d’effet annuel non démontrée. Voir IR01/IR02.",
+      "catalogue_measure_implemented": false,
+      "scoring_credit_sprint3": "V5→V4 proposé sur le seul obstacle d’authentification, confiance C ; la borne haute actuelle V5 conserve le cas sans bénéfice. Aucune baisse de I ou crédit d’autorisation non prouvée."
+    },
+    {
+      "id": "C04",
+      "name": "Limite de validation individuelle jusqu’à 50 kMAD",
+      "type": "Habilitation partielle",
+      "status": "Existant décrit à l’arrêté, selon le niveau de preuve indiqué",
+      "scope": "Gestionnaire sinistres créant bénéficiaire et validant le règlement",
+      "evidence_ids": [
+        "P03"
+      ],
+      "source_slides": [
+        5
+      ],
+      "risk_ids": [
+        "R05"
+      ],
+      "evidence_of_operation": "Revue des droits 10/2026 : cumul possible et seuil 50 kMAD.",
+      "demonstrated_effectiveness": "Seuil de droit connu ; aucun second regard démontré sous le seuil.",
+      "coverage_limitations": "Ni plafond universel des paiements ni absence de fraude au-delà de 50 kMAD démontrés.",
+      "remaining_gaps_and_uncertainty": "Obtenir la matrice des droits, les circuits au-dessus du seuil, les rapprochements et contrôles RIB.",
+      "scoring_credit": "Aucune baisse de V/I : la limite n’empêche pas le détournement d’un règlement et n’est pas appliquée comme plafond au paramètre net 15–80 kMAD.",
+      "catalogue_measure_implemented": false
+    },
+    {
+      "id": "C05",
+      "name": "Correction de l’exposition GED constatée",
+      "type": "Correctif ponctuel",
+      "status": "Existant décrit à l’arrêté, selon le niveau de preuve indiqué",
+      "scope": "Un espace GED identifié dans P04",
+      "evidence_ids": [
+        "P04"
+      ],
+      "source_slides": [
+        5
+      ],
+      "risk_ids": [
+        "R07"
+      ],
+      "evidence_of_operation": "L’audit cloud indique une exposition corrigée.",
+      "demonstrated_effectiveness": "Le chemin d’exposition connu est fermé selon le cas ; pas de preuve de protection continue du parc cloud.",
+      "coverage_limitations": "Revue trimestrielle prévue mais aucune exécution prouvée ; absence d’intégration des journaux cloud.",
+      "remaining_gaps_and_uncertainty": "Rechercher preuve de correction, revue des droits et changements ; ne pas compter P04/I04 deux fois.",
+      "scoring_credit": "Sprint5 : aucun crédit numérique actuel. Présence/correction locale reconnue ; ampleur d’effet annuel non démontrée. Voir IR01/IR02.",
+      "catalogue_measure_implemented": false,
+      "scoring_credit_sprint3": "V4→V3 estimé pour une exposition d’un espace comparable après fermeture du chemin connu ; confiance C et borne haute V4. Pas de crédit de CSPM ou de revue périodique non démontrée."
+    },
+    {
+      "id": "C06",
+      "name": "Scan et prise en charge des correctifs par l’éditeur",
+      "type": "Identification de vulnérabilités",
+      "status": "Existant décrit à l’arrêté, selon le niveau de preuve indiqué",
+      "scope": "Scan interne et progiciel",
+      "evidence_ids": [
+        "P05"
+      ],
+      "source_slides": [
+        5
+      ],
+      "risk_ids": [
+        "R02",
+        "R03",
+        "R04"
+      ],
+      "evidence_of_operation": "Scan 11/2026 : 41 correctifs critiques hors délai, dont huit sur le progiciel ; intervention éditeur.",
+      "demonstrated_effectiveness": "Les retards sont identifiés ; cela ne prouve pas leur correction ou une réduction de l’exposition.",
+      "coverage_limitations": "Compte éditeur partagé ; formulation « patchés par l’éditeur » non interprétée comme correction achevée.",
+      "remaining_gaps_and_uncertainty": "État par correctif, exposition technique, fenêtres et preuve de retest à obtenir.",
+      "scoring_credit": "Aucun crédit de correction. Le diagnostic est conservé comme activité existante, pas comme barrière ayant résolu la faille.",
+      "catalogue_measure_implemented": false
+    },
+    {
+      "id": "C07",
+      "name": "Test d’intrusion API",
+      "type": "Contrôle diagnostique",
+      "status": "Existant décrit à l’arrêté, selon le niveau de preuve indiqué",
+      "scope": "API bancassurance",
+      "evidence_ids": [
+        "P06"
+      ],
+      "source_slides": [
+        6
+      ],
+      "risk_ids": [
+        "R06"
+      ],
+      "evidence_of_operation": "Test 06/2026 démontre une consultation interbanque non autorisée ; aucun retest.",
+      "demonstrated_effectiveness": "Capacité de repérer le défaut démontrée ; correction non démontrée.",
+      "coverage_limitations": "Pas de résultat positif d’autorisation objet/partenaire après correction.",
+      "remaining_gaps_and_uncertainty": "Obtenir correction et retest, périmètre des endpoints et logs.",
+      "scoring_credit": "V/I actuels non réduits au motif qu’un test a été réalisé.",
+      "catalogue_measure_implemented": false
+    },
+    {
+      "id": "C08",
+      "name": "Contrôle antifraude par échantillonnage",
+      "type": "Contrôle métier",
+      "status": "Existant décrit à l’arrêté, selon le niveau de preuve indiqué",
+      "scope": "Déclarations automobiles suspectes",
+      "evidence_ids": [
+        "P07"
+      ],
+      "source_slides": [
+        6
+      ],
+      "risk_ids": [
+        "R10"
+      ],
+      "evidence_of_operation": "Rapport antifraude 11/2026 et contrôle par échantillonnage décrits.",
+      "demonstrated_effectiveness": "Une activité de contrôle existe ; sensibilité, faux positifs et fraudes arrêtées non fournis.",
+      "coverage_limitations": "1 900 signalements en 2026 ne constituent pas 1 900 fraudes payées.",
+      "remaining_gaps_and_uncertainty": "Obtenir taux d’échantillonnage, décisions finales, récupérations et tests sur images manipulées.",
+      "scoring_credit": "Pas de réduction centrale chiffrée V/I faute d’efficacité démontrée ; ne pas présenter la mesure candidate à 600 kMAD comme déjà disponible.",
+      "catalogue_measure_implemented": false
+    },
+    {
+      "id": "C09",
+      "name": "Relation contractuelle du centre d’appels",
+      "type": "Cadre contractuel",
+      "status": "Existant décrit à l’arrêté, selon le niveau de preuve indiqué",
+      "scope": "Prestataire à l’étranger et accès aux coordonnées des assurés",
+      "evidence_ids": [
+        "P08"
+      ],
+      "source_slides": [
+        6
+      ],
+      "risk_ids": [
+        "R05",
+        "R08"
+      ],
+      "evidence_of_operation": "Contrat 2026 cité ; absence de clause d’audit sécurité dans le constat.",
+      "demonstrated_effectiveness": "Existence d’un contrat ; aucune garantie complète de sécurité déduite de sa seule existence.",
+      "coverage_limitations": "Droits de modification RIB connus ; clauses complètes, sous-traitants et contrôles non fournis.",
+      "remaining_gaps_and_uncertainty": "Revoir les stipulations, habilitations, auditabilité, instructions et sous-traitance en chaîne.",
+      "scoring_credit": "Aucune baisse V/I attribuée à des clauses non examinées.",
+      "catalogue_measure_implemented": false
+    },
+    {
+      "id": "C10",
+      "name": "SOC 24/7 et qualification des alertes",
+      "type": "Détection",
+      "status": "Existant décrit à l’arrêté, selon le niveau de preuve indiqué",
+      "scope": "Périmètre supervisé existant, sans cloud ni portail",
+      "evidence_ids": [
+        "P09"
+      ],
+      "source_slides": [
+        6
+      ],
+      "risk_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R06",
+        "R07",
+        "R09",
+        "R11",
+        "R12"
+      ],
+      "evidence_of_operation": "Rapport SOC 10/2026 : service 24/7, qualification moyenne 4 h.",
+      "demonstrated_effectiveness": "Service et métrique de qualification décrits ; ni temps de confinement ni taux de détection démontrés.",
+      "coverage_limitations": "Journaux cloud et portail non intégrés ; autres sources exactes et règles à confirmer.",
+      "remaining_gaps_and_uncertainty": "Mesurer couverture, délai complet, cas manqués et tests ; 4 h n’est ni un maximum ni un délai de rétablissement.",
+      "scoring_credit": "Pas de réduction de durée ou fréquence sans preuve de la chaîne de détection/réponse ; les angles morts sont amplificateurs des scénarios concernés.",
+      "catalogue_measure_implemented": false
+    },
+    {
+      "id": "C11",
+      "name": "Formalités CNDP suivies pour le siège",
+      "type": "Conformité documentaire",
+      "status": "Existant décrit à l’arrêté, selon le niveau de preuve indiqué",
+      "scope": "Traitements du siège selon l’entretien conformité",
+      "evidence_ids": [
+        "P10"
+      ],
+      "source_slides": [
+        6
+      ],
+      "risk_ids": [
+        "R08",
+        "R07"
+      ],
+      "evidence_of_operation": "Entretien 11/2026 : déclarations à jour pour le siège ; autorisation de transfert non retrouvée.",
+      "demonstrated_effectiveness": "Suivi partiel déclaré ; conformité de tous les canaux et flux non prouvée.",
+      "coverage_limitations": "Absence de pièce retrouvée n’établit pas l’absence juridique d’autorisation ; pays inconnus.",
+      "remaining_gaps_and_uncertainty": "Rapprocher formalités par traitement/transfert et rechercher les pièces ; aucune infraction certaine créée dans le registre.",
+      "scoring_credit": "Pas de réduction cyber V/I ni d’escalade numérique automatique ; vérifier la légalité de la pratique dépendante.",
+      "catalogue_measure_implemented": false
+    },
+    {
+      "id": "C12",
+      "name": "Réplication vers Rabat",
+      "type": "Continuité technique",
+      "status": "Existant décrit à l’arrêté, selon le niveau de preuve indiqué",
+      "scope": "Progiciel, réplication toutes les 30 minutes",
+      "evidence_ids": [
+        "P11"
+      ],
+      "source_slides": [
+        7
+      ],
+      "risk_ids": [
+        "R02",
+        "R04",
+        "R12"
+      ],
+      "evidence_of_operation": "Rapport exploitation mentionne réplication 30 min vers le site de secours.",
+      "demonstrated_effectiveness": "Réplication déclarée ; test P13 mesure une perte 1 h, pas un RPO garanti de 30 min.",
+      "coverage_limitations": "Réplication de corruption possible ; ni copie indépendante ni séparation d’identité démontrées.",
+      "remaining_gaps_and_uncertainty": "Vérifier rétention, isolement, dépendances et points sains.",
+      "scoring_credit": "Pas de crédit de sauvegarde isolée ou de reprise saine. Le bénéfice technique possible est conservé en hypothèse de borne basse, pas en capacité cyber garantie.",
+      "catalogue_measure_implemented": false
+    },
+    {
+      "id": "C13",
+      "name": "Sauvegarde GED et test hébergeur",
+      "type": "Sauvegarde/reprise",
+      "status": "Existant décrit à l’arrêté, selon le niveau de preuve indiqué",
+      "scope": "GED cloud, contrat non vérifié",
+      "evidence_ids": [
+        "P11",
+        "P13"
+      ],
+      "source_slides": [
+        7
+      ],
+      "risk_ids": [
+        "R07",
+        "R11",
+        "R12"
+      ],
+      "evidence_of_operation": "P11 déclare une sauvegarde hébergeur ; P13 dit un test avec rapport fourni dans le cas.",
+      "demonstrated_effectiveness": "Existence d’un test GED reconnue ; le rapport détaillé n’est pas joint à notre énoncé.",
+      "coverage_limitations": "Pas de durée/RPO GED ou d’immutabilité démontrés ; mobile hors test.",
+      "remaining_gaps_and_uncertainty": "Obtenir contrat, rapport, restauration saine, suppression de copies et couverture de l’application.",
+      "scoring_credit": "Aucune durée de 12 h du progiciel transposée à la GED ; aucun retour mobile présumé testé.",
+      "catalogue_measure_implemented": false
+    },
+    {
+      "id": "C14",
+      "name": "Bascule du progiciel testée",
+      "type": "Reprise technique",
+      "status": "Existant décrit à l’arrêté, selon le niveau de preuve indiqué",
+      "scope": "Test PRA de mars 2026",
+      "evidence_ids": [
+        "P13"
+      ],
+      "source_slides": [
+        7
+      ],
+      "risk_ids": [
+        "R02",
+        "R04",
+        "R11",
+        "R12"
+      ],
+      "evidence_of_operation": "Bascule en 12 h et perte mesurée 1 h.",
+      "demonstrated_effectiveness": "Résultat ponctuel sur le périmètre testé, pas capacité de reconstruction après compromission.",
+      "coverage_limitations": "Confiance du SI de secours, IAM/DNS, copies saines, neutralisation de la cause et mobile non démontrés.",
+      "remaining_gaps_and_uncertainty": "Distinguer panne ordinaire et cyber ; obtenir protocole et validation métier.",
+      "scoring_credit": "Pas de baisse centrale I5 du cœur ou de la reprise compromise. Borne optimiste de travail distincte de l’objectif métier et de la capacité testée.",
+      "catalogue_measure_implemented": false
+    },
+    {
+      "id": "C15",
+      "name": "Cellule et procédure de crise",
+      "type": "Organisation de crise",
+      "status": "Existant décrit à l’arrêté, selon le niveau de preuve indiqué",
+      "scope": "Cellule définie, exercice 2023",
+      "evidence_ids": [
+        "P15"
+      ],
+      "source_slides": [
+        7
+      ],
+      "risk_ids": [
+        "R02",
+        "R07",
+        "R08",
+        "R09",
+        "R11",
+        "R12"
+      ],
+      "evidence_of_operation": "Procédure de crise et dernier exercice cités.",
+      "demonstrated_effectiveness": "Organisation existe ; aptitude opérationnelle actuelle non éprouvée par les éléments fournis.",
+      "coverage_limitations": "Information intermédiaires/autorités absente de la procédure décrite ; pas absence totale de gestion de crise.",
+      "remaining_gaps_and_uncertainty": "Compléter les contacts, déclencheurs, communication et exercices cyber.",
+      "scoring_credit": "Pas de gain automatique sur V/I ni sur la réputation à partir d’une cellule seulement définie.",
+      "catalogue_measure_implemented": false
+    },
+    {
+      "id": "C16",
+      "name": "Passerelle API/WAF dans l’architecture",
+      "type": "Composant de sécurité nominal",
+      "status": "Existant décrit à l’arrêté, selon le niveau de preuve indiqué",
+      "scope": "Schéma fonctionnel source 04",
+      "evidence_ids": [],
+      "source_slides": [
+        4
+      ],
+      "risk_ids": [
+        "R06",
+        "R09"
+      ],
+      "evidence_of_operation": "Composant nommé sur le dessin, sans configuration ni résultat de test fourni.",
+      "demonstrated_effectiveness": "Présence déclarée dans l’architecture ; efficacité spécifique non établie.",
+      "coverage_limitations": "Ni contrôle d’autorisation interbanque ni protection DDoS démontrés.",
+      "remaining_gaps_and_uncertainty": "Obtenir périmètre, règles, capacité, journaux et essais.",
+      "scoring_credit": "Aucune réduction accordée pour l’autorisation objet ou le DDoS du seul fait du nom WAF.",
+      "catalogue_measure_implemented": false
+    },
+    {
+      "id": "C17",
+      "name": "Directions métier et contrôle distinctes",
+      "type": "Organisation",
+      "status": "Existant décrit à l’arrêté, selon le niveau de preuve indiqué",
+      "scope": "Sinistres, distribution, DSI, RSSI, risques, conformité, antifraude",
+      "evidence_ids": [],
+      "source_slides": [
+        3
+      ],
+      "risk_ids": [
+        "R03",
+        "R05",
+        "R08",
+        "R10"
+      ],
+      "evidence_of_operation": "Organisation indiquée dans la source 03.",
+      "demonstrated_effectiveness": "Fonctions séparées nominalement ; séparation effective des tâches non déduite.",
+      "coverage_limitations": "P03 montre un cumul de droits sur un règlement ; pas de matrice des délégations complète.",
+      "remaining_gaps_and_uncertainty": "Vérifier les pouvoirs dans le SI et les contrôles indépendants.",
+      "scoring_credit": "Aucun crédit de double validation ou de PAM issu du catalogue.",
+      "catalogue_measure_implemented": false
+    }
+  ],
+  "not_controls": [
+    "P14 fixe des besoins/tolérances ; ce n’est pas une mesure de protection.",
+    "I01 portail non atteint ne démontre pas une segmentation ou un EDR agent.",
+    "Les douze mesures M01–M12 restent candidates ; aucun déploiement supposé."
+  ]
+}

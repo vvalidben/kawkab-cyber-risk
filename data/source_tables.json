@@ -1,0 +1,281 @@
+[
+  {
+    "source_slide": 5,
+    "source_representation": "Tableau de formes textuelles",
+    "headers": [
+      "ID",
+      "Source / date",
+      "Constat"
+    ],
+    "rows": [
+      [
+        "P01",
+        "Inventaire EDR · 11/2026",
+        "88 % des postes compagnie et 65 % des serveurs couverts ; postes des agents généraux (hors domaine) non gérés par la compagnie."
+      ],
+      [
+        "P02",
+        "Export IAM · 11/2026",
+        "MFA sur le VPN salariés ; portail intermédiaires par mot de passe seul ; 140 comptes partagés chez les agents généraux."
+      ],
+      [
+        "P03",
+        "Revue des droits · 10/2026",
+        "Un gestionnaire sinistres peut créer un bénéficiaire et valider un règlement jusqu’à 50 kMAD seul."
+      ],
+      [
+        "P04",
+        "Audit cloud · 09/2026",
+        "1 espace GED exposé publiquement par erreur, corrigé ; revue trimestrielle prévue depuis 01/2026, aucune exécution prouvée."
+      ],
+      [
+        "P05",
+        "Scan interne · 11/2026",
+        "41 correctifs critiques hors délai ; 8 sur le progiciel, patchés par l’éditeur qui s’y connecte via un compte partagé."
+      ]
+    ]
+  },
+  {
+    "source_slide": 6,
+    "source_representation": "Tableau de formes textuelles",
+    "headers": [
+      "ID",
+      "Source / date",
+      "Constat"
+    ],
+    "rows": [
+      [
+        "P06",
+        "Test d’intrusion · 06/2026",
+        "API bancassurance : une banque partenaire peut consulter les contrats d’une autre banque ; aucun retest."
+      ],
+      [
+        "P07",
+        "Rapport antifraude · 11/2026",
+        "1 900 déclarations auto suspectes en 2026 contre 1 350 en 2025 (photos réutilisées ou générées par IA) ; contrôle par échantillonnage."
+      ],
+      [
+        "P08",
+        "Contrat centre d’appels · 2026",
+        "Prestataire à l’étranger pouvant modifier les coordonnées bancaires des assurés ; pas de clause d’audit sécurité."
+      ],
+      [
+        "P09",
+        "Rapport SOC · 10/2026",
+        "Supervision 24/7 ; journaux cloud et portail intermédiaires non intégrés ; délai moyen de qualification : 4 h."
+      ],
+      [
+        "P10",
+        "Entretien conformité · 11/2026",
+        "Transfert vers le centre d’appels à l’étranger : autorisation CNDP non retrouvée ; déclarations CNDP à jour pour le siège seulement."
+      ]
+    ]
+  },
+  {
+    "source_slide": 7,
+    "source_representation": "Tableau de formes textuelles",
+    "headers": [
+      "ID",
+      "Source",
+      "Observation"
+    ],
+    "rows": [
+      [
+        "P11",
+        "Rapport exploitation",
+        "Progiciel répliqué toutes les 30 min vers Rabat ; GED cloud sauvegardée par l’hébergeur (contrat non vérifié)."
+      ],
+      [
+        "P12",
+        "Audit sauvegardes",
+        "Sauvegardes gérées via l’annuaire ; copies cloud supprimables par les admins cloud ; immutabilité non démontrée."
+      ],
+      [
+        "P13",
+        "PV test PRA · 03/2026",
+        "Bascule du progiciel en 12 h ; perte mesurée : 1 h. GED cloud testée par l’hébergeur (rapport fourni) ; appli mobile hors test."
+      ],
+      [
+        "P14",
+        "Entretien métiers",
+        "Interruption maximale déclarée : déclaration de sinistre 8 h, règlements 24 h, émission de contrats 48 h. Perte tolérée : 30 min, 1 h et 4 h."
+      ],
+      [
+        "P15",
+        "Procédure de crise",
+        "Cellule de crise définie ; pas de procédure d’information ni des intermédiaires ni des autorités ; dernier exercice : 2023."
+      ]
+    ]
+  },
+  {
+    "source_slide": 8,
+    "source_representation": "Tableau de formes textuelles",
+    "headers": [
+      "ID",
+      "Fait observé",
+      "Conséquence constatée"
+    ],
+    "rows": [
+      [
+        "I01",
+        "1 attaque par rançongiciel chez un agent général (poste hors domaine)",
+        "Portail non atteint ; agence arrêtée 3 jours ; impact compagnie non chiffré."
+      ],
+      [
+        "I02",
+        "14 règlements de sinistres détournés (changement frauduleux de RIB)",
+        "520 kMAD nets ; 6 cas via le centre d’appels, 5 via l’appli, 3 non déterminés."
+      ],
+      [
+        "I03",
+        "1 saturation malveillante de l’application mobile",
+        "3 h d’indisponibilité ; 45 kMAD de coûts."
+      ],
+      [
+        "I04",
+        "1 espace de stockage de la GED exposé publiquement",
+        "8 200 documents (≈ 2 500 assurés) exposés pendant 19 jours ; consultation non établie."
+      ],
+      [
+        "I05",
+        "4 signalements d’intermédiaires (connexions inhabituelles)",
+        "1 compte compromis confirmé ; 300 contrats consultés ; enquête en cours."
+      ]
+    ]
+  },
+  {
+    "source_slide": 9,
+    "source_representation": "Tableau de formes textuelles",
+    "headers": [
+      "Poste",
+      "Donnée indicative",
+      "Précaution"
+    ],
+    "rows": [
+      [
+        "Indisponibilité appli / portail",
+        "30 kMAD / heure",
+        "Coût net estimé ; exclut les déclarations simplement différées."
+      ],
+      [
+        "Interruption du progiciel central",
+        "120 kMAD / heure",
+        "Coûts métiers et IT ; éviter le double comptage avec l’appli et le portail."
+      ],
+      [
+        "Réponse à incident majeur",
+        "300 à 800 kMAD / événement",
+        "Investigation, assistance, remédiation initiale."
+      ],
+      [
+        "Fraude au règlement de sinistre",
+        "15 à 80 kMAD / cas",
+        "Perte nette par cas ; historique I02 comme point de calibration."
+      ],
+      [
+        "Exposition de données",
+        "50 à 150 MAD / dossier concerné",
+        "Gestion et information des assurés ; pas de sanction présumée."
+      ]
+    ]
+  },
+  {
+    "source_slide": 10,
+    "source_representation": "Tableau de formes textuelles, deux couples mesure/coût par ligne",
+    "headers": [
+      "Mesure candidate",
+      "kMAD",
+      "Mesure candidate",
+      "kMAD"
+    ],
+    "rows": [
+      [
+        "EDR et SOC étendus (cloud, portail)",
+        "380",
+        "MFA portail intermédiaires et PAM",
+        "450"
+      ],
+      [
+        "Double validation règlements / RIB",
+        "160",
+        "Durcissement et gestion des correctifs",
+        "260"
+      ],
+      [
+        "Sécurité API bancassurance / retests",
+        "300",
+        "Antifraude sinistres (images, scoring)",
+        "600"
+      ],
+      [
+        "Gestion de la posture cloud (CSPM)",
+        "250",
+        "Protection DDoS de l’appli mobile",
+        "200"
+      ],
+      [
+        "Sauvegardes immuables / test restauration",
+        "520",
+        "Exercice de crise cyber et PRA",
+        "150"
+      ],
+      [
+        "Sécurité des intermédiaires (charte, postes)",
+        "220",
+        "Audit tiers, contrats et conformité CNDP",
+        "180"
+      ]
+    ]
+  },
+  {
+    "source_slide": 21,
+    "source_representation": "Tableau natif DrawingML",
+    "headers": [
+      "Critère",
+      "Pts",
+      "Attendu"
+    ],
+    "rows": [
+      [
+        "Établissement du contexte",
+        "2",
+        "Périmètre, critères, réglementation et acceptabilité"
+      ],
+      [
+        "Identification",
+        "3",
+        "Actifs, dépendances, scénarios et traçabilité"
+      ],
+      [
+        "Analyse",
+        "4",
+        "Cotations, preuves, confiance et quantification"
+      ],
+      [
+        "Évaluation",
+        "3",
+        "Comparaison, priorités et décision de poursuivre"
+      ],
+      [
+        "Traitement et PRA cyber",
+        "4",
+        "Mesures, budget, reprise, risques résiduels cibles"
+      ],
+      [
+        "Acceptation",
+        "1",
+        "Propriétaires, conditions, arbitrages"
+      ],
+      [
+        "Communication, surveillance et revue",
+        "1",
+        "Consultation, KRI et déclencheurs de revue"
+      ],
+      [
+        "Soutenance et maîtrise individuelle",
+        "2",
+        "Clarté, argumentation et maîtrise des quatre membres"
+      ]
+    ]
+  }
+]

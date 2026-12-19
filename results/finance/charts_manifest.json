@@ -1,0 +1,45 @@
+{
+  "charts": [
+    {
+      "file": "results/finance/charts/distribution_pertes_annuelles.png",
+      "sha256": "ad7a71d5da6b2c4dc91c3cbabdd9cada3400f2b7e892e64eb9d2a4d0c357a20d",
+      "title": "Distribution des pertes annuelles"
+    },
+    {
+      "file": "results/finance/charts/distribution_pertes_annuelles.svg",
+      "sha256": "6a32a1366ebdbcdb38cc55bde7f6fe77be93047996e468949281997d3d8425f1",
+      "title": "Distribution des pertes annuelles"
+    },
+    {
+      "file": "results/finance/charts/depassement_annuel.png",
+      "sha256": "e4ebd49be307b29736c5b7ab9f13e7f2a716398d319cf63295c97b013667fbbe",
+      "title": "Probabilités de dépassement annuel"
+    },
+    {
+      "file": "results/finance/charts/depassement_annuel.svg",
+      "sha256": "4bd34e89156f55f24ce897433da6a33a93b78baee854bd17eafc0226dcf681ea",
+      "title": "Probabilités de dépassement annuel"
+    },
+    {
+      "file": "results/finance/charts/sensibilite_ale.png",
+      "sha256": "8f7997c12d58b157013b32c24a229f486c25ffbf4bea78c2f6f561d0f744dd67",
+      "title": "Sensibilité des espérances annuelles"
+    },
+    {
+      "file": "results/finance/charts/sensibilite_ale.svg",
+      "sha256": "f71f35e6f76699bd157c3ffed3fa20b430d79ef09bc19241f0338f19935f7c94",
+      "title": "Sensibilité des espérances annuelles"
+    },
+    {
+      "file": "results/finance/charts/sensibilite_p95.png",
+      "sha256": "622931bbc946b0093507de5d4289637fe71352e4e5b450f70befaa78df3aac62",
+      "title": "Sensibilité du percentile95 annuel"
+    },
+    {
+      "file": "results/finance/charts/sensibilite_p95.svg",
+      "sha256": "e4ab27f8e4395735567715c9e12569dbdf53458ad74f16e006dd8e81063ced6c",
+      "title": "Sensibilité du percentile95 annuel"
+    }
+  ],
+  "visual_inspection": "À consigner après affichage réel, pas créée par ce script"
+}

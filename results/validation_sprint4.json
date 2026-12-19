@@ -1,0 +1,366 @@
+{
+  "date": "2026-12-18",
+  "case_cutoff": "2026-11-30",
+  "checks_passed": 70,
+  "checks_total": 70,
+  "scope": "Contrôles de données, calculs, supports et rejeu numérique ; aucune validation empirique des paramètres, décision d’acceptation ou certification juridique.",
+  "reproduction_success": true,
+  "checks": [
+    {
+      "check": "Original inchangé",
+      "passed": true,
+      "evidence": "SHA-256 conservé depuis Sprint1"
+    },
+    {
+      "check": "Sources financières/P/I et critères préservés",
+      "passed": true,
+      "evidence": "Empreintes au début du Sprint4 ; aucune estimation substituée aux faits"
+    },
+    {
+      "check": "Historique Sprint3 archivé",
+      "passed": true,
+      "evidence": "État et registres avant ajout financier"
+    },
+    {
+      "check": "Critères figés conservés",
+      "passed": true,
+      "evidence": "Aucun changement de seuil après calculs financiers"
+    },
+    {
+      "check": "Horizon annuel explicite",
+      "passed": true,
+      "evidence": "Historique12 mois relatif séparé de la prévision"
+    },
+    {
+      "check": "Unités explicites",
+      "passed": true,
+      "evidence": "1 kMAD=1 000 MAD ; ARO en événements/an"
+    },
+    {
+      "check": "Deux modèles actuels exécutés",
+      "passed": true,
+      "evidence": "Pas une troisième ALE autonome R12 ni résiduel cible"
+    },
+    {
+      "check": "Entrées et script identifiés",
+      "passed": true,
+      "evidence": "Résultats liés à la version réellement exécutée"
+    },
+    {
+      "check": "16 fiches paramétrées",
+      "passed": true,
+      "evidence": "Chaque entrée matérielle a source, valeur/plage, rationale, qualité et sensibilité"
+    },
+    {
+      "check": "Événements et dépendances documentés",
+      "passed": true,
+      "evidence": "Cas, campagnes, cœur, branche de récupération séparés"
+    },
+    {
+      "check": "Historique I02 conservé",
+      "passed": true,
+      "evidence": "6 centre/5 mobile/3 inconnus ; une population, nombre de campagnes inconnu"
+    },
+    {
+      "check": "Moyenne historique par cas",
+      "passed": true,
+      "evidence": "37,142857 kMAD/cas ; pas SLE520"
+    },
+    {
+      "check": "SLE R02 recomputée",
+      "passed": true,
+      "evidence": "Durée totale attendue47 h ×120 ; pas de durée R12 additionnée"
+    },
+    {
+      "check": "ARO R02 distincte de p",
+      "passed": true,
+      "evidence": "Gamma-Poisson, ARO0,454835 épisodes/an, p35 %"
+    },
+    {
+      "check": "SLE R05 recomputée",
+      "passed": true,
+      "evidence": "Espérance future42,38095 différente du mode historique37,142857"
+    },
+    {
+      "check": "ARO R05 calibrée et incertaine",
+      "passed": true,
+      "evidence": "Prior subjectif2/0,25 +14/1 ; pas14 futurs cas imposés"
+    },
+    {
+      "check": "ALE analytiques recomputées",
+      "passed": true,
+      "evidence": "SLE×ARO avec unité d’événement cohérente"
+    },
+    {
+      "check": "Conversion MAD/kMAD exacte",
+      "passed": true,
+      "evidence": "Pas d’échelle×1 000 omise ou appliquée deux fois"
+    },
+    {
+      "check": "F03 non ajouté au central",
+      "passed": true,
+      "evidence": "F02 inclut IT : faute de ventilation, aucun supplément F03 ; F01 exclu"
+    },
+    {
+      "check": "Allocation F03 conditionnelle calculée",
+      "passed": true,
+      "evidence": "0/50/100 % réellement supplémentaires, autres paramètres centraux constants"
+    },
+    {
+      "check": "Paramètres sources sans plafond50",
+      "passed": true,
+      "evidence": "Fourchette F04 ; seuil P03 n’est pas plafond général"
+    },
+    {
+      "check": "R02 :200 000 années à graine fixée",
+      "passed": true,
+      "evidence": "Vecteurs complets, tirages annuels, zéro événement possible"
+    },
+    {
+      "check": "R02 :échantillons intacts",
+      "passed": true,
+      "evidence": "Empreintes JSON et gzip des valeurs sauvegardées"
+    },
+    {
+      "check": "R02 :valeurs finies non négatives",
+      "passed": true,
+      "evidence": "Pas de NaN, perte négative ou fréquence non entière"
+    },
+    {
+      "check": "R02 :statistiques recomputées",
+      "passed": true,
+      "evidence": "Relecture des échantillons ; moyenne, médiane et écart type"
+    },
+    {
+      "check": "R02 :percentiles ordonnés et corrects",
+      "passed": true,
+      "evidence": "Interpolation type7 et ordre médiane/P90/P95/P99/max observé"
+    },
+    {
+      "check": "R02 :moyenne cohérente avec ALE",
+      "passed": true,
+      "evidence": "Écart relatif 0.252 %, tolérance max(1 % ALE,5 erreurs standards) et<3 %"
+    },
+    {
+      "check": "R02 :variance cohérente",
+      "passed": true,
+      "evidence": "Second moment analytique incluant les paramètres annuels partagés ; tolérance5 %"
+    },
+    {
+      "check": "R02 :années nulles reconnues",
+      "passed": true,
+      "evidence": "Aucune perte d’un événement facturée à une année sans événement"
+    },
+    {
+      "check": "R02 :espérance fréquence cohérente",
+      "passed": true,
+      "evidence": "ARO simulée et ARO analytique<3 %"
+    },
+    {
+      "check": "R02 :queue non plafonnée au P95",
+      "passed": true,
+      "evidence": "Le maximum simulé est lui-même seulement une observation synthétique"
+    },
+    {
+      "check": "R02 :jeux cohérents ordonnés",
+      "passed": true,
+      "evidence": "Bas/central/haut distincts des percentiles ; haut R02 F03 conditionnel"
+    },
+    {
+      "check": "R05 :200 000 années à graine fixée",
+      "passed": true,
+      "evidence": "Vecteurs complets, tirages annuels, zéro événement possible"
+    },
+    {
+      "check": "R05 :échantillons intacts",
+      "passed": true,
+      "evidence": "Empreintes JSON et gzip des valeurs sauvegardées"
+    },
+    {
+      "check": "R05 :valeurs finies non négatives",
+      "passed": true,
+      "evidence": "Pas de NaN, perte négative ou fréquence non entière"
+    },
+    {
+      "check": "R05 :statistiques recomputées",
+      "passed": true,
+      "evidence": "Relecture des échantillons ; moyenne, médiane et écart type"
+    },
+    {
+      "check": "R05 :percentiles ordonnés et corrects",
+      "passed": true,
+      "evidence": "Interpolation type7 et ordre médiane/P90/P95/P99/max observé"
+    },
+    {
+      "check": "R05 :moyenne cohérente avec ALE",
+      "passed": true,
+      "evidence": "Écart relatif 0.102 %, tolérance max(1 % ALE,5 erreurs standards) et<3 %"
+    },
+    {
+      "check": "R05 :variance cohérente",
+      "passed": true,
+      "evidence": "Second moment analytique incluant les paramètres annuels partagés ; tolérance5 %"
+    },
+    {
+      "check": "R05 :années nulles reconnues",
+      "passed": true,
+      "evidence": "Aucune perte d’un événement facturée à une année sans événement"
+    },
+    {
+      "check": "R05 :espérance fréquence cohérente",
+      "passed": true,
+      "evidence": "ARO simulée et ARO analytique<3 %"
+    },
+    {
+      "check": "R05 :queue non plafonnée au P95",
+      "passed": true,
+      "evidence": "Le maximum simulé est lui-même seulement une observation synthétique"
+    },
+    {
+      "check": "R05 :jeux cohérents ordonnés",
+      "passed": true,
+      "evidence": "Bas/central/haut distincts des percentiles ; haut R02 F03 conditionnel"
+    },
+    {
+      "check": "Bornes de coût R02 respectées",
+      "passed": true,
+      "evidence": "Seul coût horaire effectif90–150 ×durée totale, pas supplément caché"
+    },
+    {
+      "check": "Durées et branches R02 cohérentes",
+      "passed": true,
+      "evidence": "Support total12–168 h/épisode ; branche jamais comptée comme épisode supplémentaire"
+    },
+    {
+      "check": "Pas de dépassement calendaire dans tirages livrés",
+      "passed": true,
+      "evidence": "Sans dates simulées : ce contrôle ne prouve pas absence de chevauchement réel, hypothèse documentée"
+    },
+    {
+      "check": "Bornes nettes par cas R05 respectées",
+      "passed": true,
+      "evidence": "15–80 kMAD/cas ; aucun ajout de réponse majeur/campagne au paiement central"
+    },
+    {
+      "check": "Répétition exacte de14/520 non imposée",
+      "passed": true,
+      "evidence": "Fréquence et gravité aléatoires ;520 est calibration historique"
+    },
+    {
+      "check": "Dix facteurs et13 variantes exécutés",
+      "passed": true,
+      "evidence": "Espérance OAT et queues : dispersions, gravité partagée, dépendance, campagnes, support"
+    },
+    {
+      "check": "Espérances des variantes cohérentes",
+      "passed": true,
+      "evidence": "Écarts comparés à la précision Monte-Carlo ; aucune différence matérielle inexpliquée"
+    },
+    {
+      "check": "Campagnes et cas ont même ALE",
+      "passed": true,
+      "evidence": "4,2667 campagnes/an ×127,1429 kMAD/campagne ; pas14 campagnes historiques"
+    },
+    {
+      "check": "Queue campagnes augmente",
+      "passed": true,
+      "evidence": "Comparaison à même espérance et50k tirages ; effet structurel visible"
+    },
+    {
+      "check": "Dépendance R02 intégrée analytiquement",
+      "passed": true,
+      "evidence": "Moyennes marginales conservées ; E[lambda×gravité] augmente par covariance"
+    },
+    {
+      "check": "Quantiles variantes cohérents",
+      "passed": true,
+      "evidence": "Tous les modèles alternatifs, pas seulement les deux centraux"
+    },
+    {
+      "check": "Script exécuté à nouveau avec succès",
+      "passed": true,
+      "evidence": "Même Python et graines, nouvelle exécution réelle complète"
+    },
+    {
+      "check": "Huit sorties numériques reproduites à l’identique",
+      "passed": true,
+      "evidence": "Deux200k +treize50k, résultats et échantillons ; comparaison binaire, pas simple réemploi du fichier"
+    },
+    {
+      "check": "CDF exactes aux abscisses sélectionnées",
+      "passed": true,
+      "evidence": "Valeurs répétées à zéro traitées au bord droit, aucune masse omise"
+    },
+    {
+      "check": "Quatre graphiques PNG/SVG livrés",
+      "passed": true,
+      "evidence": "Distribution, dépassement, sensibilité ALE et P95, fichiers réels"
+    },
+    {
+      "check": "Quatre PNG réellement inspectés",
+      "passed": true,
+      "evidence": "Revue consignée après affichage, pas créée par génération"
+    },
+    {
+      "check": "Dépendances et versions documentées",
+      "passed": true,
+      "evidence": "Moteur standard Python séparé des dépendances graphiques locales"
+    },
+    {
+      "check": "Cotations ordinales conservées sans altération",
+      "passed": true,
+      "evidence": "Seuls champs financiers et avertissement courant ajoutés ; aucun score/rang/critère changé"
+    },
+    {
+      "check": "Champs financiers reliés aux résultats",
+      "passed": true,
+      "evidence": "Une seule valeur ALE par modèle dans JSON central, overlay et registre"
+    },
+    {
+      "check": "R12 sans ALE autonome",
+      "passed": true,
+      "evidence": "Branche conditionnelle25 %, pas le p annuel global du scénarioR12"
+    },
+    {
+      "check": "Aucune cible financière ou agrégation",
+      "passed": true,
+      "evidence": "Ni portefeuille de risques ni retour sur traitement prématuré"
+    },
+    {
+      "check": "Écart de probabilité R05 explicitement rapproché",
+      "passed": true,
+      "evidence": "Divergence au-delà du hautAR05 antérieur documentée ; V5 inchangé, confiance financièreC"
+    },
+    {
+      "check": "Hypothèses et décisions antérieures préservées",
+      "passed": true,
+      "evidence": "Ajouts H32–H40, AF01–AF16 etD36–D44 après l’historique"
+    },
+    {
+      "check": "52 exigences suivies",
+      "passed": true,
+      "evidence": "Finance terminée, traitements/cibles/deck encore à venir"
+    },
+    {
+      "check": "Manuel et rapport réellement présents",
+      "passed": true,
+      "evidence": "Équations, hypothèses, paramètres, distributions, dépendances, supports, graines, instructions"
+    },
+    {
+      "check": "Unités, limites et percentile expliqués",
+      "passed": true,
+      "evidence": "Vérité du modèle et précision de calcul séparées"
+    },
+    {
+      "check": "État courant et prochaine limite explicites",
+      "passed": true,
+      "evidence": "Pas de choix de traitement, résiduel cible ou présentation commencé"
+    }
+  ],
+  "material_limits": [
+    "Fréquence centrale, prior fraude, formes de gravité et dépendances sont hypothèsesC",
+    "Une année de fraude agrégée, aucun regroupement ni montant individuel observé",
+    "Coûts horaires linéaires et supports de queue synthétiques, pas plafonds réels",
+    "Aucune cible résiduelle ni somme de portefeuille"
+  ]
+}

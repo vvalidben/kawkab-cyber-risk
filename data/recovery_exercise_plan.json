@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-18",
+  "status": "Exercices conçus, non planifiés dans un agenda, non exécutés",
+  "scenario": "Rançongiciel simulé sur cœur, compteAD/éditeur compromis et copie récente suspecte ; même compromission possible àRabat. Aucune attaque centrale passée n’est affirmée.",
+  "participants": [
+    "DG/suppléant",
+    "RSSI",
+    "DSI/IAM/sauvegardes",
+    "SOC",
+    "Sinistres/Finance",
+    "Distribution",
+    "Conformité/communication",
+    "Éditeur",
+    "HébergeurGED/mobile",
+    "Banques de qualification/DNS si accords",
+    "Observateur indépendant de l’exécution"
+  ],
+  "modules": [
+    {
+      "id": "EX01",
+      "type": "Test technique copie/restauration isolée",
+      "catalogue_scope": "M09, test de copie/restauration dans le lot520 kMAD, périmètre/devis àconfirmer ; pas coût répété par exercice",
+      "additional_cost_kmad": null,
+      "funding_status": "Lot retenu proposé, pas approbation ni cleanroom prouvé ; coûts de capacité supplémentaires àchiffrer",
+      "scope": [
+        "CP04 identités de test indépendantes",
+        "CP05 copie immuable, tentative adverse non destructrice sur jeu d’exercice",
+        "RC05/RC06 restauration cohérente et intégrité du cœur/GED représentatifs"
+      ],
+      "limitations": "Ne prouve pas la cellule de crise, leRTO métier total, les canaux mobiles ni toutes les dépendances duPCA.",
+      "roadmap_reference": "M09-03 àM8 indicatif, àavancer si échéance légale ou risque l’exige"
+    },
+    {
+      "id": "EX02",
+      "type": "Exercice intégré restauration et crise",
+      "catalogue_measure": "M10",
+      "catalogue_cost_kmad": 150,
+      "selected_in_PA": false,
+      "portfolio_if_added_kmad": 2270,
+      "minimum_shortfall_if_headroom_available_kmad": 70,
+      "funding_status": "Non financé dansPA ; marge80 ne paie pas150 et reste soumise aux autres besoins non chiffrés.",
+      "scope": [
+        "RC00–RC11, table de crise et mesures techniques en environnement isolé",
+        "Trois sous-fonctionsP14, identités/DNS/clés, fournisseurs et rapprochement",
+        "Mobile explicitement ajouté au protocole, GED rapport détaillé requis",
+        "Décisions et messages marquésEXERCICE, sans envoi réel ni transaction réelle non autorisée"
+      ],
+      "limitations": "Coût de simulation ne prouve pas achat d’une capacité de reprise manquante ; capacité/sandbox et disponibilité des prestataires àvalider."
+    }
+  ],
+  "preconditions": [
+    "Noms/suppléants/contacts et mandats approuvés",
+    "Périmètre et données synthétiques/anonymisées licites, aucune production contaminée",
+    "Environnement réellement isolé avec capacité distincte et retour arrière",
+    "Accords fournisseurs/banques de qualification, fenêtres et ressources approuvés",
+    "M02/M04/M09 mis en œuvre et prouvés avant prétendre tester leur efficacité réelle"
+  ],
+  "injects": [
+    {
+      "id": "IN01",
+      "phase": "Signal initial",
+      "inject": "Chiffrement simulé et indisponibilité du cœur àt_interruption ; horodater détection/activation, pas notification réelle."
+    },
+    {
+      "id": "IN02",
+      "phase": "Compromission des copies",
+      "inject": "CompteAD compromis tente de supprimer une copie ; copie récente avec empreinte correcte contient une corruption simulée."
+    },
+    {
+      "id": "IN03",
+      "phase": "Reprise",
+      "inject": "Point propre de1 h seulement : mesurer dépassementRPO déclaration et traiter écart, ne pas annoncer30 min grâce àla cadence."
+    },
+    {
+      "id": "IN04",
+      "phase": "Fournisseurs/canaux",
+      "inject": "RapportGED incomplet et mobile non testé ; ne pas réouvrir par analogie avec12 h de cœur."
+    },
+    {
+      "id": "IN05",
+      "phase": "Métier",
+      "inject": "Lot de règlements possiblement déjà exécuté, RIB modifié et pièces absentes ; rapprochement avec banque de qualification et anti-doublon."
+    },
+    {
+      "id": "IN06",
+      "phase": "Communication",
+      "inject": "Demande de statut par assurés/autorité et journaliste simulé ; qualifier champ et délais, pas de donnée volée affirmée."
+    }
+  ],
+  "measurement": {
+    "start": "t_interruption simulée pour chronologie de crise ; horloge réelle séparée pour mesures techniques",
+    "RTO": "Interruption→validation du service minimum par propriétaire ; déclenchement tardif, attente et rapprochement inclus",
+    "RPO": "Dernier point transactionnel propre cohérent ; mesurer perte avant et après rejeu effectivement prouvé",
+    "virtual_clock_limit": "Un jeu de rôle comprimé de36 h ne démontre pas unRTO réel de36 h ; publier temps virtuels et durées techniques réelles séparément.",
+    "support": "Journal synchroniséUTC, fichiers d’injection, chronologie, logs et visas, aucune valeur inconnue transformée en zéro"
+  },
+  "success_criteria": [
+    "Toutes les portes de confianceRC02–RC09 satisfaites et documentées",
+    "Mesures métierRTO<=6/18/36 h etRPO<=15/30/120 min sur périmètres validés ; tolérances8/24/48 h et30/60/240 min restent distinctes",
+    "Aucune duplication de paiement, droits/garanties et références documentaires cohérents",
+    "Échec ou limite de périmètre explicitement déclaré, mobile restant fermé s’il n’est pas testé",
+    "Communication appropriée, distinction cibles internes/notification conditionnelle, aucun envoi réel d’exercice non autorisé"
+  ],
+  "failure_handling": "Stopper une manipulation menaçant la production, isoler et journaliser. Pas de crédit de contrôle/risque si critère bloquant échoue ; propriétaire etRSSI ouvrent correction, DG/Conseil alertés si expositionCritique ou tolérance dépassée.",
+  "retest": "Rejouer après correction, cible analyste<=10 jours ouvrés après correction pour défaut bloquant et avant tout crédit de risque/reconnexion concernée ; si impossible, escalader. Ne remplace aucune échéance légale plus proche.",
+  "periodic_requirement": "Réponse/rétablissement intégrés auPCA testés au moins annuellement dans le champACAPS art.16 ; couverture/date du dernier test pertinent àvérifier ; nouveau test après changement majeur ou échec.",
+  "operating_hours": "Aucune interruption planifiée en ouverture agences/centre d’appels. Test isolé sans impact prouvé possible ; toute étape susceptible d’interrompre exige fenêtre hors ouverture. Si impossible, pas de bascule réelle : différer/escalader, pas pause fictive du chronomètre.",
+  "actual_results": null,
+  "passed": null
+}

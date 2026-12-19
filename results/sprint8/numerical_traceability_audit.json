@@ -1,0 +1,1323 @@
+{
+  "date": "2026-12-19",
+  "scope": "Audit de calcul et de cohérence documentaire, pas validation empirique ni note d’examen.",
+  "checks_passed": 263,
+  "checks_total": 263,
+  "checks": [
+    {
+      "check": "Source originale inchangée",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Barème de complétude : huit critères, total 20",
+      "passed": true,
+      "detail": "Aucune note de soutenance prédite."
+    },
+    {
+      "check": "R01 à R12 uniques",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Événements et frontières distincts",
+      "passed": true,
+      "detail": "L’unicité textuelle complète la revue humaine, sans la remplacer."
+    },
+    {
+      "check": "Critères v1 préservés",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Prix intégraux et IDs catalogue",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Budget PA recomputé sans double charge",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Conversion MAD et marge",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Coûts inconnus conservés inconnus",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "M10 non financé et dépassement exact",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Feuille de route : mêmes sept lots et mêmes prix",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Option PA : somme indépendante",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Option PB : somme indépendante",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Option PC : somme indépendante",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Fenêtres et T0 conditionnels",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Références de dépendances existantes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Dépendances sans cycle et jalons dans l’ordre",
+      "passed": true,
+      "detail": "L’ordre intra-mois et les dates précises restent à planifier avant engagement."
+    },
+    {
+      "check": "Horizon des travaux dans les douze mois",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R01 : source / P / I / scénario",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R01 inherent low : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R01 inherent central : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R01 inherent high : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R01 current low : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R01 current central : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R01 current high : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R01 target low : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R01 target central : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R01 target high : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R01 : états identiques entre registres",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R01 : rang cohérent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R01 : traitement / budget / feuille de route",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R01 : tests cibles référencés",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R01 : propriétaire et acceptation non signée",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R01 : autorité suit la borne haute",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R01 : KRI relié et documenté",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R01 : obligations identifiées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R02 : source / P / I / scénario",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R02 inherent low : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R02 inherent central : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R02 inherent high : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R02 current low : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R02 current central : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R02 current high : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R02 target low : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R02 target central : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R02 target high : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R02 : états identiques entre registres",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R02 : rang cohérent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R02 : traitement / budget / feuille de route",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R02 : tests cibles référencés",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R02 : propriétaire et acceptation non signée",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R02 : autorité suit la borne haute",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R02 : KRI relié et documenté",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R02 : obligations identifiées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R03 : source / P / I / scénario",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R03 inherent low : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R03 inherent central : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R03 inherent high : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R03 current low : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R03 current central : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R03 current high : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R03 target low : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R03 target central : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R03 target high : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R03 : états identiques entre registres",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R03 : rang cohérent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R03 : traitement / budget / feuille de route",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R03 : tests cibles référencés",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R03 : propriétaire et acceptation non signée",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R03 : autorité suit la borne haute",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R03 : KRI relié et documenté",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R03 : obligations identifiées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R04 : source / P / I / scénario",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R04 inherent low : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R04 inherent central : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R04 inherent high : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R04 current low : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R04 current central : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R04 current high : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R04 target low : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R04 target central : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R04 target high : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R04 : états identiques entre registres",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R04 : rang cohérent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R04 : traitement / budget / feuille de route",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R04 : tests cibles référencés",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R04 : propriétaire et acceptation non signée",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R04 : autorité suit la borne haute",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R04 : KRI relié et documenté",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R04 : obligations identifiées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R05 : source / P / I / scénario",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R05 inherent low : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R05 inherent central : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R05 inherent high : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R05 current low : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R05 current central : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R05 current high : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R05 target low : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R05 target central : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R05 target high : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R05 : états identiques entre registres",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R05 : rang cohérent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R05 : traitement / budget / feuille de route",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R05 : tests cibles référencés",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R05 : propriétaire et acceptation non signée",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R05 : autorité suit la borne haute",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R05 : KRI relié et documenté",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R05 : obligations identifiées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R06 : source / P / I / scénario",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R06 inherent low : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R06 inherent central : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R06 inherent high : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R06 current low : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R06 current central : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R06 current high : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R06 target low : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R06 target central : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R06 target high : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R06 : états identiques entre registres",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R06 : rang cohérent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R06 : traitement / budget / feuille de route",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R06 : tests cibles référencés",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R06 : propriétaire et acceptation non signée",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R06 : autorité suit la borne haute",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R06 : KRI relié et documenté",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R06 : obligations identifiées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R07 : source / P / I / scénario",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R07 inherent low : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R07 inherent central : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R07 inherent high : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R07 current low : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R07 current central : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R07 current high : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R07 target low : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R07 target central : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R07 target high : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R07 : états identiques entre registres",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R07 : rang cohérent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R07 : traitement / budget / feuille de route",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R07 : tests cibles référencés",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R07 : propriétaire et acceptation non signée",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R07 : autorité suit la borne haute",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R07 : KRI relié et documenté",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R07 : obligations identifiées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R08 : source / P / I / scénario",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R08 inherent low : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R08 inherent central : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R08 inherent high : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R08 current low : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R08 current central : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R08 current high : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R08 target low : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R08 target central : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R08 target high : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R08 : états identiques entre registres",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R08 : rang cohérent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R08 : traitement / budget / feuille de route",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R08 : tests cibles référencés",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R08 : propriétaire et acceptation non signée",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R08 : autorité suit la borne haute",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R08 : KRI relié et documenté",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R08 : obligations identifiées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R09 : source / P / I / scénario",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R09 inherent low : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R09 inherent central : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R09 inherent high : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R09 current low : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R09 current central : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R09 current high : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R09 target low : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R09 target central : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R09 target high : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R09 : états identiques entre registres",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R09 : rang cohérent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R09 : traitement / budget / feuille de route",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R09 : tests cibles référencés",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R09 : propriétaire et acceptation non signée",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R09 : autorité suit la borne haute",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R09 : KRI relié et documenté",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R09 : obligations identifiées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R10 : source / P / I / scénario",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R10 inherent low : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R10 inherent central : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R10 inherent high : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R10 current low : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R10 current central : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R10 current high : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R10 target low : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R10 target central : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R10 target high : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R10 : états identiques entre registres",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R10 : rang cohérent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R10 : traitement / budget / feuille de route",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R10 : tests cibles référencés",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R10 : propriétaire et acceptation non signée",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R10 : autorité suit la borne haute",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R10 : KRI relié et documenté",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R10 : obligations identifiées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R11 : source / P / I / scénario",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R11 inherent low : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R11 inherent central : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R11 inherent high : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R11 current low : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R11 current central : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R11 current high : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R11 target low : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R11 target central : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R11 target high : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R11 : états identiques entre registres",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R11 : rang cohérent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R11 : traitement / budget / feuille de route",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R11 : tests cibles référencés",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R11 : propriétaire et acceptation non signée",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R11 : autorité suit la borne haute",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R11 : KRI relié et documenté",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R11 : obligations identifiées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R12 : source / P / I / scénario",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R12 inherent low : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R12 inherent central : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R12 inherent high : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R12 current low : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R12 current central : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R12 current high : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R12 target low : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R12 target central : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R12 target high : V, max I, score et planchers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R12 : états identiques entre registres",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R12 : rang cohérent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R12 : traitement / budget / feuille de route",
+      "passed": true,
+      "detail": "R12 : M04/M12 restent des prérequis financés ; seuls M02/M07/M09 portent le crédit de vraisemblance, sans bénéfice chiffré des audits."
+    },
+    {
+      "check": "R12 : tests cibles référencés",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R12 : propriétaire et acceptation non signée",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R12 : autorité suit la borne haute",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R12 : KRI relié et documenté",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R12 : obligations identifiées",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Bandes actuelles exactes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Bandes cibles exactes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Aucun KRI non mesuré réputé vert",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "PRA conçu et jamais réputé prêt ou exécuté",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Aucune restauration sûre présumée",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Capacités proposées seulement liées aux lots PA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "M10 et ressources inconnues explicites",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Reproduction réelle : R02_results.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Reproduction réelle : R05_results.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Reproduction réelle : model_results.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Reproduction réelle : sensitivity_ale.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Reproduction réelle : sensitivity_tail.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Reproduction réelle : chart_data.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Reproduction réelle : annual_samples_R02.json.gz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Reproduction réelle : annual_samples_R05.json.gz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R02 : ARO / SLE / ALE indépendantes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R02 : 200 000 valeurs finies",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R02 : moyenne, médiane, P90, P95 et P99",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R02 : écart de moyenne dans la précision MC",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R02 : P95 inférieur au maximum simulé",
+      "passed": true,
+      "detail": "Type 7 par interpolation, pas plafond ni intervalle de confiance."
+    },
+    {
+      "check": "R02 : masse à zéro cohérente",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R05 : ARO / SLE / ALE indépendantes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R05 : 200 000 valeurs finies",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R05 : moyenne, médiane, P90, P95 et P99",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R05 : écart de moyenne dans la précision MC",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R05 : P95 inférieur au maximum simulé",
+      "passed": true,
+      "detail": "Type 7 par interpolation, pas plafond ni intervalle de confiance."
+    },
+    {
+      "check": "R05 : masse à zéro cohérente",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Double comptage explicitement évité",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Pas de baisse financière cible inventée",
+      "passed": true,
+      "detail": ""
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "current_counts": {
+    "Élevé": 7,
+    "Critique": 5
+  },
+  "target_counts": {
+    "Modéré": 1,
+    "Critique": 3,
+    "Élevé": 8
+  },
+  "selected_total_kmad": 2120,
+  "headroom_kmad": 80,
+  "current_accepted": [],
+  "target_accepted": [],
+  "DP1": "Conditionnel pour planifier, pas accepter",
+  "DP2": "Non, acceptabilité non démontrée"
+}

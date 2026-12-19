@@ -1,0 +1,46 @@
+{
+  "source_slide": 21,
+  "criteria": [
+    {
+      "criterion": "Établissement du contexte",
+      "points": 2,
+      "expectation_verbatim": "Périmètre, critères, réglementation et acceptabilité"
+    },
+    {
+      "criterion": "Identification",
+      "points": 3,
+      "expectation_verbatim": "Actifs, dépendances, scénarios et traçabilité"
+    },
+    {
+      "criterion": "Analyse",
+      "points": 4,
+      "expectation_verbatim": "Cotations, preuves, confiance et quantification"
+    },
+    {
+      "criterion": "Évaluation",
+      "points": 3,
+      "expectation_verbatim": "Comparaison, priorités et décision de poursuivre"
+    },
+    {
+      "criterion": "Traitement et PRA cyber",
+      "points": 4,
+      "expectation_verbatim": "Mesures, budget, reprise, risques résiduels cibles"
+    },
+    {
+      "criterion": "Acceptation",
+      "points": 1,
+      "expectation_verbatim": "Propriétaires, conditions, arbitrages"
+    },
+    {
+      "criterion": "Communication, surveillance et revue",
+      "points": 1,
+      "expectation_verbatim": "Consultation, KRI et déclencheurs de revue"
+    },
+    {
+      "criterion": "Soutenance et maîtrise individuelle",
+      "points": 2,
+      "expectation_verbatim": "Clarté, argumentation et maîtrise des quatre membres"
+    }
+  ],
+  "recomputed_total": 20
+}

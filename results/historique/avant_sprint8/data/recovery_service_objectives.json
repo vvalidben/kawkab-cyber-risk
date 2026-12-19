@@ -1,0 +1,208 @@
+{
+  "source_facts": {
+    "replication_interval_minutes": 30,
+    "tested_core_failover_hours": 12,
+    "tested_data_loss_minutes": 60,
+    "sources": [
+      "P11",
+      "P13",
+      "P14"
+    ],
+    "source_slide": 7
+  },
+  "objectives": [
+    {
+      "service_id": "SV01",
+      "service_name": "Déclarer et instruire les sinistres",
+      "process_slice": "Déclaration uniquement, pas instruction complète",
+      "business_owner": "Direction sinistres",
+      "maximum_tolerable_interruption_hours": 8,
+      "tolerated_data_loss_minutes": 30,
+      "source": "P14, slide7, besoin déclaré non validation formelle",
+      "proposed_RTO_hours": 6,
+      "proposed_RPO_minutes": 15,
+      "RTO_headroom_hours": 2,
+      "RPO_headroom_minutes": 15,
+      "rationale": "Réserve de25 % de l’interruption tolérée pour aléas après service minimum validé ; objectif de perte inférieur de moitié àla tolérance pour reconstruction et rapprochement. Convention d’analyste, pas BIA approuvée.",
+      "business_asset_ids": [
+        "B01",
+        "B02",
+        "B03",
+        "B06"
+      ],
+      "supporting_asset_ids": [
+        "T01",
+        "T02",
+        "T03",
+        "T06",
+        "T07",
+        "T08",
+        "T09",
+        "T10",
+        "T11",
+        "T12",
+        "T15",
+        "T17",
+        "T18",
+        "T20",
+        "T21"
+      ],
+      "provider_ids": [
+        "PR01",
+        "PR02",
+        "PR03",
+        "PR04",
+        "PR05",
+        "PR07",
+        "PR08",
+        "PR09"
+      ],
+      "observed_platform_failover_hours": 12,
+      "observed_test_data_loss_minutes": 60,
+      "observed_safe_business_RTO_hours": null,
+      "conditional_test_vs_max_interruption_hours": 4,
+      "conditional_test_vs_tolerated_loss_minutes": 30,
+      "test_vs_proposed_RTO_hours": 6,
+      "test_vs_proposed_RPO_minutes": 45,
+      "comparison_limit": "Comparaison arithmétique seulement si le même périmètre de données/service est couvert. P13 est bascule du progiciel, pas preuve de retour métier après compromission.",
+      "capability_status": "Non démontrée pour reprise cyber ; objectifs àfaire approuver et tester",
+      "minimum_service": "Transactions de la fonction ci-dessus acceptées, contrôlées et persistées de manière fiable ; une base démarrée ou une page accessible ne suffit pas."
+    },
+    {
+      "service_id": "SV02",
+      "service_name": "Modifier les coordonnées de paiement et régler les sinistres",
+      "process_slice": "Paiement, pas délai propre du changement RIB",
+      "business_owner": "Direction sinistres",
+      "maximum_tolerable_interruption_hours": 24,
+      "tolerated_data_loss_minutes": 60,
+      "source": "P14, slide7, besoin déclaré non validation formelle",
+      "proposed_RTO_hours": 18,
+      "proposed_RPO_minutes": 30,
+      "RTO_headroom_hours": 6,
+      "RPO_headroom_minutes": 30,
+      "rationale": "Réserve de25 % de l’interruption tolérée pour aléas après service minimum validé ; objectif de perte inférieur de moitié àla tolérance pour reconstruction et rapprochement. Convention d’analyste, pas BIA approuvée.",
+      "business_asset_ids": [
+        "B01",
+        "B03",
+        "B04"
+      ],
+      "supporting_asset_ids": [
+        "T01",
+        "T02",
+        "T03",
+        "T07",
+        "T08",
+        "T09",
+        "T10",
+        "T11",
+        "T12",
+        "T13",
+        "T15",
+        "T17",
+        "T18",
+        "T19",
+        "T20",
+        "T21"
+      ],
+      "provider_ids": [
+        "PR01",
+        "PR02",
+        "PR03",
+        "PR04",
+        "PR05",
+        "PR09",
+        "PR10",
+        "PR11"
+      ],
+      "observed_platform_failover_hours": 12,
+      "observed_test_data_loss_minutes": 60,
+      "observed_safe_business_RTO_hours": null,
+      "conditional_test_vs_max_interruption_hours": -12,
+      "conditional_test_vs_tolerated_loss_minutes": 0,
+      "test_vs_proposed_RTO_hours": -6,
+      "test_vs_proposed_RPO_minutes": 30,
+      "comparison_limit": "Comparaison arithmétique seulement si le même périmètre de données/service est couvert. P13 est bascule du progiciel, pas preuve de retour métier après compromission.",
+      "capability_status": "Non démontrée pour reprise cyber ; objectifs àfaire approuver et tester",
+      "minimum_service": "Transactions de la fonction ci-dessus acceptées, contrôlées et persistées de manière fiable ; une base démarrée ou une page accessible ne suffit pas."
+    },
+    {
+      "service_id": "SV03",
+      "service_name": "Émettre, gérer et consulter les contrats",
+      "process_slice": "Émission des contrats, pas toute la gestion des contrats",
+      "business_owner": "Direction distribution",
+      "maximum_tolerable_interruption_hours": 48,
+      "tolerated_data_loss_minutes": 240,
+      "source": "P14, slide7, besoin déclaré non validation formelle",
+      "proposed_RTO_hours": 36,
+      "proposed_RPO_minutes": 120,
+      "RTO_headroom_hours": 12,
+      "RPO_headroom_minutes": 120,
+      "rationale": "Réserve de25 % de l’interruption tolérée pour aléas après service minimum validé ; objectif de perte inférieur de moitié àla tolérance pour reconstruction et rapprochement. Convention d’analyste, pas BIA approuvée.",
+      "business_asset_ids": [
+        "B01",
+        "B02",
+        "B06"
+      ],
+      "supporting_asset_ids": [
+        "T01",
+        "T02",
+        "T03",
+        "T04",
+        "T05",
+        "T06",
+        "T07",
+        "T08",
+        "T09",
+        "T10",
+        "T11",
+        "T12",
+        "T14",
+        "T15",
+        "T16",
+        "T18",
+        "T21"
+      ],
+      "provider_ids": [
+        "PR01",
+        "PR02",
+        "PR03",
+        "PR05",
+        "PR06",
+        "PR07",
+        "PR09"
+      ],
+      "observed_platform_failover_hours": 12,
+      "observed_test_data_loss_minutes": 60,
+      "observed_safe_business_RTO_hours": null,
+      "conditional_test_vs_max_interruption_hours": -36,
+      "conditional_test_vs_tolerated_loss_minutes": -180,
+      "test_vs_proposed_RTO_hours": -24,
+      "test_vs_proposed_RPO_minutes": -60,
+      "comparison_limit": "Comparaison arithmétique seulement si le même périmètre de données/service est couvert. P13 est bascule du progiciel, pas preuve de retour métier après compromission.",
+      "capability_status": "Non démontrée pour reprise cyber ; objectifs àfaire approuver et tester",
+      "minimum_service": "Transactions de la fonction ci-dessus acceptées, contrôlées et persistées de manière fiable ; une base démarrée ou une page accessible ne suffit pas."
+    }
+  ],
+  "other_services": [
+    {
+      "service_id": "SV04",
+      "RTO_hours": null,
+      "RPO_minutes": null,
+      "reason": "Aucune tolérance propre chiffrée dans le cas ; qualifier dépendance et service minimum, pas importer8/24/48 h."
+    },
+    {
+      "service_id": "SV05",
+      "RTO_hours": null,
+      "RPO_minutes": null,
+      "reason": "Aucune tolérance propre chiffrée dans le cas ; qualifier dépendance et service minimum, pas importer8/24/48 h."
+    },
+    {
+      "service_id": "SV06",
+      "RTO_hours": null,
+      "RPO_minutes": null,
+      "reason": "Aucune tolérance propre chiffrée dans le cas ; qualifier dépendance et service minimum, pas importer8/24/48 h."
+    }
+  ],
+  "replication_is_not_backup_or_RPO_guarantee": true,
+  "shared_data_rule": "Si données communes, restaurer un point cohérent et viser leRPO le plus strict15 min ; ne pas mélanger trois dates contradictoires. Journalisation/rejeu fiable permettant15 min non démontré ni tarifé."
+}

@@ -1,0 +1,212 @@
+{
+  "version": "1.0-sprint4",
+  "modeled_risk_ids": [
+    "R02",
+    "R05"
+  ],
+  "fields": {
+    "R02": {
+      "status": "Exécuté au Sprint4 ; estimation financière actuelle, confianceC",
+      "state": "current",
+      "horizon": {
+        "start": "2026-12-01",
+        "end": "2027-11-30",
+        "years": 1.0
+      },
+      "event_definition": "Un épisode de chiffrement central et son retour métier, y compris branche de récupération compromise R12 ; pas exfiltration présumée.",
+      "event_unit": "épisode central",
+      "unit": "kMAD ; ARO en événements/an",
+      "sle_kmad_per_event": 5640.0,
+      "aro_events_per_year": 0.454835298220727,
+      "ale_kmad_per_year": 2565.2710819649,
+      "ale_mad_per_year": 2565271.0819649003,
+      "annual_probability_at_least_one": 0.3500000000000002,
+      "annual_distribution": {
+        "mean": 2571.7458697421825,
+        "median": 0.0,
+        "p90": 9261.349015200984,
+        "p95": 14115.698828840737,
+        "p99": 22060.320560017422,
+        "zero_loss_probability": 0.649635
+      },
+      "cases": {
+        "low": {
+          "risk_id": "R02",
+          "unit": "kMAD",
+          "event_unit": "épisode central",
+          "sle_kmad_per_event": 2358.0,
+          "aro_events_per_year": 0.1067603843213639,
+          "ale_kmad_per_year": 251.74098622977607,
+          "ale_mad_per_year": 251740.98622977606,
+          "annual_variance_kmad2": 782153.1855453323,
+          "annual_probability_at_least_one": 0.09999999999999976,
+          "mean_duration_event_weighted_hours": 26.2,
+          "frequency_gamma_shape": 4.0,
+          "frequency_gamma_scale": 0.026690096080340973,
+          "additional_response_expected_kmad_per_event": 0.0,
+          "annual_response_increment_kmad": 0.0,
+          "formula": "E[sum(Y_i)] ; indépendance centrale lambda/(q,coût). Variante dépendante : somme conditionnelle par environnement ; SLE pondérée par fréquence.",
+          "confidence": "C"
+        },
+        "central": {
+          "risk_id": "R02",
+          "unit": "kMAD",
+          "event_unit": "épisode central",
+          "sle_kmad_per_event": 5640.0,
+          "aro_events_per_year": 0.454835298220727,
+          "ale_kmad_per_year": 2565.2710819649,
+          "ale_mad_per_year": 2565271.0819649003,
+          "annual_variance_kmad2": 25253435.835412297,
+          "annual_probability_at_least_one": 0.3500000000000002,
+          "mean_duration_event_weighted_hours": 47.0,
+          "frequency_gamma_shape": 4.0,
+          "frequency_gamma_scale": 0.11370882455518175,
+          "additional_response_expected_kmad_per_event": 0.0,
+          "annual_response_increment_kmad": 0.0,
+          "formula": "E[sum(Y_i)] ; indépendance centrale lambda/(q,coût). Variante dépendante : somme conditionnelle par environnement ; SLE pondérée par fréquence.",
+          "confidence": "C"
+        },
+        "high": {
+          "risk_id": "R02",
+          "unit": "kMAD",
+          "event_unit": "épisode central",
+          "sle_kmad_per_event": 13133.333333333332,
+          "aro_events_per_year": 1.4048006192281375,
+          "ale_kmad_per_year": 18449.714799196205,
+          "ale_mad_per_year": 18449714.799196206,
+          "annual_variance_kmad2": 383961518.6153262,
+          "annual_probability_at_least_one": 0.7,
+          "mean_duration_event_weighted_hours": 84.0,
+          "frequency_gamma_shape": 4.0,
+          "frequency_gamma_scale": 0.35120015480703437,
+          "additional_response_expected_kmad_per_event": 533.3333333333334,
+          "annual_response_increment_kmad": 749.2269969216734,
+          "formula": "E[sum(Y_i)] ; indépendance centrale lambda/(q,coût). Variante dépendante : somme conditionnelle par environnement ; SLE pondérée par fréquence.",
+          "confidence": "C"
+        }
+      },
+      "confidence": "C",
+      "trials": 200000,
+      "seed": 20261218,
+      "results_file": "results/finance/R02_results.json",
+      "input_file": "data/financial_model_inputs.json",
+      "report_file": "analysis/quantification_financiere.md",
+      "target_residual_ale": null,
+      "portfolio_sum_allowed": false,
+      "percentile_warning": "P95 est un percentile de perte annuelle du modèle, pas pire cas, plafond, intervalle de confiance ni garantie empirique.",
+      "reconciliation_with_ordinal_assessment": {
+        "previous_probability_central": 0.35,
+        "model_probability": 0.3500000000000002,
+        "previous_likelihood_level": 3,
+        "model_implied_likelihood_level": 3,
+        "note": "Probabilité35 % conservée ; moyenne de durée47 h et support168 h via brancheR12 précisent le repère48 h du Sprint3."
+      }
+    },
+    "R05": {
+      "status": "Exécuté au Sprint4 ; estimation financière actuelle, confianceC",
+      "state": "current",
+      "horizon": {
+        "start": "2026-12-01",
+        "end": "2027-11-30",
+        "years": 1.0
+      },
+      "event_definition": "Un paiement détourné par changement de RIB sur un sinistre légitime ; paiements dupliqués dédupliqués.",
+      "event_unit": "cas individuel",
+      "unit": "kMAD ; ARO en événements/an",
+      "sle_kmad_per_event": 42.38095238095238,
+      "aro_events_per_year": 12.8,
+      "ale_kmad_per_year": 542.4761904761905,
+      "ale_mad_per_year": 542476.1904761905,
+      "annual_probability_at_least_one": 0.9999176544910071,
+      "annual_distribution": {
+        "mean": 541.9222308253406,
+        "median": 509.0763530116384,
+        "p90": 858.6135213221453,
+        "p95": 979.2635398526802,
+        "p99": 1238.0213171675223,
+        "zero_loss_probability": 7.5e-05
+      },
+      "cases": {
+        "low": {
+          "risk_id": "R05",
+          "unit": "kMAD",
+          "event_unit": "cas individuel",
+          "sle_kmad_per_event": 26.666666666666668,
+          "sle_kmad_per_case": 26.666666666666668,
+          "aro_events_per_year": 8.0,
+          "aro_cases_per_year": 8.0,
+          "ale_kmad_per_year": 213.33333333333334,
+          "ale_mad_per_year": 213333.33333333334,
+          "annual_variance_kmad2": 9972.222222222219,
+          "annual_probability_at_least_one": 0.9984775611596526,
+          "frequency_gamma_shape": 16.0,
+          "frequency_gamma_rate_years": 2.0,
+          "mean_cases_per_event": 1.0,
+          "formula": "ALE=E[taux cas]×E[perte nette/cas] ; campagnes : AROcampagnes×SLEcampagne à même espérance de cas.",
+          "confidence": "C"
+        },
+        "central": {
+          "risk_id": "R05",
+          "unit": "kMAD",
+          "event_unit": "cas individuel",
+          "sle_kmad_per_event": 42.38095238095238,
+          "sle_kmad_per_case": 42.38095238095238,
+          "aro_events_per_year": 12.8,
+          "aro_cases_per_year": 12.8,
+          "ale_kmad_per_year": 542.4761904761905,
+          "ale_mad_per_year": 542476.1904761905,
+          "annual_variance_kmad2": 56238.12892776163,
+          "annual_probability_at_least_one": 0.9999176544910071,
+          "frequency_gamma_shape": 16.0,
+          "frequency_gamma_rate_years": 1.25,
+          "mean_cases_per_event": 1.0,
+          "formula": "ALE=E[taux cas]×E[perte nette/cas] ; campagnes : AROcampagnes×SLEcampagne à même espérance de cas.",
+          "confidence": "C"
+        },
+        "high": {
+          "risk_id": "R05",
+          "unit": "kMAD",
+          "event_unit": "cas individuel",
+          "sle_kmad_per_event": 55.0,
+          "sle_kmad_per_case": 55.0,
+          "aro_events_per_year": 21.0,
+          "aro_cases_per_year": 21.0,
+          "ale_kmad_per_year": 1155.0,
+          "ale_mad_per_year": 1155000.0,
+          "annual_variance_kmad2": 168147.65625,
+          "annual_probability_at_least_one": 0.9999985048246193,
+          "frequency_gamma_shape": 16.0,
+          "frequency_gamma_rate_years": 0.7619047619047619,
+          "mean_cases_per_event": 1.0,
+          "formula": "ALE=E[taux cas]×E[perte nette/cas] ; campagnes : AROcampagnes×SLEcampagne à même espérance de cas.",
+          "confidence": "C"
+        }
+      },
+      "confidence": "C",
+      "trials": 200000,
+      "seed": 20261219,
+      "results_file": "results/finance/R05_results.json",
+      "input_file": "data/financial_model_inputs.json",
+      "report_file": "analysis/quantification_financiere.md",
+      "target_residual_ale": null,
+      "portfolio_sum_allowed": false,
+      "percentile_warning": "P95 est un percentile de perte annuelle du modèle, pas pire cas, plafond, intervalle de confiance ni garantie empirique.",
+      "reconciliation_with_ordinal_assessment": {
+        "previous_probability_central": 0.9,
+        "model_probability": 0.9999176544910071,
+        "previous_likelihood_level": 5,
+        "model_implied_likelihood_level": 5,
+        "note": "Le modèle Gamma-Poisson donne environ99,9918 %, au-delà de la borne99 % du jugement AR05 initial. Modèle génératif sous stationnarité, pas preuve empirique nouvelle ; V5 inchangé. Cotations ordinales Sprint3 conservées, qualité financièreC distincte duB ordinal."
+      }
+    },
+    "R12": {
+      "status": "Branche de gravité du modèle R02 ; aucune ALE indépendante",
+      "parent_model_risk_id": "R02",
+      "conditional_degraded_probability_mean": 0.25,
+      "conditional_note": "P(branche dégradée|épisodeR02), pas P annuelle deR12 tous déclencheurs confondus",
+      "standalone_ale_kmad_per_year": null,
+      "portfolio_sum_allowed": false,
+      "confidence": "C"
+    }
+  }
+}

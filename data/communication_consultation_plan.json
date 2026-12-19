@@ -1,0 +1,200 @@
+{
+  "date": "2026-12-18",
+  "status": "Plan et modèles, aucun envoi/consultation réalisé",
+  "communications": [
+    {
+      "id": "COM01",
+      "audience": "RSSI, DSI, SOC, directeur de crise/suppléant",
+      "type": "Escalade interne",
+      "trigger": "Signal sérieux de compromission ou service critique menacé",
+      "timing": "Cible interne15 min pour alerte, cellule sous30 min ; pas performance actuellement démontrée",
+      "legal_rule_ids": [],
+      "sender": "SOC/RSSI",
+      "validator": "Préautorisation d’alerte interne àformaliser, pas attente du comité",
+      "channel": "Canal de crise indépendant du domaine àconstituer",
+      "content": "Faits/heure/périmètre, impact connu, niveau de confiance, décision d’isolement demandée ; inconnues explicites."
+    },
+    {
+      "id": "COM02",
+      "audience": "DG, Sinistres, Distribution, Finance, conformité et communication",
+      "type": "Pilotage interne",
+      "trigger": "Activation et chaque changement d’impact/objectif",
+      "timing": "Point de situation cible sous1 h puis au plus toutes les2 h tant que crise active, et àchaque fait majeur ; objectifs internes",
+      "legal_rule_ids": [],
+      "sender": "Directeur de crise",
+      "validator": "DG/suppléant habilité",
+      "channel": "Réunion/canal sûr et journal versionné hors SI compromis",
+      "content": "Services ouverts/fermés, temps consommé versusRTO/MTD, pertes de données, décisions, ressources et prochaine mise àjour."
+    },
+    {
+      "id": "COM03",
+      "audience": "Conseil et comité des risques",
+      "type": "Escalade de risque interne",
+      "trigger": "BorneCritique, maintien temporaire ou financement manquant",
+      "timing": "SaisineConseil sous24 h proposée par cadre ; pas délai légal de déclaration de cyberincident",
+      "legal_rule_ids": [],
+      "sender": "DG/Risques",
+      "validator": "Conseil décide dans son mandat, comité recommande",
+      "channel": "Circuit d’urgence sécurisé àformaliser",
+      "content": "Exposition actuelle/cible, bornesC, alternatives et coûts connus/inconnus, besoin de décision licite et expiration."
+    },
+    {
+      "id": "COM04",
+      "audience": "Éditeur, cloudGED/mobile, SOC, DNS, banques exécutantes et API, centre d’appels",
+      "type": "Coordination prestataires/partenaires",
+      "trigger": "Service/données/identités tiers affectés ou dépendance de reprise",
+      "timing": "Prise de contact cible sous30 min de besoin identifié ; réponse fournisseur selon vrai contrat, SLA manquant àobtenir",
+      "legal_rule_ids": [
+        "NL03",
+        "NL04",
+        "NL05",
+        "NL08"
+      ],
+      "sender": "DSI et propriétaire de contrat",
+      "validator": "RSSI/conformité pour données partagées",
+      "channel": "Contact authentifié hors domaine et canal chiffré selon contrat",
+      "content": "Périmètre, preuve de confiance, clés/accès, point de reprise, contraintes, relevés et décisions ; pas copie massive de données de santé."
+    },
+    {
+      "id": "COM05",
+      "audience": "Agents, courtiers et personnel du centre d’appels",
+      "type": "Consignes externes opérationnelles",
+      "trigger": "Canal/accès perturbé ou compromission àprévenir",
+      "timing": "Information utile dès consigne approuvée ; cible interne premier message sous1 h d’impact confirmé, mise àjour au fait majeur",
+      "legal_rule_ids": [
+        "NL01"
+      ],
+      "sender": "Distribution/communication",
+      "validator": "DG/RSSI/conformité",
+      "channel": "Canal de diffusion authentifié àvérifier, pas portail compromis par défaut",
+      "content": "Fonctions indisponibles, actions autorisées/interdites, prévention hameçonnage, point de contact validé ; aucun mode de paiement alternatif improvisé."
+    },
+    {
+      "id": "COM06",
+      "audience": "Assurés concernés et représentants du service clients",
+      "type": "Information externe adaptée",
+      "trigger": "Impact de service ou risque pour les personnes nécessitant information",
+      "timing": "Selon faits, urgence et règlesNL01/NL06 ; cible interne premier statut de service sous2 h après qualification, sans attendre le rapport final et sans retarder devoir applicable",
+      "legal_rule_ids": [
+        "NL01",
+        "NL06"
+      ],
+      "sender": "Communication et métiers",
+      "validator": "DG/conformité, suppléance àprévoir",
+      "channel": "Support sûr/accessibilité et groupe de destinataires qualifié, pas annonce àtous1,1 million par défaut",
+      "content": "Faits établis et incertitudes, impact, consignes de protection et contact authentifié ; consultation/vol de données non affirmés sans preuve."
+    },
+    {
+      "id": "COM07",
+      "audience": "ACAPS et autres autorités compétentes selon faits",
+      "type": "Qualification/communication sectorielle externe",
+      "trigger": "Incident cyber et information appropriée requise dans le cadre sectoriel",
+      "timing": "Communication appropriée/opportune selonNL01 ; aucune échéance chiffrée uniforme identifiée dans art.17",
+      "legal_rule_ids": [
+        "NL01"
+      ],
+      "sender": "Conformité/DG ou délégataire habilité",
+      "validator": "Mandat de notification avec suppléance, pas visa tardif bloquant une obligation",
+      "channel": "Canal officiel vérifié et accusé de réception",
+      "content": "Chronologie, services touchés, mesures, faits connus/inconnus, prochaine mise àjour et interlocuteur."
+    },
+    {
+      "id": "COM08",
+      "audience": "DGSSI/autorité nationale",
+      "type": "Déclaration légale conditionnelle externe",
+      "trigger": "NL02/NL04/NL05 si champ et événement pertinents établis",
+      "timing": "Selon texte : dès connaissance ou sans délai ; une cible interne ne crée pas une période de grâce",
+      "legal_rule_ids": [
+        "NL02",
+        "NL04",
+        "NL05"
+      ],
+      "sender": "RSSI/conformité selon mandat préétabli",
+      "validator": "Conformité qualifie le champ en amont, signal initial complété ensuite",
+      "channel": "Canal officielDGSSI authentifié, référenceSN04 àrevérifier",
+      "content": "Éléments initiaux disponibles, impact, périmètre, mesures et compléments ; pas attendre forensic final ni réunionConseil."
+    },
+    {
+      "id": "COM09",
+      "audience": "CNDP/personnes selon obligation ou demande applicable",
+      "type": "Qualification externe protection des données",
+      "trigger": "Base spécifique, demande/condition opposable, ou changement des informations d’un traitement déclaré",
+      "timing": "NL06 : pas délai général72 h identifié ; NL07 art.15 sans délai pour changements concernés ; vérifier autres obligations",
+      "legal_rule_ids": [
+        "NL06",
+        "NL07"
+      ],
+      "sender": "Conformité/responsable du traitement",
+      "validator": "Avis juridique et mandat ; instruction ne retarde pas un délai opposable",
+      "channel": "Canal officiel et dossier de formalités avec preuve de transmission",
+      "content": "Identifier la base, le destinataire et le déclencheur ; tenir faits/impact/mesures et traçabilité de toute décision."
+    }
+  ],
+  "consultations": [
+    {
+      "id": "CONS01",
+      "participants": "Sinistres/Finance/Distribution",
+      "when": "G00 avant adoption des objectifs, puis revue après essais",
+      "decision": "Valider6/18/36 h,15/30/120 min, sous-fonctionsP14, minimum de service et modes alternatifs réellement possibles."
+    },
+    {
+      "id": "CONS02",
+      "participants": "DSI/RSSI/SOC, éditeur et hébergeur",
+      "when": "Avant devis/déploiement et avantEX01/EX02",
+      "decision": "Prouver capacité, clés et identités de secours, copie propre, journaux et dépendancesGED/mobile ; consigner limites."
+    },
+    {
+      "id": "CONS03",
+      "participants": "Conformité/juridique/achats et prestataires",
+      "when": "M12/G00 avant flux nouveaux, puis dès incident/changement",
+      "decision": "Qualifier rôles05-20 ycompris art.33, pays/voiesCNDP, contrats, responsables et vraies modalités de notification."
+    },
+    {
+      "id": "CONS04",
+      "participants": "DG/Conseil/Finance/Risques",
+      "when": "Avant engagements/exception, revues trimestrielles et chaque écart critique",
+      "decision": "Financer lacunes et éventuelM10, nommer mandats/suppléants ; ne pas confondre plan annuel et acceptation temporaire."
+    },
+    {
+      "id": "CONS05",
+      "participants": "Agents/courtiers, centre d’appels et service clients",
+      "when": "Préparation des consignes avant exercice, puis retours opérationnels",
+      "decision": "Tester compréhension, contacts authentifiés et capacité de continuité sans modifier les paiements de manière non contrôlée."
+    },
+    {
+      "id": "CONS06",
+      "participants": "Représentants du service assurés/usagers selon dispositif approuvé",
+      "when": "Conception puis retour d’expérience, sans campagne réellement lancée ici",
+      "decision": "Évaluer clarté, accessibilité, besoins urgents et conséquences des fermetures de canal ; pas consultation effective prétendue."
+    }
+  ],
+  "templates": [
+    {
+      "id": "MSG01",
+      "type": "Point interne",
+      "text": "[INC-ID] À[heure/fuseau], [faits vérifiés]. Services [ouverts/fermés], depuis[heure début connue ou intervalle]. Confiance[...], inconnues[...]. Mesures[...]. Décision attendue[...], responsable[...]. Prochaine mise àjour[...]."
+    },
+    {
+      "id": "MSG02",
+      "type": "Statut pour assurés/intermédiaires",
+      "text": "Un incident perturbe actuellement[service]. Nous vérifions son périmètre et appliquons les mesures de sécurité nécessaires. Utilisez uniquement[canal authentifié validé]. Ne modifiez pas vos coordonnées de paiement sur demande non vérifiée. Prochaine information[...]. Les faits concernant les données seront précisés après qualification."
+    },
+    {
+      "id": "MSG03",
+      "type": "Dossier initial autorité, àadapter",
+      "text": "Émetteur/mandat[...], base et champ[NL...], première connaissance[...], faits établis/inconnus[...], périmètre/impact[...], mesures[...], point de contact vérifié[...], compléments[...]. Transmission[canal/heure/référence] àrenseigner seulement après envoi réel."
+    }
+  ],
+  "contacts_file": "data/crisis_contacts_template.json",
+  "notification_rules_file": "data/notification_legal_register.json",
+  "routing_rule": "L’escalade interne ne remplace ni ne retarde la notification externe applicable ; type/déclencheur/base/délai/mandat vérifiés par conformité.",
+  "message_controls": [
+    "Faits et hypothèses distingués, version/date/auteur/visa conservés",
+    "Minimisation, confidentialité et canal authentifié ; pas de liste publique de données santé/RIB",
+    "Délégataire de notification nommé avant incident pour éviter attenteDG/Conseil",
+    "Messages d’exercice marquésEXERCICE, aucun envoi réel sans mandat",
+    "Accusé/référence et compléments horodatés après transmission réelle seulement"
+  ],
+  "actual_messages_sent": [],
+  "actual_consultations": []
+}

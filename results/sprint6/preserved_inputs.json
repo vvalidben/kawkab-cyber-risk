@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-18",
+  "files": [
+    {
+      "path": "sources/Kawkab_Assurances_Enonce_EMSI.pptx",
+      "sha256": "ca0924bde0508a08057916c014d69e8ccd8f727be1285567ec13569fd379fc3a"
+    },
+    {
+      "path": "data/audit_evidence.json",
+      "sha256": "c7c40e3431dc485c145f419d8d3e9448e2b444144f79e645cc4e033ef184465e"
+    },
+    {
+      "path": "data/incidents.json",
+      "sha256": "8578ceecaa39325e2d3c23c98bf3f1216690b23bbc794e1fd33844fcebe9931c"
+    },
+    {
+      "path": "data/service_asset_inventory.json",
+      "sha256": "6c3fe43201f62b1872fe9727c8bdaaff15e6c3020ea1e3efa01994053e89f888"
+    },
+    {
+      "path": "data/candidate_measures.json",
+      "sha256": "62e3eacb363135d1cddd5a70814f81f71f483f17c21591977659fb6c337d7db5"
+    },
+    {
+      "path": "data/treatment_budget.json",
+      "sha256": "906fea4a21e36ba77f9eeee5654a8fea8aec3b90bdae9805d0d143f1236d1513"
+    },
+    {
+      "path": "data/treatment_portfolio.json",
+      "sha256": "36370d0b960e8e01770628631c73e78508ff6e77e771e9fdca85753196cc76c4"
+    },
+    {
+      "path": "data/target_residual_register.json",
+      "sha256": "40048dcdb9b3ce701b14f89904902c5c4bbc5b8020a89819115923cd0c9c6c71"
+    },
+    {
+      "path": "data/risk_evaluation.json",
+      "sha256": "30fd6fdde22235e8fefa12531a6ac873c307fb263a8faae0bf4b9f084d216007"
+    },
+    {
+      "path": "data/assessment_decision_points.json",
+      "sha256": "b59153829b4c8bc97b535af6972eb9aa6a98aaf8c367178ff3ea18f46158342d"
+    },
+    {
+      "path": "data/legal_register.json",
+      "sha256": "fde58b41e47ae12f904dced6bf9ae02db8a81851cfa9917c920eceeb598bcc2b"
+    },
+    {
+      "path": "data/scoring_framework.json",
+      "sha256": "3f50bccc6663f1e1e7c5d05122d312ce997e1bd9381d4b898ae9a23ca6b1df01"
+    },
+    {
+      "path": "data/acceptance_framework.json",
+      "sha256": "2384789e53b227e2abc9ae408c47a2fa0515a8ccf77960869a10c2dc4976c5ba"
+    },
+    {
+      "path": "results/finance/annual_samples_R02.json.gz",
+      "sha256": "8177d12545a06213405db0d09400832712f5eefac93777c5697bc090fcfb0216"
+    },
+    {
+      "path": "results/finance/annual_samples_R05.json.gz",
+      "sha256": "c8ad5a29ff6c5764c61786ed668c480ee04d92e4d2b3342ab716ceef79f93b67"
+    },
+    {
+      "path": "results/finance/charts_manifest.json",
+      "sha256": "f78f63708cb3b4c2d227f29a6c33d5245f6b21ac53a011d3a5ad9717a0591b05"
+    },
+    {
+      "path": "results/finance/chart_data.json",
+      "sha256": "4d5c2b9cff8af0ab85481494ca26fc5cf1d207a4bf347177db3247bf3b1fa30f"
+    },
+    {
+      "path": "results/finance/chart_visual_review.json",
+      "sha256": "d41362e3097e8e0129f7ac2a6c3c9a990250cb82f737cd275ff4e003ebaf7ec4"
+    },
+    {
+      "path": "results/finance/model_results.json",
+      "sha256": "f9d9fa1b1efb19762374acc6dfa086de7432a3ba034d59b6c99209f7b7707945"
+    },
+    {
+      "path": "results/finance/plot_environment.json",
+      "sha256": "ae0ac518fb0a31a5e83e0d2e3a4ea72eade9641b22bc7b540f422da1918c05b2"
+    },
+    {
+      "path": "results/finance/R02_results.json",
+      "sha256": "ca5ae53321b51147b6afba147fc5ae259b1ffa0400778b418f9d52a373729fcb"
+    },
+    {
+      "path": "results/finance/R05_results.json",
+      "sha256": "9bd55f88befe75a59a496bbd35d83028debd860a83857200d11c561038256bb0"
+    },
+    {
+      "path": "results/finance/reproduction_check.json",
+      "sha256": "3ec6155750a897fa9257e0f8e07db405542bc395747a650e59c1073b9dc8b5f4"
+    },
+    {
+      "path": "results/finance/response_allocation_sensitivity.json",
+      "sha256": "57bf7214ff7a83df32a3bae7a0409772316303b5163d9290232daa884c611f1b"
+    },
+    {
+      "path": "results/finance/sensitivity_ale.json",
+      "sha256": "7f7207f678867dfaceef9295384396a2ed0476377711af77738cd27e1cfba037"
+    },
+    {
+      "path": "results/finance/sensitivity_tail.json",
+      "sha256": "7c2dd653fe84a7f64709684d984d36a8913305a8cc225437e8a5b1032e0502be"
+    }
+  ]
+}

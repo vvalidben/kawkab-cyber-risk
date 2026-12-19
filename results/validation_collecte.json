@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-18",
+  "case_cutoff": "2026-11-30",
+  "scope": "Collecte documentaire uniquement ; pas validation de l’analyse finale",
+  "checks_passed": 18,
+  "checks_total": 18,
+  "open_validation": "Lecture visuelle des schémas et slides non accomplie ; essais PowerPoint infructueux",
+  "checks": [
+    {
+      "check": "Copie inchangée",
+      "passed": true,
+      "detail": "ca0924bde0508a08057916c014d69e8ccd8f727be1285567ec13569fd379fc3a"
+    },
+    {
+      "check": "Empreinte du manifeste",
+      "passed": true,
+      "detail": "ca0924bde0508a08057916c014d69e8ccd8f727be1285567ec13569fd379fc3a"
+    },
+    {
+      "check": "Intégrité du paquet OOXML",
+      "passed": true,
+      "detail": "Contrôle CRC de toutes les entrées ZIP"
+    },
+    {
+      "check": "21 diapositives ordonnées",
+      "passed": true,
+      "detail": "Ordre provenant de presentation.xml et de ses relations"
+    },
+    {
+      "check": "Absence de notes substantielles détectées",
+      "passed": true,
+      "detail": "Extraction des 21 relations de slides ; placeholders exclus"
+    },
+    {
+      "check": "Inventaire des médias",
+      "passed": true,
+      "detail": "Aucun média, graphique ou SmartArt embarqué ; schémas en formes, non validés visuellement"
+    },
+    {
+      "check": "P01 à P15 uniques et complets",
+      "passed": true,
+      "detail": "15 constats"
+    },
+    {
+      "check": "I01 à I05 uniques et complets",
+      "passed": true,
+      "detail": "5 incidents/signaux"
+    },
+    {
+      "check": "Transcription des constats",
+      "passed": true,
+      "detail": "Comparaison au texte OOXML"
+    },
+    {
+      "check": "Transcription des conséquences",
+      "passed": true,
+      "detail": "Comparaison au texte OOXML"
+    },
+    {
+      "check": "Budget MAD/kMAD",
+      "passed": true,
+      "detail": "2 200 kMAD × 1 000 = 2 200 000 MAD"
+    },
+    {
+      "check": "Unités financières conservées",
+      "passed": true,
+      "detail": "F05 reste en MAD ; pas de conversion tacite en kMAD"
+    },
+    {
+      "check": "Entrées financières sourcées",
+      "passed": true,
+      "detail": "Valeurs et précautions exactes de la diapositive 9"
+    },
+    {
+      "check": "12 mesures et coûts du catalogue",
+      "passed": true,
+      "detail": "Total catalogue = 3670 kMAD ; aucune sélection effectuée"
+    },
+    {
+      "check": "Mesures non présumées mises en œuvre",
+      "passed": true,
+      "detail": "Le catalogue est distinct des contrôles existants"
+    },
+    {
+      "check": "22 slides principales proposées",
+      "passed": true,
+      "detail": "Structure explicitement proposée ; aucune présentation finale créée"
+    },
+    {
+      "check": "20 minutes et quatre voix",
+      "passed": true,
+      "detail": "1 200 secondes ; 300 secondes par voix"
+    },
+    {
+      "check": "Exigences identifiées",
+      "passed": true,
+      "detail": "32 exigences ; états différenciés"
+    }
+  ]
+}

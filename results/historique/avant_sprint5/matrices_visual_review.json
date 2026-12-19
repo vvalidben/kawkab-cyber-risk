@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-18",
+  "method": "Deux PNG réellement affichés avec view_image puis inspectés : titres, axes,12 placements uniques, retours de ligne, légende et planchers de couleur.",
+  "scope": "Inspection du rendu PNG uniquement ; SVG générés à partir des mêmes cellules JSON. La génération ne constitue pas une revue.",
+  "images": [
+    {
+      "file": "results/matrice_inherent.png",
+      "sha256": "db704d87d1ac62a8c0a5ab31c15dbc64b1ee076a17360d59239924d973d0d99f",
+      "inspected": true,
+      "result": "Lisible ;12 risques,5 Critiques et7 Élevés aux points centraux ; aucun texte tronqué."
+    },
+    {
+      "file": "results/matrice_current.png",
+      "sha256": "3180ab7aca13a6b78efa465b4764da7befdf30991b01056bc7dbe4c3b19e0ad0",
+      "inspected": true,
+      "result": "Lisible ;12 risques,4 Critiques et8 Élevés ; celluleV3/I4 sur deux lignes sans débordement."
+    }
+  ]
+}

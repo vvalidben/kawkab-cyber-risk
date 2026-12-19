@@ -1,0 +1,172 @@
+{
+  "assumptions": [
+    {
+      "id": "TR01",
+      "risk_id": "R01",
+      "probability_working_range": {
+        "low": 0.05,
+        "central": 0.3,
+        "high": 0.75
+      },
+      "rationale": "MFA portail, fin du partage et PAM réduiraient les accès usurpés. Vol de session et postes agents non gérés persistent ; M11/M01 non financés.",
+      "source": "Mesures catalogue proposées, mécanisme causal ; pas de taux d’efficacité fourni par l’énoncé",
+      "confidence": "C",
+      "sensitivity": "Borne haute large maintenue ; si preuve ne soutient pas l’hypothèse, reprendre l’actuel sans crédit.",
+      "verification": "Collecter essais de contournement, couverture et incidents/volumes ; la plage reste hypothèse TR01, pas effet mesuré."
+    },
+    {
+      "id": "TR02",
+      "risk_id": "R02",
+      "probability_working_range": {
+        "low": 0.04,
+        "central": 0.15,
+        "high": 0.4
+      },
+      "rationale": "Réduction des entrées par privilèges/patchs et des échecs de copie ; M09 ne supprime pas l’infection. EDR/SOC étendus et exerciceM10 absents.",
+      "source": "Mesures catalogue proposées, mécanisme causal ; pas de taux d’efficacité fourni par l’énoncé",
+      "confidence": "C",
+      "sensitivity": "Borne haute large maintenue ; si preuve ne soutient pas l’hypothèse, reprendre l’actuel sans crédit.",
+      "verification": "T-M02/T-M04/T-M09 ; aucune baisse I5 car retour métier propre total dans tolérances non démontré, ni mode dégradé financé."
+    },
+    {
+      "id": "TR03",
+      "risk_id": "R03",
+      "probability_working_range": {
+        "low": 0.04,
+        "central": 0.15,
+        "high": 0.6
+      },
+      "rationale": "Accès éditeur nominatifs, temporaires, contrôlés et trace des changements ; clauses seules ne valent pas contrôle technique.",
+      "source": "Mesures catalogue proposées, mécanisme causal ; pas de taux d’efficacité fourni par l’énoncé",
+      "confidence": "C",
+      "sensitivity": "Borne haute large maintenue ; si preuve ne soutient pas l’hypothèse, reprendre l’actuel sans crédit.",
+      "verification": "T-M02/T-M04, autorisations d’écriture réelles et tests d’abus ; lot altérable toujours potentiellement2 000, I4 conservé."
+    },
+    {
+      "id": "TR04",
+      "risk_id": "R04",
+      "probability_working_range": {
+        "low": 0.04,
+        "central": 0.15,
+        "high": 0.4
+      },
+      "rationale": "Fermeture des retards et gestion durable réduiraient le succès d’exploitation ; ni tous les nouveaux défauts ni la récidive ne sont éliminés.",
+      "source": "Mesures catalogue proposées, mécanisme causal ; pas de taux d’efficacité fourni par l’énoncé",
+      "confidence": "C",
+      "sensitivity": "Borne haute large maintenue ; si preuve ne soutient pas l’hypothèse, reprendre l’actuel sans crédit.",
+      "verification": "Rescans et non-régression sur production/secours, preuves de restauration ; I5 conservé faute de délai métier vérifié."
+    },
+    {
+      "id": "TR05",
+      "risk_id": "R05",
+      "probability_working_range": {
+        "low": 0.6,
+        "central": 0.9999176544910071,
+        "high": 0.999999
+      },
+      "rationale": "Double validation et vérification du bénéficiaire réduiraient le taux de succès, mais la probabilité d’au moins un cas peut rester>=80 % ; aucun crédit numérique de V sans calibration.",
+      "source": "Mesures catalogue proposées, mécanisme causal ; pas de taux d’efficacité fourni par l’énoncé",
+      "confidence": "C",
+      "sensitivity": "Borne haute large maintenue ; si preuve ne soutient pas l’hypothèse, reprendre l’actuel sans crédit.",
+      "verification": "T-M03 tous canaux, rapprochement des14 cas, overrides et dépendance des validateurs ; taux futur à établir avant franchissement d’un seuil V."
+    },
+    {
+      "id": "TR06",
+      "risk_id": "R06",
+      "probability_working_range": {
+        "low": 0.02,
+        "central": 0.12,
+        "high": 0.55
+      },
+      "rationale": "Autorisation objet serveur correctement appliquée et retestée bloquerait le chemin démontré ; vulnérabilités futures et autres identités restent possibles.",
+      "source": "Mesures catalogue proposées, mécanisme causal ; pas de taux d’efficacité fourni par l’énoncé",
+      "confidence": "C",
+      "sensitivity": "Borne haute large maintenue ; si preuve ne soutient pas l’hypothèse, reprendre l’actuel sans crédit.",
+      "verification": "T-M05 complet3 banques/rôles, nouveau test après chaque version ; aucune hypothèse de plafond de personnes, I4 conservé."
+    },
+    {
+      "id": "TR07",
+      "risk_id": "R07",
+      "probability_working_range": {
+        "low": 0.03,
+        "central": 0.15,
+        "high": 0.7
+      },
+      "rationale": "Blocage préventif des accès publics, revues effectives et moindre privilège cloud réduiraient la récurrence ; un outil seulement installé ne suffit pas.",
+      "source": "Mesures catalogue proposées, mécanisme causal ; pas de taux d’efficacité fourni par l’énoncé",
+      "confidence": "C",
+      "sensitivity": "Borne haute large maintenue ; si preuve ne soutient pas l’hypothèse, reprendre l’actuel sans crédit.",
+      "verification": "T-M07/T-M02, couverture de tous espaces et preuve de traitement des dérives ; volume/sensibilité exposable non limité, I4 central/I5 haut conservés."
+    },
+    {
+      "id": "TR08",
+      "risk_id": "R08",
+      "probability_working_range": {
+        "low": 0.1,
+        "central": 0.35,
+        "high": 0.75
+      },
+      "rationale": "M12 établit pièces et remédiations ; M03 réduit le détournement RIB, pas la réutilisation de données. Pas de DLP ou supervision des copies démontrée.",
+      "source": "Mesures catalogue proposées, mécanisme causal ; pas de taux d’efficacité fourni par l’énoncé",
+      "confidence": "C",
+      "sensitivity": "Borne haute large maintenue ; si preuve ne soutient pas l’hypothèse, reprendre l’actuel sans crédit.",
+      "verification": "Pas de baisse V/I. Pièces pays/flux/contrats et base juridique impératives ; audit seul ne prouve pas moindre fuite."
+    },
+    {
+      "id": "TR09",
+      "risk_id": "R09",
+      "probability_working_range": {
+        "low": 0.2,
+        "central": 0.6,
+        "high": 0.9
+      },
+      "rationale": "M08 non financé ; ni PAM, correctif ni CSPM ne prouve capacité anti-saturation de bout en bout.",
+      "source": "Mesures catalogue proposées, mécanisme causal ; pas de taux d’efficacité fourni par l’énoncé",
+      "confidence": "C",
+      "sensitivity": "Borne haute large maintenue ; si preuve ne soutient pas l’hypothèse, reprendre l’actuel sans crédit.",
+      "verification": "V/I inchangés. Proposer financement M08 ou alternative d’évitement limitée après validation de la capacité métier ; aucun mode dégradé efficace inventé."
+    },
+    {
+      "id": "TR10",
+      "risk_id": "R10",
+      "probability_working_range": {
+        "low": 0.05,
+        "central": 0.6,
+        "high": 0.9
+      },
+      "rationale": "M06 non retenu ; le second valideur RIB M03 peut être trompé par un faux sinistre au bon bénéficiaire.",
+      "source": "Mesures catalogue proposées, mécanisme causal ; pas de taux d’efficacité fourni par l’énoncé",
+      "confidence": "C",
+      "sensitivity": "Borne haute large maintenue ; si preuve ne soutient pas l’hypothèse, reprendre l’actuel sans crédit.",
+      "verification": "V/I inchangés. Qualifier faux dossiers payés, corpus et performance des sondages avant arbitrage M06."
+    },
+    {
+      "id": "TR11",
+      "risk_id": "R11",
+      "probability_working_range": {
+        "low": 0.1,
+        "central": 0.3,
+        "high": 0.65
+      },
+      "rationale": "Sauvegarde et clauses aident la reprise, mais aucune redondance indépendante GED/mobile ni tolérance de canal testée n’est achetée.",
+      "source": "Mesures catalogue proposées, mécanisme causal ; pas de taux d’efficacité fourni par l’énoncé",
+      "confidence": "C",
+      "sensitivity": "Borne haute large maintenue ; si preuve ne soutient pas l’hypothèse, reprendre l’actuel sans crédit.",
+      "verification": "V/I inchangés ; obtenir SLA/rapport GED, dépendancesDNS et test mobile. M09 n’est pas un site alternatif mobile."
+    },
+    {
+      "id": "TR12",
+      "risk_id": "R12",
+      "probability_working_range": {
+        "low": 0.02,
+        "central": 0.1,
+        "high": 0.35
+      },
+      "rationale": "Copies immuables administrées séparément, PAM et garde-fous réduiraient la probabilité de l’événement conjoint compromission+besoin de restauration sans copie fiable.",
+      "source": "Mesures catalogue proposées, mécanisme causal ; pas de taux d’efficacité fourni par l’énoncé",
+      "confidence": "C",
+      "sensitivity": "Borne haute large maintenue ; si preuve ne soutient pas l’hypothèse, reprendre l’actuel sans crédit.",
+      "verification": "T-M02/T-M09, suppression adverse et restauration intègre ; I5 conservé si l’échec survient, IAM/DNS et retour métier complet restent des dépendances."
+    }
+  ]
+}

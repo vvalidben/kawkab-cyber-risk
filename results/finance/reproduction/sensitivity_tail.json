@@ -1,0 +1,1482 @@
+[
+  {
+    "risk_id": "R02",
+    "label": "Référence50k",
+    "kind": "base",
+    "changed_value": null,
+    "trials": 50000,
+    "seed": 20261300,
+    "analytical": {
+      "risk_id": "R02",
+      "unit": "kMAD",
+      "event_unit": "épisode central",
+      "sle_kmad_per_event": 5640.0,
+      "aro_events_per_year": 0.454835298220727,
+      "ale_kmad_per_year": 2565.2710819649,
+      "ale_mad_per_year": 2565271.0819649003,
+      "annual_variance_kmad2": 25253435.835412297,
+      "annual_probability_at_least_one": 0.3500000000000002,
+      "mean_duration_event_weighted_hours": 47.0,
+      "frequency_gamma_shape": 4.0,
+      "frequency_gamma_scale": 0.11370882455518175,
+      "additional_response_expected_kmad_per_event": 0.0,
+      "annual_response_increment_kmad": 0.0,
+      "formula": "E[sum(Y_i)] ; indépendance centrale lambda/(q,coût). Variante dépendante : somme conditionnelle par environnement ; SLE pondérée par fréquence.",
+      "confidence": "C"
+    },
+    "simulated": {
+      "trials": 50000,
+      "seed": 20261300,
+      "unit": "kMAD de perte annuelle",
+      "mean": 2560.520117094451,
+      "median": 0.0,
+      "p90": 9187.009762150505,
+      "p95": 14144.232463458779,
+      "p99": 22041.868665029666,
+      "max_observed_not_ceiling": 56925.90822712912,
+      "zero_loss_probability": 0.6508,
+      "standard_deviation": 5010.065853598046,
+      "mean_monte_carlo_standard_error": 22.40569564079148,
+      "analytical_ale_kmad": 2565.2710819649,
+      "mean_minus_analytical_kmad": -4.750964870449025,
+      "relative_mean_difference": -0.0018520322876793068,
+      "difference_in_standard_errors": -0.21204272996547754,
+      "simulated_aro_events": 0.45266,
+      "simulated_aro_cases": 0.45266,
+      "simulated_sle_per_event": 5656.607867040275,
+      "percentile_warning": "P95 est un percentile de perte annuelle du modèle, pas pire cas, plafond, intervalle de confiance ni garantie empirique.",
+      "sample_sha256": "7de741273fe7451e52a14cb7a4e6b7690e3707bbeafab2f1779385506027bd23",
+      "exceedance_probabilities": {
+        "0": 0.3492,
+        "100": 0.3492,
+        "500": 0.3492,
+        "1000": 0.3492,
+        "2200": 0.32854,
+        "5000": 0.15824,
+        "10000": 0.09204,
+        "20000": 0.01458,
+        "50000": 2e-05
+      }
+    },
+    "config": {
+      "event": "Un épisode de chiffrement central et son retour métier, y compris branche de récupération compromise R12 ; pas exfiltration présumée.",
+      "event_unit": "épisode central",
+      "frequency": {
+        "distribution": "Gamma-Poisson",
+        "p_at_least_one": 0.35,
+        "gamma_shape": 4.0,
+        "calibration": "lambda_moyen=k*((1-p)^(-1/k)-1) ; E[N]=lambda_moyen sur un an ; p n’est pas ARO."
+      },
+      "hourly_cost_kmad": {
+        "distribution": "triangular",
+        "low": 90.0,
+        "mode": 120,
+        "high": 150.0,
+        "draw_scope": "Une valeur annuelle commune à tous les épisodes"
+      },
+      "normal_duration_hours": {
+        "distribution": "triangular",
+        "low": 12.0,
+        "mode": 24.0,
+        "high": 48.0
+      },
+      "degraded_duration_hours": {
+        "distribution": "triangular",
+        "low": 48.0,
+        "mode": 96.0,
+        "high": 168.0
+      },
+      "recovery_degraded_probability": {
+        "distribution": "beta",
+        "mean": 0.25,
+        "concentration": 8.0,
+        "draw_scope": "Une probabilité annuelle commune, puis Bernoulli par épisode"
+      },
+      "response_cost_kmad": {
+        "distribution": "triangular",
+        "low": 300,
+        "mode": 500.0,
+        "high": 800
+      },
+      "incremental_response_fraction": 0.0,
+      "exclusions": [
+        "F01 appli/portail : inclus dans les mêmes effets du cœur, aucun supplément démontré",
+        "F03 au central : non ajouté tant que son incrémentalité face aux coûts IT de F02 n’est pas démontrée",
+        "F05 exposition, rançon, pénalités, perte d’investissement : non modélisées faute de base, aucune exfiltration présumée"
+      ],
+      "dependence": "Lambda indépendante du coût horaire et de la probabilité de dégradation au central ; q et coût communs aux événements d’une même année ; variante de dépendance positive exécutée."
+    },
+    "note": "Les variations de queue à quelques kMAD peuvent être bruit Monte-Carlo ; pas d’intervalle de confiance du risque."
+  },
+  {
+    "risk_id": "R02",
+    "label": "Fréquence plus dispersée",
+    "kind": "shape",
+    "changed_value": 1,
+    "trials": 50000,
+    "seed": 20261300,
+    "analytical": {
+      "risk_id": "R02",
+      "unit": "kMAD",
+      "event_unit": "épisode central",
+      "sle_kmad_per_event": 5640.0,
+      "aro_events_per_year": 0.454835298220727,
+      "ale_kmad_per_year": 2565.2710819649,
+      "ale_mad_per_year": 2565271.0819649003,
+      "annual_variance_kmad2": 30511964.20405312,
+      "annual_probability_at_least_one": 0.3126369691311405,
+      "mean_duration_event_weighted_hours": 47.0,
+      "frequency_gamma_shape": 1,
+      "frequency_gamma_scale": 0.454835298220727,
+      "additional_response_expected_kmad_per_event": 0.0,
+      "annual_response_increment_kmad": 0.0,
+      "formula": "E[sum(Y_i)] ; indépendance centrale lambda/(q,coût). Variante dépendante : somme conditionnelle par environnement ; SLE pondérée par fréquence.",
+      "confidence": "C"
+    },
+    "simulated": {
+      "trials": 50000,
+      "seed": 20261300,
+      "unit": "kMAD de perte annuelle",
+      "mean": 2584.798952682297,
+      "median": 0.0,
+      "p90": 9499.334852450727,
+      "p95": 14751.56851544054,
+      "p99": 25762.37795793467,
+      "max_observed_not_ceiling": 63589.03628702038,
+      "zero_loss_probability": 0.68478,
+      "standard_deviation": 5534.8926123887995,
+      "mean_monte_carlo_standard_error": 24.752792258925503,
+      "analytical_ale_kmad": 2565.2710819649,
+      "mean_minus_analytical_kmad": 19.527870717397036,
+      "relative_mean_difference": 0.007612400441687211,
+      "difference_in_standard_errors": 0.7889158731316692,
+      "simulated_aro_events": 0.45758,
+      "simulated_aro_cases": 0.45758,
+      "simulated_sle_per_event": 5648.84600000502,
+      "percentile_warning": "P95 est un percentile de perte annuelle du modèle, pas pire cas, plafond, intervalle de confiance ni garantie empirique.",
+      "sample_sha256": "da56d0511637d234b7dc441c036f0a62dbbe1de9883bc48249412c0da3171587",
+      "exceedance_probabilities": {
+        "0": 0.31522,
+        "100": 0.31522,
+        "500": 0.31522,
+        "1000": 0.31522,
+        "2200": 0.2967,
+        "5000": 0.15816,
+        "10000": 0.095,
+        "20000": 0.02092,
+        "50000": 0.00038
+      }
+    },
+    "config": {
+      "event": "Un épisode de chiffrement central et son retour métier, y compris branche de récupération compromise R12 ; pas exfiltration présumée.",
+      "event_unit": "épisode central",
+      "frequency": {
+        "distribution": "Gamma-Poisson",
+        "p_at_least_one": 0.3126369691311405,
+        "gamma_shape": 1,
+        "calibration": "lambda_moyen=k*((1-p)^(-1/k)-1) ; E[N]=lambda_moyen sur un an ; p n’est pas ARO."
+      },
+      "hourly_cost_kmad": {
+        "distribution": "triangular",
+        "low": 90.0,
+        "mode": 120,
+        "high": 150.0,
+        "draw_scope": "Une valeur annuelle commune à tous les épisodes"
+      },
+      "normal_duration_hours": {
+        "distribution": "triangular",
+        "low": 12.0,
+        "mode": 24.0,
+        "high": 48.0
+      },
+      "degraded_duration_hours": {
+        "distribution": "triangular",
+        "low": 48.0,
+        "mode": 96.0,
+        "high": 168.0
+      },
+      "recovery_degraded_probability": {
+        "distribution": "beta",
+        "mean": 0.25,
+        "concentration": 8.0,
+        "draw_scope": "Une probabilité annuelle commune, puis Bernoulli par épisode"
+      },
+      "response_cost_kmad": {
+        "distribution": "triangular",
+        "low": 300,
+        "mode": 500.0,
+        "high": 800
+      },
+      "incremental_response_fraction": 0.0,
+      "exclusions": [
+        "F01 appli/portail : inclus dans les mêmes effets du cœur, aucun supplément démontré",
+        "F03 au central : non ajouté tant que son incrémentalité face aux coûts IT de F02 n’est pas démontrée",
+        "F05 exposition, rançon, pénalités, perte d’investissement : non modélisées faute de base, aucune exfiltration présumée"
+      ],
+      "dependence": "Lambda indépendante du coût horaire et de la probabilité de dégradation au central ; q et coût communs aux événements d’une même année ; variante de dépendance positive exécutée."
+    },
+    "note": "Les variations de queue à quelques kMAD peuvent être bruit Monte-Carlo ; pas d’intervalle de confiance du risque."
+  },
+  {
+    "risk_id": "R02",
+    "label": "Fréquence moins dispersée",
+    "kind": "shape",
+    "changed_value": 16,
+    "trials": 50000,
+    "seed": 20261300,
+    "analytical": {
+      "risk_id": "R02",
+      "unit": "kMAD",
+      "event_unit": "épisode central",
+      "sle_kmad_per_event": 5640.0,
+      "aro_events_per_year": 0.4548352982207256,
+      "ale_kmad_per_year": 2565.2710819648923,
+      "ale_mad_per_year": 2565271.0819648923,
+      "annual_variance_kmad2": 23938803.743252017,
+      "annual_probability_at_least_one": 0.36140856701890034,
+      "mean_duration_event_weighted_hours": 47.0,
+      "frequency_gamma_shape": 16,
+      "frequency_gamma_scale": 0.02842720613879535,
+      "additional_response_expected_kmad_per_event": 0.0,
+      "annual_response_increment_kmad": 0.0,
+      "formula": "E[sum(Y_i)] ; indépendance centrale lambda/(q,coût). Variante dépendante : somme conditionnelle par environnement ; SLE pondérée par fréquence.",
+      "confidence": "C"
+    },
+    "simulated": {
+      "trials": 50000,
+      "seed": 20261300,
+      "unit": "kMAD de perte annuelle",
+      "mean": 2537.445291800613,
+      "median": 0.0,
+      "p90": 8894.588522582626,
+      "p95": 13880.18840455243,
+      "p99": 21033.96179472408,
+      "max_observed_not_ceiling": 55678.07531201111,
+      "zero_loss_probability": 0.6405,
+      "standard_deviation": 4854.825669898226,
+      "mean_monte_carlo_standard_error": 21.711440433606775,
+      "analytical_ale_kmad": 2565.2710819648923,
+      "mean_minus_analytical_kmad": -27.82579016427917,
+      "relative_mean_difference": -0.010847114895539911,
+      "difference_in_standard_errors": -1.2816187967523378,
+      "simulated_aro_events": 0.45168,
+      "simulated_aro_cases": 0.45168,
+      "simulated_sle_per_event": 5617.794216703448,
+      "percentile_warning": "P95 est un percentile de perte annuelle du modèle, pas pire cas, plafond, intervalle de confiance ni garantie empirique.",
+      "sample_sha256": "e0765ad9ceea99cd8fbf3507ac8ee8701e9b1ad3bd7bb261a38c0cbc8af49efc",
+      "exceedance_probabilities": {
+        "0": 0.3595,
+        "100": 0.3595,
+        "500": 0.3595,
+        "1000": 0.3595,
+        "2200": 0.33676,
+        "5000": 0.1563,
+        "10000": 0.08942,
+        "20000": 0.0122,
+        "50000": 2e-05
+      }
+    },
+    "config": {
+      "event": "Un épisode de chiffrement central et son retour métier, y compris branche de récupération compromise R12 ; pas exfiltration présumée.",
+      "event_unit": "épisode central",
+      "frequency": {
+        "distribution": "Gamma-Poisson",
+        "p_at_least_one": 0.36140856701890034,
+        "gamma_shape": 16,
+        "calibration": "lambda_moyen=k*((1-p)^(-1/k)-1) ; E[N]=lambda_moyen sur un an ; p n’est pas ARO."
+      },
+      "hourly_cost_kmad": {
+        "distribution": "triangular",
+        "low": 90.0,
+        "mode": 120,
+        "high": 150.0,
+        "draw_scope": "Une valeur annuelle commune à tous les épisodes"
+      },
+      "normal_duration_hours": {
+        "distribution": "triangular",
+        "low": 12.0,
+        "mode": 24.0,
+        "high": 48.0
+      },
+      "degraded_duration_hours": {
+        "distribution": "triangular",
+        "low": 48.0,
+        "mode": 96.0,
+        "high": 168.0
+      },
+      "recovery_degraded_probability": {
+        "distribution": "beta",
+        "mean": 0.25,
+        "concentration": 8.0,
+        "draw_scope": "Une probabilité annuelle commune, puis Bernoulli par épisode"
+      },
+      "response_cost_kmad": {
+        "distribution": "triangular",
+        "low": 300,
+        "mode": 500.0,
+        "high": 800
+      },
+      "incremental_response_fraction": 0.0,
+      "exclusions": [
+        "F01 appli/portail : inclus dans les mêmes effets du cœur, aucun supplément démontré",
+        "F03 au central : non ajouté tant que son incrémentalité face aux coûts IT de F02 n’est pas démontrée",
+        "F05 exposition, rançon, pénalités, perte d’investissement : non modélisées faute de base, aucune exfiltration présumée"
+      ],
+      "dependence": "Lambda indépendante du coût horaire et de la probabilité de dégradation au central ; q et coût communs aux événements d’une même année ; variante de dépendance positive exécutée."
+    },
+    "note": "Les variations de queue à quelques kMAD peuvent être bruit Monte-Carlo ; pas d’intervalle de confiance du risque."
+  },
+  {
+    "risk_id": "R02",
+    "label": "Fréquence/reprise corrélées",
+    "kind": "correlated",
+    "changed_value": true,
+    "trials": 50000,
+    "seed": 20261300,
+    "analytical": {
+      "risk_id": "R02",
+      "unit": "kMAD",
+      "event_unit": "épisode central",
+      "sle_kmad_per_event": 7007.999999999998,
+      "aro_events_per_year": 0.454835298220727,
+      "ale_kmad_per_year": 3187.485769930854,
+      "ale_mad_per_year": 3187485.769930854,
+      "annual_variance_kmad2": 50393399.87702135,
+      "annual_probability_at_least_one": 0.3299340231365163,
+      "mean_duration_event_weighted_hours": 58.39999999999999,
+      "frequency_gamma_shape": 4.0,
+      "frequency_gamma_scale": 0.11370882455518175,
+      "additional_response_expected_kmad_per_event": 0.0,
+      "annual_response_increment_kmad": 0.0,
+      "formula": "E[sum(Y_i)] ; indépendance centrale lambda/(q,coût). Variante dépendante : somme conditionnelle par environnement ; SLE pondérée par fréquence.",
+      "confidence": "C"
+    },
+    "simulated": {
+      "trials": 50000,
+      "seed": 20261300,
+      "unit": "kMAD de perte annuelle",
+      "mean": 3195.9150007158196,
+      "median": 0.0,
+      "p90": 11541.57002396625,
+      "p95": 17402.09575169777,
+      "p99": 34253.8101445286,
+      "max_observed_not_ceiling": 108691.4008171432,
+      "zero_loss_probability": 0.66974,
+      "standard_deviation": 7127.528185354737,
+      "mean_monte_carlo_standard_error": 31.875275067997826,
+      "analytical_ale_kmad": 3187.485769930854,
+      "mean_minus_analytical_kmad": 8.429230784965512,
+      "relative_mean_difference": 0.002644476365818683,
+      "difference_in_standard_errors": 0.2644441739556406,
+      "simulated_aro_events": 0.45434,
+      "simulated_aro_cases": 0.45434,
+      "simulated_sle_per_event": 7034.192456565171,
+      "percentile_warning": "P95 est un percentile de perte annuelle du modèle, pas pire cas, plafond, intervalle de confiance ni garantie empirique.",
+      "sample_sha256": "031ff4a1a952b297123164f8b7906246f0f47833edef0bad8810875405d20787",
+      "exceedance_probabilities": {
+        "0": 0.33026,
+        "100": 0.33026,
+        "500": 0.33026,
+        "1000": 0.33026,
+        "2200": 0.31312,
+        "5000": 0.1706,
+        "10000": 0.11612,
+        "20000": 0.03782,
+        "50000": 0.00212
+      }
+    },
+    "config": {
+      "event": "Un épisode de chiffrement central et son retour métier, y compris branche de récupération compromise R12 ; pas exfiltration présumée.",
+      "event_unit": "épisode central",
+      "frequency": {
+        "distribution": "Gamma-Poisson",
+        "p_at_least_one": 0.35,
+        "gamma_shape": 4.0,
+        "calibration": "lambda_moyen=k*((1-p)^(-1/k)-1) ; E[N]=lambda_moyen sur un an ; p n’est pas ARO."
+      },
+      "hourly_cost_kmad": {
+        "distribution": "triangular",
+        "low": 90.0,
+        "mode": 120,
+        "high": 150.0,
+        "draw_scope": "Une valeur annuelle commune à tous les épisodes"
+      },
+      "normal_duration_hours": {
+        "distribution": "triangular",
+        "low": 12.0,
+        "mode": 24.0,
+        "high": 48.0
+      },
+      "degraded_duration_hours": {
+        "distribution": "triangular",
+        "low": 48.0,
+        "mode": 96.0,
+        "high": 168.0
+      },
+      "recovery_degraded_probability": {
+        "distribution": "beta",
+        "mean": 0.25,
+        "concentration": 8.0,
+        "draw_scope": "Une probabilité annuelle commune, puis Bernoulli par épisode"
+      },
+      "response_cost_kmad": {
+        "distribution": "triangular",
+        "low": 300,
+        "mode": 500.0,
+        "high": 800
+      },
+      "incremental_response_fraction": 0.0,
+      "exclusions": [
+        "F01 appli/portail : inclus dans les mêmes effets du cœur, aucun supplément démontré",
+        "F03 au central : non ajouté tant que son incrémentalité face aux coûts IT de F02 n’est pas démontrée",
+        "F05 exposition, rançon, pénalités, perte d’investissement : non modélisées faute de base, aucune exfiltration présumée"
+      ],
+      "dependence": "Lambda indépendante du coût horaire et de la probabilité de dégradation au central ; q et coût communs aux événements d’une même année ; variante de dépendance positive exécutée."
+    },
+    "note": "Les variations de queue à quelques kMAD peuvent être bruit Monte-Carlo ; pas d’intervalle de confiance du risque."
+  },
+  {
+    "risk_id": "R02",
+    "label": "q annuel presque fixe",
+    "kind": "q_fixed",
+    "changed_value": true,
+    "trials": 50000,
+    "seed": 20261300,
+    "analytical": {
+      "risk_id": "R02",
+      "unit": "kMAD",
+      "event_unit": "épisode central",
+      "sle_kmad_per_event": 5640.0,
+      "aro_events_per_year": 0.454835298220727,
+      "ale_kmad_per_year": 2565.2710819649,
+      "ale_mad_per_year": 2565271.0819649003,
+      "annual_variance_kmad2": 24800676.647281602,
+      "annual_probability_at_least_one": 0.3500000000000002,
+      "mean_duration_event_weighted_hours": 47.0,
+      "frequency_gamma_shape": 4.0,
+      "frequency_gamma_scale": 0.11370882455518175,
+      "additional_response_expected_kmad_per_event": 0.0,
+      "annual_response_increment_kmad": 0.0,
+      "formula": "E[sum(Y_i)] ; indépendance centrale lambda/(q,coût). Variante dépendante : somme conditionnelle par environnement ; SLE pondérée par fréquence.",
+      "confidence": "C"
+    },
+    "simulated": {
+      "trials": 50000,
+      "seed": 20261300,
+      "unit": "kMAD de perte annuelle",
+      "mean": 2561.240932852835,
+      "median": 0.0,
+      "p90": 9369.551195196587,
+      "p95": 14205.874876886972,
+      "p99": 21581.212930021724,
+      "max_observed_not_ceiling": 65521.44647816157,
+      "zero_loss_probability": 0.6508,
+      "standard_deviation": 4968.38737375795,
+      "mean_monte_carlo_standard_error": 22.219303812548862,
+      "analytical_ale_kmad": 2565.2710819649,
+      "mean_minus_analytical_kmad": -4.030149112064919,
+      "relative_mean_difference": -0.0015710421952669336,
+      "difference_in_standard_errors": -0.18138053046418132,
+      "simulated_aro_events": 0.45266,
+      "simulated_aro_cases": 0.45266,
+      "simulated_sle_per_event": 5658.200266983686,
+      "percentile_warning": "P95 est un percentile de perte annuelle du modèle, pas pire cas, plafond, intervalle de confiance ni garantie empirique.",
+      "sample_sha256": "6bbd214e7f620707a2496dbc954a733cb66193afcd1d4a440c4f5e90851c7f09",
+      "exceedance_probabilities": {
+        "0": 0.3492,
+        "100": 0.3492,
+        "500": 0.3492,
+        "1000": 0.3492,
+        "2200": 0.32892,
+        "5000": 0.15908,
+        "10000": 0.09344,
+        "20000": 0.01364,
+        "50000": 4e-05
+      }
+    },
+    "config": {
+      "event": "Un épisode de chiffrement central et son retour métier, y compris branche de récupération compromise R12 ; pas exfiltration présumée.",
+      "event_unit": "épisode central",
+      "frequency": {
+        "distribution": "Gamma-Poisson",
+        "p_at_least_one": 0.35,
+        "gamma_shape": 4.0,
+        "calibration": "lambda_moyen=k*((1-p)^(-1/k)-1) ; E[N]=lambda_moyen sur un an ; p n’est pas ARO."
+      },
+      "hourly_cost_kmad": {
+        "distribution": "triangular",
+        "low": 90.0,
+        "mode": 120,
+        "high": 150.0,
+        "draw_scope": "Une valeur annuelle commune à tous les épisodes"
+      },
+      "normal_duration_hours": {
+        "distribution": "triangular",
+        "low": 12.0,
+        "mode": 24.0,
+        "high": 48.0
+      },
+      "degraded_duration_hours": {
+        "distribution": "triangular",
+        "low": 48.0,
+        "mode": 96.0,
+        "high": 168.0
+      },
+      "recovery_degraded_probability": {
+        "distribution": "beta",
+        "mean": 0.25,
+        "concentration": 1000000000.0,
+        "draw_scope": "Une probabilité annuelle commune, puis Bernoulli par épisode"
+      },
+      "response_cost_kmad": {
+        "distribution": "triangular",
+        "low": 300,
+        "mode": 500.0,
+        "high": 800
+      },
+      "incremental_response_fraction": 0.0,
+      "exclusions": [
+        "F01 appli/portail : inclus dans les mêmes effets du cœur, aucun supplément démontré",
+        "F03 au central : non ajouté tant que son incrémentalité face aux coûts IT de F02 n’est pas démontrée",
+        "F05 exposition, rançon, pénalités, perte d’investissement : non modélisées faute de base, aucune exfiltration présumée"
+      ],
+      "dependence": "Lambda indépendante du coût horaire et de la probabilité de dégradation au central ; q et coût communs aux événements d’une même année ; variante de dépendance positive exécutée."
+    },
+    "note": "Les variations de queue à quelques kMAD peuvent être bruit Monte-Carlo ; pas d’intervalle de confiance du risque."
+  },
+  {
+    "risk_id": "R05",
+    "label": "Référence50k",
+    "kind": "base",
+    "changed_value": null,
+    "trials": 50000,
+    "seed": 20261300,
+    "analytical": {
+      "risk_id": "R05",
+      "unit": "kMAD",
+      "event_unit": "cas individuel",
+      "sle_kmad_per_event": 42.38095238095238,
+      "sle_kmad_per_case": 42.38095238095238,
+      "aro_events_per_year": 12.8,
+      "aro_cases_per_year": 12.8,
+      "ale_kmad_per_year": 542.4761904761905,
+      "ale_mad_per_year": 542476.1904761905,
+      "annual_variance_kmad2": 56238.12892776163,
+      "annual_probability_at_least_one": 0.9999176544910071,
+      "frequency_gamma_shape": 16.0,
+      "frequency_gamma_rate_years": 1.25,
+      "mean_cases_per_event": 1.0,
+      "formula": "ALE=E[taux cas]×E[perte nette/cas] ; campagnes : AROcampagnes×SLEcampagne à même espérance de cas.",
+      "confidence": "C"
+    },
+    "simulated": {
+      "trials": 50000,
+      "seed": 20261300,
+      "unit": "kMAD de perte annuelle",
+      "mean": 541.7226562314065,
+      "median": 507.7620630691006,
+      "p90": 859.1772381487052,
+      "p95": 982.2007825269026,
+      "p99": 1237.7598901768588,
+      "max_observed_not_ceiling": 2306.443376381865,
+      "zero_loss_probability": 8e-05,
+      "standard_deviation": 237.32992204262408,
+      "mean_monte_carlo_standard_error": 1.0613716775640665,
+      "analytical_ale_kmad": 542.4761904761905,
+      "mean_minus_analytical_kmad": -0.7535342447839639,
+      "relative_mean_difference": -0.0013890641801670683,
+      "difference_in_standard_errors": -0.7099626461800693,
+      "simulated_aro_events": 12.77746,
+      "simulated_aro_cases": 12.77746,
+      "simulated_sle_per_event": 42.39674052835278,
+      "percentile_warning": "P95 est un percentile de perte annuelle du modèle, pas pire cas, plafond, intervalle de confiance ni garantie empirique.",
+      "sample_sha256": "938188360a2b55b34a9a8e1ff7419e5bd620ac261b16bd0dce8c8ee5b1c82e9d",
+      "exceedance_probabilities": {
+        "0": 0.99992,
+        "100": 0.99584,
+        "500": 0.51448,
+        "1000": 0.04548,
+        "2200": 4e-05,
+        "5000": 0.0,
+        "10000": 0.0,
+        "20000": 0.0,
+        "50000": 0.0
+      }
+    },
+    "config": {
+      "event": "Un paiement détourné par changement de RIB sur un sinistre légitime ; paiements dupliqués dédupliqués.",
+      "event_unit": "cas individuel / paiement détourné",
+      "history": {
+        "source_id": "I02",
+        "financial_id": "F08",
+        "source_slide": 8,
+        "observation_years": 1.0,
+        "cases": 14,
+        "net_loss_kmad": 520,
+        "mean_net_loss_kmad_per_case": 37.142857142857146,
+        "channels": {
+          "centre_appels": 6,
+          "mobile": 5,
+          "inconnu": 3
+        },
+        "campaign_count": null
+      },
+      "frequency": {
+        "distribution": "Gamma-Poisson prédictif",
+        "prior_shape": 2.0,
+        "prior_rate_years": 0.25,
+        "posterior_shape": 16.0,
+        "posterior_rate_years": 1.25,
+        "interpretation": "A priori analyste : moyenne8 cas/an, poids0,25 année ; après14 cas sur un an : Gamma(16,taux1,25), moyenne12,8. Non estimation empirique du prior."
+      },
+      "case_loss_bounds_kmad": {
+        "low": 15,
+        "high": 80,
+        "status": "Bornes de modèle, pas limites contractuelles ni maximum réel"
+      },
+      "annual_mean_severity_kmad": {
+        "distribution": "triangular",
+        "low": 25.0,
+        "mode": 37.142857142857146,
+        "high": 65.0,
+        "draw_scope": "Une moyenne annuelle commune à tous les cas ; mode historique, moyenne future différente"
+      },
+      "conditional_severity": {
+        "distribution": "beta_affine",
+        "concentration": 6.0,
+        "formula": "Y=15+65*Beta(k*(mu-15)/65,k*(80-mu)/65) ; E[Y|mu]=mu"
+      },
+      "campaign_alternative": {
+        "status": "Sensibilité seulement, regroupements inconnus",
+        "mean_cases_per_campaign": 3.0,
+        "size_distribution": "Géométrique sur1,2,…,p=1/3",
+        "frequency": "Taux campagnes=taux cas/3 ; nombre campagnes Poisson ; aucune requalification des14 cas historiques en14 campagnes"
+      },
+      "dependence": "Taux annuel et moyenne annuelle de gravité indépendants au central ; cas conditionnellement indépendants mais gravités corrélées par leur moyenne annuelle commune ; campagne alternative testée.",
+      "exclusions": [
+        "F03 majeur non ajouté à chaque paiement : pertes nettes F04/I02, coûts annexes non ventilés",
+        "P03 seuil50 n’est pas plafond ; pas de perte fraude image R10 ajoutée",
+        "Pas de pénalités ni réapplication d’une récupération déjà nette"
+      ]
+    },
+    "note": "Les variations de queue à quelques kMAD peuvent être bruit Monte-Carlo ; pas d’intervalle de confiance du risque."
+  },
+  {
+    "risk_id": "R05",
+    "label": "Campagnes de3 cas en moyenne",
+    "kind": "grouped",
+    "changed_value": true,
+    "trials": 50000,
+    "seed": 20261300,
+    "analytical": {
+      "risk_id": "R05",
+      "unit": "kMAD",
+      "event_unit": "campagne hypothétique",
+      "sle_kmad_per_event": 127.14285714285714,
+      "sle_kmad_per_case": 42.38095238095238,
+      "aro_events_per_year": 4.266666666666667,
+      "aro_cases_per_year": 12.8,
+      "ale_kmad_per_year": 542.4761904761905,
+      "ale_mad_per_year": 542476.1904761905,
+      "annual_variance_kmad2": 151789.69355361199,
+      "annual_probability_at_least_one": 0.9772279289770814,
+      "frequency_gamma_shape": 16.0,
+      "frequency_gamma_rate_years": 1.25,
+      "mean_cases_per_event": 3.0,
+      "formula": "ALE=E[taux cas]×E[perte nette/cas] ; campagnes : AROcampagnes×SLEcampagne à même espérance de cas.",
+      "confidence": "C"
+    },
+    "simulated": {
+      "trials": 50000,
+      "seed": 20261300,
+      "unit": "kMAD de perte annuelle",
+      "mean": 540.0898146586145,
+      "median": 463.55851540085695,
+      "p90": 1056.6190595803298,
+      "p95": 1280.8856197128111,
+      "p99": 1784.8650131690986,
+      "max_observed_not_ceiling": 3450.0331465935387,
+      "zero_loss_probability": 0.02388,
+      "standard_deviation": 389.5212755241001,
+      "mean_monte_carlo_standard_error": 1.7419921015086257,
+      "analytical_ale_kmad": 542.4761904761905,
+      "mean_minus_analytical_kmad": -2.3863758175759813,
+      "relative_mean_difference": -0.004399042500798421,
+      "difference_in_standard_errors": -1.369911962005624,
+      "simulated_aro_events": 4.2463,
+      "simulated_aro_cases": 12.7358,
+      "simulated_sle_per_event": 127.1906871060958,
+      "percentile_warning": "P95 est un percentile de perte annuelle du modèle, pas pire cas, plafond, intervalle de confiance ni garantie empirique.",
+      "sample_sha256": "b2d7576990bba672e3428c5ba861be163763e13517c99eb48ed6fd8d88a0f0e2",
+      "exceedance_probabilities": {
+        "0": 0.97612,
+        "100": 0.91692,
+        "500": 0.46126,
+        "1000": 0.11898,
+        "2200": 0.00282,
+        "5000": 0.0,
+        "10000": 0.0,
+        "20000": 0.0,
+        "50000": 0.0
+      }
+    },
+    "config": {
+      "event": "Un paiement détourné par changement de RIB sur un sinistre légitime ; paiements dupliqués dédupliqués.",
+      "event_unit": "cas individuel / paiement détourné",
+      "history": {
+        "source_id": "I02",
+        "financial_id": "F08",
+        "source_slide": 8,
+        "observation_years": 1.0,
+        "cases": 14,
+        "net_loss_kmad": 520,
+        "mean_net_loss_kmad_per_case": 37.142857142857146,
+        "channels": {
+          "centre_appels": 6,
+          "mobile": 5,
+          "inconnu": 3
+        },
+        "campaign_count": null
+      },
+      "frequency": {
+        "distribution": "Gamma-Poisson prédictif",
+        "prior_shape": 2.0,
+        "prior_rate_years": 0.25,
+        "posterior_shape": 16.0,
+        "posterior_rate_years": 1.25,
+        "interpretation": "A priori analyste : moyenne8 cas/an, poids0,25 année ; après14 cas sur un an : Gamma(16,taux1,25), moyenne12,8. Non estimation empirique du prior."
+      },
+      "case_loss_bounds_kmad": {
+        "low": 15,
+        "high": 80,
+        "status": "Bornes de modèle, pas limites contractuelles ni maximum réel"
+      },
+      "annual_mean_severity_kmad": {
+        "distribution": "triangular",
+        "low": 25.0,
+        "mode": 37.142857142857146,
+        "high": 65.0,
+        "draw_scope": "Une moyenne annuelle commune à tous les cas ; mode historique, moyenne future différente"
+      },
+      "conditional_severity": {
+        "distribution": "beta_affine",
+        "concentration": 6.0,
+        "formula": "Y=15+65*Beta(k*(mu-15)/65,k*(80-mu)/65) ; E[Y|mu]=mu"
+      },
+      "campaign_alternative": {
+        "status": "Sensibilité seulement, regroupements inconnus",
+        "mean_cases_per_campaign": 3.0,
+        "size_distribution": "Géométrique sur1,2,…,p=1/3",
+        "frequency": "Taux campagnes=taux cas/3 ; nombre campagnes Poisson ; aucune requalification des14 cas historiques en14 campagnes"
+      },
+      "dependence": "Taux annuel et moyenne annuelle de gravité indépendants au central ; cas conditionnellement indépendants mais gravités corrélées par leur moyenne annuelle commune ; campagne alternative testée.",
+      "exclusions": [
+        "F03 majeur non ajouté à chaque paiement : pertes nettes F04/I02, coûts annexes non ventilés",
+        "P03 seuil50 n’est pas plafond ; pas de perte fraude image R10 ajoutée",
+        "Pas de pénalités ni réapplication d’une récupération déjà nette"
+      ]
+    },
+    "note": "Les variations de queue à quelques kMAD peuvent être bruit Monte-Carlo ; pas d’intervalle de confiance du risque."
+  },
+  {
+    "risk_id": "R05",
+    "label": "Taux plus dispersé",
+    "kind": "fraud_shape",
+    "changed_value": 4,
+    "trials": 50000,
+    "seed": 20261300,
+    "analytical": {
+      "risk_id": "R05",
+      "unit": "kMAD",
+      "event_unit": "cas individuel",
+      "sle_kmad_per_event": 42.38095238095238,
+      "sle_kmad_per_case": 42.38095238095238,
+      "aro_events_per_year": 12.8,
+      "aro_cases_per_year": 12.8,
+      "ale_kmad_per_year": 542.4761904761905,
+      "ale_mad_per_year": 542476.1904761905,
+      "annual_variance_kmad2": 113569.06770327181,
+      "annual_probability_at_least_one": 0.9967863184578443,
+      "frequency_gamma_shape": 4,
+      "frequency_gamma_rate_years": 0.3125,
+      "mean_cases_per_event": 1.0,
+      "formula": "ALE=E[taux cas]×E[perte nette/cas] ; campagnes : AROcampagnes×SLEcampagne à même espérance de cas.",
+      "confidence": "C"
+    },
+    "simulated": {
+      "trials": 50000,
+      "seed": 20261300,
+      "unit": "kMAD de perte annuelle",
+      "mean": 542.0625421111814,
+      "median": 477.8587627503098,
+      "p90": 985.1738909830541,
+      "p95": 1178.0996929655053,
+      "p99": 1619.9460939848088,
+      "max_observed_not_ceiling": 3680.17728833303,
+      "zero_loss_probability": 0.00318,
+      "standard_deviation": 335.88769905547895,
+      "mean_monte_carlo_standard_error": 1.5021354557880857,
+      "analytical_ale_kmad": 542.4761904761905,
+      "mean_minus_analytical_kmad": -0.41364836500906677,
+      "relative_mean_difference": -0.0007625189312842699,
+      "difference_in_standard_errors": -0.2753735446528348,
+      "simulated_aro_events": 12.78738,
+      "simulated_aro_cases": 12.78738,
+      "simulated_sle_per_event": 42.39043041742573,
+      "percentile_warning": "P95 est un percentile de perte annuelle du modèle, pas pire cas, plafond, intervalle de confiance ni garantie empirique.",
+      "sample_sha256": "6786888522d9f96a5e56cdf629c32a35790adce0f2d5be0c20722802cd5833ed",
+      "exceedance_probabilities": {
+        "0": 0.99682,
+        "100": 0.96672,
+        "500": 0.47188,
+        "1000": 0.09546,
+        "2200": 0.0011,
+        "5000": 0.0,
+        "10000": 0.0,
+        "20000": 0.0,
+        "50000": 0.0
+      }
+    },
+    "config": {
+      "event": "Un paiement détourné par changement de RIB sur un sinistre légitime ; paiements dupliqués dédupliqués.",
+      "event_unit": "cas individuel / paiement détourné",
+      "history": {
+        "source_id": "I02",
+        "financial_id": "F08",
+        "source_slide": 8,
+        "observation_years": 1.0,
+        "cases": 14,
+        "net_loss_kmad": 520,
+        "mean_net_loss_kmad_per_case": 37.142857142857146,
+        "channels": {
+          "centre_appels": 6,
+          "mobile": 5,
+          "inconnu": 3
+        },
+        "campaign_count": null
+      },
+      "frequency": {
+        "distribution": "Gamma-Poisson prédictif",
+        "prior_shape": 2.0,
+        "prior_rate_years": 0.25,
+        "posterior_shape": 4,
+        "posterior_rate_years": 0.3125,
+        "interpretation": "A priori analyste : moyenne8 cas/an, poids0,25 année ; après14 cas sur un an : Gamma(16,taux1,25), moyenne12,8. Non estimation empirique du prior."
+      },
+      "case_loss_bounds_kmad": {
+        "low": 15,
+        "high": 80,
+        "status": "Bornes de modèle, pas limites contractuelles ni maximum réel"
+      },
+      "annual_mean_severity_kmad": {
+        "distribution": "triangular",
+        "low": 25.0,
+        "mode": 37.142857142857146,
+        "high": 65.0,
+        "draw_scope": "Une moyenne annuelle commune à tous les cas ; mode historique, moyenne future différente"
+      },
+      "conditional_severity": {
+        "distribution": "beta_affine",
+        "concentration": 6.0,
+        "formula": "Y=15+65*Beta(k*(mu-15)/65,k*(80-mu)/65) ; E[Y|mu]=mu"
+      },
+      "campaign_alternative": {
+        "status": "Sensibilité seulement, regroupements inconnus",
+        "mean_cases_per_campaign": 3.0,
+        "size_distribution": "Géométrique sur1,2,…,p=1/3",
+        "frequency": "Taux campagnes=taux cas/3 ; nombre campagnes Poisson ; aucune requalification des14 cas historiques en14 campagnes"
+      },
+      "dependence": "Taux annuel et moyenne annuelle de gravité indépendants au central ; cas conditionnellement indépendants mais gravités corrélées par leur moyenne annuelle commune ; campagne alternative testée.",
+      "exclusions": [
+        "F03 majeur non ajouté à chaque paiement : pertes nettes F04/I02, coûts annexes non ventilés",
+        "P03 seuil50 n’est pas plafond ; pas de perte fraude image R10 ajoutée",
+        "Pas de pénalités ni réapplication d’une récupération déjà nette"
+      ]
+    },
+    "note": "Les variations de queue à quelques kMAD peuvent être bruit Monte-Carlo ; pas d’intervalle de confiance du risque."
+  },
+  {
+    "risk_id": "R05",
+    "label": "Taux moins dispersé",
+    "kind": "fraud_shape",
+    "changed_value": 64,
+    "trials": 50000,
+    "seed": 20261300,
+    "analytical": {
+      "risk_id": "R05",
+      "unit": "kMAD",
+      "event_unit": "cas individuel",
+      "sle_kmad_per_event": 42.38095238095238,
+      "sle_kmad_per_case": 42.38095238095238,
+      "aro_events_per_year": 12.8,
+      "aro_cases_per_year": 12.8,
+      "ale_kmad_per_year": 542.4761904761905,
+      "ale_mad_per_year": 542476.1904761905,
+      "annual_variance_kmad2": 41905.39423388406,
+      "annual_probability_at_least_one": 0.9999914414488029,
+      "frequency_gamma_shape": 64,
+      "frequency_gamma_rate_years": 5.0,
+      "mean_cases_per_event": 1.0,
+      "formula": "ALE=E[taux cas]×E[perte nette/cas] ; campagnes : AROcampagnes×SLEcampagne à même espérance de cas.",
+      "confidence": "C"
+    },
+    "simulated": {
+      "trials": 50000,
+      "seed": 20261300,
+      "unit": "kMAD de perte annuelle",
+      "mean": 541.7385451166267,
+      "median": 516.532964053142,
+      "p90": 815.8163772153208,
+      "p95": 916.8568196826311,
+      "p99": 1117.8941208209624,
+      "max_observed_not_ceiling": 1823.445232449384,
+      "zero_loss_probability": 0.0,
+      "standard_deviation": 203.89667657817716,
+      "mean_monte_carlo_standard_error": 0.9118536584301867,
+      "analytical_ale_kmad": 542.4761904761905,
+      "mean_minus_analytical_kmad": -0.7376453595637713,
+      "relative_mean_difference": -0.0013597746270048452,
+      "difference_in_standard_errors": -0.8089514723598018,
+      "simulated_aro_events": 12.78022,
+      "simulated_aro_cases": 12.78022,
+      "simulated_sle_per_event": 42.38882782273127,
+      "percentile_warning": "P95 est un percentile de perte annuelle du modèle, pas pire cas, plafond, intervalle de confiance ni garantie empirique.",
+      "sample_sha256": "43865ef8ff3d8fa04555821e24e0e0e73f219c343640966c3f653e7ec4f360c2",
+      "exceedance_probabilities": {
+        "0": 1.0,
+        "100": 0.99908,
+        "500": 0.53482,
+        "1000": 0.02644,
+        "2200": 0.0,
+        "5000": 0.0,
+        "10000": 0.0,
+        "20000": 0.0,
+        "50000": 0.0
+      }
+    },
+    "config": {
+      "event": "Un paiement détourné par changement de RIB sur un sinistre légitime ; paiements dupliqués dédupliqués.",
+      "event_unit": "cas individuel / paiement détourné",
+      "history": {
+        "source_id": "I02",
+        "financial_id": "F08",
+        "source_slide": 8,
+        "observation_years": 1.0,
+        "cases": 14,
+        "net_loss_kmad": 520,
+        "mean_net_loss_kmad_per_case": 37.142857142857146,
+        "channels": {
+          "centre_appels": 6,
+          "mobile": 5,
+          "inconnu": 3
+        },
+        "campaign_count": null
+      },
+      "frequency": {
+        "distribution": "Gamma-Poisson prédictif",
+        "prior_shape": 2.0,
+        "prior_rate_years": 0.25,
+        "posterior_shape": 64,
+        "posterior_rate_years": 5.0,
+        "interpretation": "A priori analyste : moyenne8 cas/an, poids0,25 année ; après14 cas sur un an : Gamma(16,taux1,25), moyenne12,8. Non estimation empirique du prior."
+      },
+      "case_loss_bounds_kmad": {
+        "low": 15,
+        "high": 80,
+        "status": "Bornes de modèle, pas limites contractuelles ni maximum réel"
+      },
+      "annual_mean_severity_kmad": {
+        "distribution": "triangular",
+        "low": 25.0,
+        "mode": 37.142857142857146,
+        "high": 65.0,
+        "draw_scope": "Une moyenne annuelle commune à tous les cas ; mode historique, moyenne future différente"
+      },
+      "conditional_severity": {
+        "distribution": "beta_affine",
+        "concentration": 6.0,
+        "formula": "Y=15+65*Beta(k*(mu-15)/65,k*(80-mu)/65) ; E[Y|mu]=mu"
+      },
+      "campaign_alternative": {
+        "status": "Sensibilité seulement, regroupements inconnus",
+        "mean_cases_per_campaign": 3.0,
+        "size_distribution": "Géométrique sur1,2,…,p=1/3",
+        "frequency": "Taux campagnes=taux cas/3 ; nombre campagnes Poisson ; aucune requalification des14 cas historiques en14 campagnes"
+      },
+      "dependence": "Taux annuel et moyenne annuelle de gravité indépendants au central ; cas conditionnellement indépendants mais gravités corrélées par leur moyenne annuelle commune ; campagne alternative testée.",
+      "exclusions": [
+        "F03 majeur non ajouté à chaque paiement : pertes nettes F04/I02, coûts annexes non ventilés",
+        "P03 seuil50 n’est pas plafond ; pas de perte fraude image R10 ajoutée",
+        "Pas de pénalités ni réapplication d’une récupération déjà nette"
+      ]
+    },
+    "note": "Les variations de queue à quelques kMAD peuvent être bruit Monte-Carlo ; pas d’intervalle de confiance du risque."
+  },
+  {
+    "risk_id": "R05",
+    "label": "Gravité annuelle moyenne fixe",
+    "kind": "mu_fixed",
+    "changed_value": true,
+    "trials": 50000,
+    "seed": 20261300,
+    "analytical": {
+      "risk_id": "R05",
+      "unit": "kMAD",
+      "event_unit": "cas individuel",
+      "sle_kmad_per_event": 42.38095238095238,
+      "sle_kmad_per_case": 42.38095238095238,
+      "aro_events_per_year": 12.8,
+      "aro_cases_per_year": 12.8,
+      "ale_kmad_per_year": 542.4761904761905,
+      "ale_mad_per_year": 542476.1904761905,
+      "annual_variance_kmad2": 43266.6951733075,
+      "annual_probability_at_least_one": 0.9999176544910071,
+      "frequency_gamma_shape": 16.0,
+      "frequency_gamma_rate_years": 1.25,
+      "mean_cases_per_event": 1.0,
+      "formula": "ALE=E[taux cas]×E[perte nette/cas] ; campagnes : AROcampagnes×SLEcampagne à même espérance de cas.",
+      "confidence": "C"
+    },
+    "simulated": {
+      "trials": 50000,
+      "seed": 20261300,
+      "unit": "kMAD de perte annuelle",
+      "mean": 541.3731196574939,
+      "median": 522.5248798118464,
+      "p90": 816.7589570353177,
+      "p95": 911.2327108805832,
+      "p99": 1108.961711983292,
+      "max_observed_not_ceiling": 1894.492136333479,
+      "zero_loss_probability": 8e-05,
+      "standard_deviation": 207.36251560793144,
+      "mean_monte_carlo_standard_error": 0.9273533617693916,
+      "analytical_ale_kmad": 542.4761904761905,
+      "mean_minus_analytical_kmad": -1.1030708186965512,
+      "relative_mean_difference": -0.002033399507779808,
+      "difference_in_standard_errors": -1.1894827410685074,
+      "simulated_aro_events": 12.77746,
+      "simulated_aro_cases": 12.77746,
+      "simulated_sle_per_event": 42.36938481180876,
+      "percentile_warning": "P95 est un percentile de perte annuelle du modèle, pas pire cas, plafond, intervalle de confiance ni garantie empirique.",
+      "sample_sha256": "a5121885df82ec8a0a668b72032cb9fba294cfdb61530466015e4ddd7dd22826",
+      "exceedance_probabilities": {
+        "0": 0.99992,
+        "100": 0.99716,
+        "500": 0.54424,
+        "1000": 0.02458,
+        "2200": 0.0,
+        "5000": 0.0,
+        "10000": 0.0,
+        "20000": 0.0,
+        "50000": 0.0
+      }
+    },
+    "config": {
+      "event": "Un paiement détourné par changement de RIB sur un sinistre légitime ; paiements dupliqués dédupliqués.",
+      "event_unit": "cas individuel / paiement détourné",
+      "history": {
+        "source_id": "I02",
+        "financial_id": "F08",
+        "source_slide": 8,
+        "observation_years": 1.0,
+        "cases": 14,
+        "net_loss_kmad": 520,
+        "mean_net_loss_kmad_per_case": 37.142857142857146,
+        "channels": {
+          "centre_appels": 6,
+          "mobile": 5,
+          "inconnu": 3
+        },
+        "campaign_count": null
+      },
+      "frequency": {
+        "distribution": "Gamma-Poisson prédictif",
+        "prior_shape": 2.0,
+        "prior_rate_years": 0.25,
+        "posterior_shape": 16.0,
+        "posterior_rate_years": 1.25,
+        "interpretation": "A priori analyste : moyenne8 cas/an, poids0,25 année ; après14 cas sur un an : Gamma(16,taux1,25), moyenne12,8. Non estimation empirique du prior."
+      },
+      "case_loss_bounds_kmad": {
+        "low": 15,
+        "high": 80,
+        "status": "Bornes de modèle, pas limites contractuelles ni maximum réel"
+      },
+      "annual_mean_severity_kmad": {
+        "distribution": "triangular",
+        "low": 42.38095238095238,
+        "mode": 42.38095238095238,
+        "high": 42.38095238095238
+      },
+      "conditional_severity": {
+        "distribution": "beta_affine",
+        "concentration": 6.0,
+        "formula": "Y=15+65*Beta(k*(mu-15)/65,k*(80-mu)/65) ; E[Y|mu]=mu"
+      },
+      "campaign_alternative": {
+        "status": "Sensibilité seulement, regroupements inconnus",
+        "mean_cases_per_campaign": 3.0,
+        "size_distribution": "Géométrique sur1,2,…,p=1/3",
+        "frequency": "Taux campagnes=taux cas/3 ; nombre campagnes Poisson ; aucune requalification des14 cas historiques en14 campagnes"
+      },
+      "dependence": "Taux annuel et moyenne annuelle de gravité indépendants au central ; cas conditionnellement indépendants mais gravités corrélées par leur moyenne annuelle commune ; campagne alternative testée.",
+      "exclusions": [
+        "F03 majeur non ajouté à chaque paiement : pertes nettes F04/I02, coûts annexes non ventilés",
+        "P03 seuil50 n’est pas plafond ; pas de perte fraude image R10 ajoutée",
+        "Pas de pénalités ni réapplication d’une récupération déjà nette"
+      ]
+    },
+    "note": "Les variations de queue à quelques kMAD peuvent être bruit Monte-Carlo ; pas d’intervalle de confiance du risque."
+  },
+  {
+    "risk_id": "R05",
+    "label": "Pertes individuelles plus dispersées",
+    "kind": "kappa",
+    "changed_value": 2,
+    "trials": 50000,
+    "seed": 20261300,
+    "analytical": {
+      "risk_id": "R05",
+      "unit": "kMAD",
+      "event_unit": "cas individuel",
+      "sle_kmad_per_event": 42.38095238095238,
+      "sle_kmad_per_case": 42.38095238095238,
+      "aro_events_per_year": 12.8,
+      "aro_cases_per_year": 12.8,
+      "ale_kmad_per_year": 542.4761904761905,
+      "ale_mad_per_year": 542476.1904761905,
+      "annual_variance_kmad2": 58578.575963718875,
+      "annual_probability_at_least_one": 0.9999176544910071,
+      "frequency_gamma_shape": 16.0,
+      "frequency_gamma_rate_years": 1.25,
+      "mean_cases_per_event": 1.0,
+      "formula": "ALE=E[taux cas]×E[perte nette/cas] ; campagnes : AROcampagnes×SLEcampagne à même espérance de cas.",
+      "confidence": "C"
+    },
+    "simulated": {
+      "trials": 50000,
+      "seed": 20261300,
+      "unit": "kMAD de perte annuelle",
+      "mean": 540.9464923850373,
+      "median": 506.1133770391372,
+      "p90": 862.6391135409579,
+      "p95": 989.5048751894841,
+      "p99": 1248.9788700538911,
+      "max_observed_not_ceiling": 2278.654749933379,
+      "zero_loss_probability": 8e-05,
+      "standard_deviation": 242.0075469297841,
+      "mean_monte_carlo_standard_error": 1.0822906520059357,
+      "analytical_ale_kmad": 542.4761904761905,
+      "mean_minus_analytical_kmad": -1.5296980911531364,
+      "relative_mean_difference": -0.002819843742469791,
+      "difference_in_standard_errors": -1.413389359242795,
+      "simulated_aro_events": 12.77746,
+      "simulated_aro_cases": 12.77746,
+      "simulated_sle_per_event": 42.335995760114876,
+      "percentile_warning": "P95 est un percentile de perte annuelle du modèle, pas pire cas, plafond, intervalle de confiance ni garantie empirique.",
+      "sample_sha256": "ce7999a00ec0394e5a5fa6e08c1f0fde8c1144b042d6cbc5f7348e15b87b4072",
+      "exceedance_probabilities": {
+        "0": 0.99992,
+        "100": 0.995,
+        "500": 0.5111,
+        "1000": 0.0471,
+        "2200": 4e-05,
+        "5000": 0.0,
+        "10000": 0.0,
+        "20000": 0.0,
+        "50000": 0.0
+      }
+    },
+    "config": {
+      "event": "Un paiement détourné par changement de RIB sur un sinistre légitime ; paiements dupliqués dédupliqués.",
+      "event_unit": "cas individuel / paiement détourné",
+      "history": {
+        "source_id": "I02",
+        "financial_id": "F08",
+        "source_slide": 8,
+        "observation_years": 1.0,
+        "cases": 14,
+        "net_loss_kmad": 520,
+        "mean_net_loss_kmad_per_case": 37.142857142857146,
+        "channels": {
+          "centre_appels": 6,
+          "mobile": 5,
+          "inconnu": 3
+        },
+        "campaign_count": null
+      },
+      "frequency": {
+        "distribution": "Gamma-Poisson prédictif",
+        "prior_shape": 2.0,
+        "prior_rate_years": 0.25,
+        "posterior_shape": 16.0,
+        "posterior_rate_years": 1.25,
+        "interpretation": "A priori analyste : moyenne8 cas/an, poids0,25 année ; après14 cas sur un an : Gamma(16,taux1,25), moyenne12,8. Non estimation empirique du prior."
+      },
+      "case_loss_bounds_kmad": {
+        "low": 15,
+        "high": 80,
+        "status": "Bornes de modèle, pas limites contractuelles ni maximum réel"
+      },
+      "annual_mean_severity_kmad": {
+        "distribution": "triangular",
+        "low": 25.0,
+        "mode": 37.142857142857146,
+        "high": 65.0,
+        "draw_scope": "Une moyenne annuelle commune à tous les cas ; mode historique, moyenne future différente"
+      },
+      "conditional_severity": {
+        "distribution": "beta_affine",
+        "concentration": 2,
+        "formula": "Y=15+65*Beta(k*(mu-15)/65,k*(80-mu)/65) ; E[Y|mu]=mu"
+      },
+      "campaign_alternative": {
+        "status": "Sensibilité seulement, regroupements inconnus",
+        "mean_cases_per_campaign": 3.0,
+        "size_distribution": "Géométrique sur1,2,…,p=1/3",
+        "frequency": "Taux campagnes=taux cas/3 ; nombre campagnes Poisson ; aucune requalification des14 cas historiques en14 campagnes"
+      },
+      "dependence": "Taux annuel et moyenne annuelle de gravité indépendants au central ; cas conditionnellement indépendants mais gravités corrélées par leur moyenne annuelle commune ; campagne alternative testée.",
+      "exclusions": [
+        "F03 majeur non ajouté à chaque paiement : pertes nettes F04/I02, coûts annexes non ventilés",
+        "P03 seuil50 n’est pas plafond ; pas de perte fraude image R10 ajoutée",
+        "Pas de pénalités ni réapplication d’une récupération déjà nette"
+      ]
+    },
+    "note": "Les variations de queue à quelques kMAD peuvent être bruit Monte-Carlo ; pas d’intervalle de confiance du risque."
+  },
+  {
+    "risk_id": "R05",
+    "label": "Pertes individuelles moins dispersées",
+    "kind": "kappa",
+    "changed_value": 20,
+    "trials": 50000,
+    "seed": 20261300,
+    "analytical": {
+      "risk_id": "R05",
+      "unit": "kMAD",
+      "event_unit": "cas individuel",
+      "sle_kmad_per_event": 42.38095238095238,
+      "sle_kmad_per_case": 42.38095238095238,
+      "aro_events_per_year": 12.8,
+      "aro_cases_per_year": 12.8,
+      "ale_kmad_per_year": 542.4761904761905,
+      "ale_mad_per_year": 542476.1904761905,
+      "annual_variance_kmad2": 55067.90540978301,
+      "annual_probability_at_least_one": 0.9999176544910071,
+      "frequency_gamma_shape": 16.0,
+      "frequency_gamma_rate_years": 1.25,
+      "mean_cases_per_event": 1.0,
+      "formula": "ALE=E[taux cas]×E[perte nette/cas] ; campagnes : AROcampagnes×SLEcampagne à même espérance de cas.",
+      "confidence": "C"
+    },
+    "simulated": {
+      "trials": 50000,
+      "seed": 20261300,
+      "unit": "kMAD de perte annuelle",
+      "mean": 541.9263188072663,
+      "median": 508.07142019893433,
+      "p90": 855.3415807435989,
+      "p95": 978.5752146490715,
+      "p99": 1234.622377040767,
+      "max_observed_not_ceiling": 2269.899388257526,
+      "zero_loss_probability": 8e-05,
+      "standard_deviation": 234.82356181398694,
+      "mean_monte_carlo_standard_error": 1.0501628938693972,
+      "analytical_ale_kmad": 542.4761904761905,
+      "mean_minus_analytical_kmad": -0.5498716689241974,
+      "relative_mean_difference": -0.0010136328166615296,
+      "difference_in_standard_errors": -0.5236060730523029,
+      "simulated_aro_events": 12.77746,
+      "simulated_aro_cases": 12.77746,
+      "simulated_sle_per_event": 42.412679735038594,
+      "percentile_warning": "P95 est un percentile de perte annuelle du modèle, pas pire cas, plafond, intervalle de confiance ni garantie empirique.",
+      "sample_sha256": "34a2b35e80e60b8f9624d297f81c94557939099fda167c6ff1a6f6f47b857b9c",
+      "exceedance_probabilities": {
+        "0": 0.99992,
+        "100": 0.99654,
+        "500": 0.51446,
+        "1000": 0.04432,
+        "2200": 4e-05,
+        "5000": 0.0,
+        "10000": 0.0,
+        "20000": 0.0,
+        "50000": 0.0
+      }
+    },
+    "config": {
+      "event": "Un paiement détourné par changement de RIB sur un sinistre légitime ; paiements dupliqués dédupliqués.",
+      "event_unit": "cas individuel / paiement détourné",
+      "history": {
+        "source_id": "I02",
+        "financial_id": "F08",
+        "source_slide": 8,
+        "observation_years": 1.0,
+        "cases": 14,
+        "net_loss_kmad": 520,
+        "mean_net_loss_kmad_per_case": 37.142857142857146,
+        "channels": {
+          "centre_appels": 6,
+          "mobile": 5,
+          "inconnu": 3
+        },
+        "campaign_count": null
+      },
+      "frequency": {
+        "distribution": "Gamma-Poisson prédictif",
+        "prior_shape": 2.0,
+        "prior_rate_years": 0.25,
+        "posterior_shape": 16.0,
+        "posterior_rate_years": 1.25,
+        "interpretation": "A priori analyste : moyenne8 cas/an, poids0,25 année ; après14 cas sur un an : Gamma(16,taux1,25), moyenne12,8. Non estimation empirique du prior."
+      },
+      "case_loss_bounds_kmad": {
+        "low": 15,
+        "high": 80,
+        "status": "Bornes de modèle, pas limites contractuelles ni maximum réel"
+      },
+      "annual_mean_severity_kmad": {
+        "distribution": "triangular",
+        "low": 25.0,
+        "mode": 37.142857142857146,
+        "high": 65.0,
+        "draw_scope": "Une moyenne annuelle commune à tous les cas ; mode historique, moyenne future différente"
+      },
+      "conditional_severity": {
+        "distribution": "beta_affine",
+        "concentration": 20,
+        "formula": "Y=15+65*Beta(k*(mu-15)/65,k*(80-mu)/65) ; E[Y|mu]=mu"
+      },
+      "campaign_alternative": {
+        "status": "Sensibilité seulement, regroupements inconnus",
+        "mean_cases_per_campaign": 3.0,
+        "size_distribution": "Géométrique sur1,2,…,p=1/3",
+        "frequency": "Taux campagnes=taux cas/3 ; nombre campagnes Poisson ; aucune requalification des14 cas historiques en14 campagnes"
+      },
+      "dependence": "Taux annuel et moyenne annuelle de gravité indépendants au central ; cas conditionnellement indépendants mais gravités corrélées par leur moyenne annuelle commune ; campagne alternative testée.",
+      "exclusions": [
+        "F03 majeur non ajouté à chaque paiement : pertes nettes F04/I02, coûts annexes non ventilés",
+        "P03 seuil50 n’est pas plafond ; pas de perte fraude image R10 ajoutée",
+        "Pas de pénalités ni réapplication d’une récupération déjà nette"
+      ]
+    },
+    "note": "Les variations de queue à quelques kMAD peuvent être bruit Monte-Carlo ; pas d’intervalle de confiance du risque."
+  },
+  {
+    "risk_id": "R05",
+    "label": "Support individuel jusqu’à160",
+    "kind": "upper",
+    "changed_value": 160,
+    "trials": 50000,
+    "seed": 20261300,
+    "analytical": {
+      "risk_id": "R05",
+      "unit": "kMAD",
+      "event_unit": "cas individuel",
+      "sle_kmad_per_event": 42.38095238095238,
+      "sle_kmad_per_case": 42.38095238095238,
+      "aro_events_per_year": 12.8,
+      "aro_cases_per_year": 12.8,
+      "ale_kmad_per_year": 542.4761904761905,
+      "ale_mad_per_year": 542476.1904761905,
+      "annual_variance_kmad2": 60243.5711046324,
+      "annual_probability_at_least_one": 0.9999176544910071,
+      "frequency_gamma_shape": 16.0,
+      "frequency_gamma_rate_years": 1.25,
+      "mean_cases_per_event": 1.0,
+      "formula": "ALE=E[taux cas]×E[perte nette/cas] ; campagnes : AROcampagnes×SLEcampagne à même espérance de cas.",
+      "confidence": "C"
+    },
+    "simulated": {
+      "trials": 50000,
+      "seed": 20261300,
+      "unit": "kMAD de perte annuelle",
+      "mean": 541.6622364333838,
+      "median": 504.78202890813054,
+      "p90": 870.0467393362653,
+      "p95": 1000.8990829614886,
+      "p99": 1260.859910764513,
+      "max_observed_not_ceiling": 2324.265156702955,
+      "zero_loss_probability": 8e-05,
+      "standard_deviation": 245.49922397835383,
+      "mean_monte_carlo_standard_error": 1.097905906478091,
+      "analytical_ale_kmad": 542.4761904761905,
+      "mean_minus_analytical_kmad": -0.8139540428066994,
+      "relative_mean_difference": -0.0015004419679547653,
+      "difference_in_standard_errors": -0.7413695818594652,
+      "simulated_aro_events": 12.77746,
+      "simulated_aro_cases": 12.77746,
+      "simulated_sle_per_event": 42.39201190482175,
+      "percentile_warning": "P95 est un percentile de perte annuelle du modèle, pas pire cas, plafond, intervalle de confiance ni garantie empirique.",
+      "sample_sha256": "f96dadb19ff3434c8925e1b429bf8c6889fab01ddfe205571294eee938fef1c9",
+      "exceedance_probabilities": {
+        "0": 0.99992,
+        "100": 0.99472,
+        "500": 0.5085,
+        "1000": 0.0502,
+        "2200": 4e-05,
+        "5000": 0.0,
+        "10000": 0.0,
+        "20000": 0.0,
+        "50000": 0.0
+      }
+    },
+    "config": {
+      "event": "Un paiement détourné par changement de RIB sur un sinistre légitime ; paiements dupliqués dédupliqués.",
+      "event_unit": "cas individuel / paiement détourné",
+      "history": {
+        "source_id": "I02",
+        "financial_id": "F08",
+        "source_slide": 8,
+        "observation_years": 1.0,
+        "cases": 14,
+        "net_loss_kmad": 520,
+        "mean_net_loss_kmad_per_case": 37.142857142857146,
+        "channels": {
+          "centre_appels": 6,
+          "mobile": 5,
+          "inconnu": 3
+        },
+        "campaign_count": null
+      },
+      "frequency": {
+        "distribution": "Gamma-Poisson prédictif",
+        "prior_shape": 2.0,
+        "prior_rate_years": 0.25,
+        "posterior_shape": 16.0,
+        "posterior_rate_years": 1.25,
+        "interpretation": "A priori analyste : moyenne8 cas/an, poids0,25 année ; après14 cas sur un an : Gamma(16,taux1,25), moyenne12,8. Non estimation empirique du prior."
+      },
+      "case_loss_bounds_kmad": {
+        "low": 15,
+        "high": 160,
+        "status": "Bornes de modèle, pas limites contractuelles ni maximum réel"
+      },
+      "annual_mean_severity_kmad": {
+        "distribution": "triangular",
+        "low": 25.0,
+        "mode": 37.142857142857146,
+        "high": 65.0,
+        "draw_scope": "Une moyenne annuelle commune à tous les cas ; mode historique, moyenne future différente"
+      },
+      "conditional_severity": {
+        "distribution": "beta_affine",
+        "concentration": 6.0,
+        "formula": "Y=15+65*Beta(k*(mu-15)/65,k*(80-mu)/65) ; E[Y|mu]=mu"
+      },
+      "campaign_alternative": {
+        "status": "Sensibilité seulement, regroupements inconnus",
+        "mean_cases_per_campaign": 3.0,
+        "size_distribution": "Géométrique sur1,2,…,p=1/3",
+        "frequency": "Taux campagnes=taux cas/3 ; nombre campagnes Poisson ; aucune requalification des14 cas historiques en14 campagnes"
+      },
+      "dependence": "Taux annuel et moyenne annuelle de gravité indépendants au central ; cas conditionnellement indépendants mais gravités corrélées par leur moyenne annuelle commune ; campagne alternative testée.",
+      "exclusions": [
+        "F03 majeur non ajouté à chaque paiement : pertes nettes F04/I02, coûts annexes non ventilés",
+        "P03 seuil50 n’est pas plafond ; pas de perte fraude image R10 ajoutée",
+        "Pas de pénalités ni réapplication d’une récupération déjà nette"
+      ]
+    },
+    "note": "Les variations de queue à quelques kMAD peuvent être bruit Monte-Carlo ; pas d’intervalle de confiance du risque."
+  }
+]

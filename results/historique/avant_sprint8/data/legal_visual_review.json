@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-18",
+  "source_sha256": "f322054cfdf528d3f4db58aedd0a2568a386c2dc0151bc0d18c16295d0d84f08",
+  "source_file": "sources/juridique/acaps_instruction_cyber_2023.pdf",
+  "method": "PDF local rendu PyMuPDF puis six images réellement affichées et lues ; aucun nouvel examen prétendu lors d’une régénération.",
+  "pages": [
+    {
+      "page": 1,
+      "file": "sources/juridique/lecture_instruction/page_1.png",
+      "sha256": "f2c5609ab99905d4bf7acfc952f9ee5b90411e045e23e1e9bbeff2c23ab7c931",
+      "inspected": true
+    },
+    {
+      "page": 2,
+      "file": "sources/juridique/lecture_instruction/page_2.png",
+      "sha256": "b6ae74d2b95ac690bc0eb32f8d3fae7af33b4d3d3be7d1d6ac28660da4618ffd",
+      "inspected": true
+    },
+    {
+      "page": 3,
+      "file": "sources/juridique/lecture_instruction/page_3.png",
+      "sha256": "e97218c67048bded9191c04517574fc6ca0a6e8be5e29049706b6ea86ded2619",
+      "inspected": true
+    },
+    {
+      "page": 4,
+      "file": "sources/juridique/lecture_instruction/page_4.png",
+      "sha256": "7a79259a18b4d060948cb753febc86713f5718a3e9842e1468c2d83a4b07a5c9",
+      "inspected": true
+    },
+    {
+      "page": 5,
+      "file": "sources/juridique/lecture_instruction/page_5.png",
+      "sha256": "d326b395a66e2483e265fe33207e4cba380e33e306ad4fcd6fa24c1488934e66",
+      "inspected": true
+    },
+    {
+      "page": 6,
+      "file": "sources/juridique/lecture_instruction/page_6.png",
+      "sha256": "00738d477fe7e68a33c89f1db37c9ffd38788d8cf8694b27bc8b23b8b539c0ee",
+      "inspected": true
+    }
+  ]
+}

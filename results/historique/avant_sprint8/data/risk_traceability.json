@@ -1,0 +1,457 @@
+{
+  "evidence": [
+    {
+      "id": "P01",
+      "source_slide": 5,
+      "risk_links": [
+        {
+          "risk_id": "R01",
+          "role": "Facteur/condition ou besoin ; voir fiche et registre P."
+        },
+        {
+          "risk_id": "R02",
+          "role": "Facteur/condition ou besoin ; voir fiche et registre P."
+        },
+        {
+          "risk_id": "R04",
+          "role": "Facteur/condition ou besoin ; voir fiche et registre P."
+        }
+      ],
+      "accounted_for": true
+    },
+    {
+      "id": "P02",
+      "source_slide": 5,
+      "risk_links": [
+        {
+          "risk_id": "R01",
+          "role": "Facteur/condition ou besoin ; voir fiche et registre P."
+        },
+        {
+          "risk_id": "R02",
+          "role": "Facteur/condition ou besoin ; voir fiche et registre P."
+        },
+        {
+          "risk_id": "R12",
+          "role": "Facteur/condition ou besoin ; voir fiche et registre P."
+        }
+      ],
+      "accounted_for": true
+    },
+    {
+      "id": "P03",
+      "source_slide": 5,
+      "risk_links": [
+        {
+          "risk_id": "R05",
+          "role": "Facteur/condition ou besoin ; voir fiche et registre P."
+        }
+      ],
+      "accounted_for": true
+    },
+    {
+      "id": "P04",
+      "source_slide": 5,
+      "risk_links": [
+        {
+          "risk_id": "R07",
+          "role": "Facteur/condition ou besoin ; voir fiche et registre P."
+        }
+      ],
+      "accounted_for": true
+    },
+    {
+      "id": "P05",
+      "source_slide": 5,
+      "risk_links": [
+        {
+          "risk_id": "R02",
+          "role": "Facteur/condition ou besoin ; voir fiche et registre P."
+        },
+        {
+          "risk_id": "R03",
+          "role": "Facteur/condition ou besoin ; voir fiche et registre P."
+        },
+        {
+          "risk_id": "R04",
+          "role": "Facteur/condition ou besoin ; voir fiche et registre P."
+        }
+      ],
+      "accounted_for": true
+    },
+    {
+      "id": "P06",
+      "source_slide": 6,
+      "risk_links": [
+        {
+          "risk_id": "R06",
+          "role": "Facteur/condition ou besoin ; voir fiche et registre P."
+        }
+      ],
+      "accounted_for": true
+    },
+    {
+      "id": "P07",
+      "source_slide": 6,
+      "risk_links": [
+        {
+          "risk_id": "R10",
+          "role": "Facteur/condition ou besoin ; voir fiche et registre P."
+        }
+      ],
+      "accounted_for": true
+    },
+    {
+      "id": "P08",
+      "source_slide": 6,
+      "risk_links": [
+        {
+          "risk_id": "R05",
+          "role": "Facteur/condition ou besoin ; voir fiche et registre P."
+        },
+        {
+          "risk_id": "R08",
+          "role": "Facteur/condition ou besoin ; voir fiche et registre P."
+        }
+      ],
+      "accounted_for": true
+    },
+    {
+      "id": "P09",
+      "source_slide": 6,
+      "risk_links": [
+        {
+          "risk_id": "R01",
+          "role": "Facteur/condition ou besoin ; voir fiche et registre P."
+        },
+        {
+          "risk_id": "R02",
+          "role": "Facteur/condition ou besoin ; voir fiche et registre P."
+        },
+        {
+          "risk_id": "R03",
+          "role": "Facteur/condition ou besoin ; voir fiche et registre P."
+        },
+        {
+          "risk_id": "R04",
+          "role": "Facteur/condition ou besoin ; voir fiche et registre P."
+        },
+        {
+          "risk_id": "R06",
+          "role": "Facteur/condition ou besoin ; voir fiche et registre P."
+        },
+        {
+          "risk_id": "R07",
+          "role": "Facteur/condition ou besoin ; voir fiche et registre P."
+        },
+        {
+          "risk_id": "R09",
+          "role": "Facteur/condition ou besoin ; voir fiche et registre P."
+        },
+        {
+          "risk_id": "R11",
+          "role": "Facteur/condition ou besoin ; voir fiche et registre P."
+        },
+        {
+          "risk_id": "R12",
+          "role": "Facteur/condition ou besoin ; voir fiche et registre P."
+        }
+      ],
+      "accounted_for": true
+    },
+    {
+      "id": "P10",
+      "source_slide": 6,
+      "risk_links": [
+        {
+          "risk_id": "R08",
+          "role": "Facteur/condition ou besoin ; voir fiche et registre P."
+        }
+      ],
+      "accounted_for": true
+    },
+    {
+      "id": "P11",
+      "source_slide": 7,
+      "risk_links": [
+        {
+          "risk_id": "R02",
+          "role": "Facteur/condition ou besoin ; voir fiche et registre P."
+        },
+        {
+          "risk_id": "R04",
+          "role": "Facteur/condition ou besoin ; voir fiche et registre P."
+        },
+        {
+          "risk_id": "R07",
+          "role": "Facteur/condition ou besoin ; voir fiche et registre P."
+        },
+        {
+          "risk_id": "R11",
+          "role": "Facteur/condition ou besoin ; voir fiche et registre P."
+        },
+        {
+          "risk_id": "R12",
+          "role": "Facteur/condition ou besoin ; voir fiche et registre P."
+        }
+      ],
+      "accounted_for": true
+    },
+    {
+      "id": "P12",
+      "source_slide": 7,
+      "risk_links": [
+        {
+          "risk_id": "R02",
+          "role": "Facteur/condition ou besoin ; voir fiche et registre P."
+        },
+        {
+          "risk_id": "R12",
+          "role": "Facteur/condition ou besoin ; voir fiche et registre P."
+        }
+      ],
+      "accounted_for": true
+    },
+    {
+      "id": "P13",
+      "source_slide": 7,
+      "risk_links": [
+        {
+          "risk_id": "R02",
+          "role": "Facteur/condition ou besoin ; voir fiche et registre P."
+        },
+        {
+          "risk_id": "R04",
+          "role": "Facteur/condition ou besoin ; voir fiche et registre P."
+        },
+        {
+          "risk_id": "R07",
+          "role": "Facteur/condition ou besoin ; voir fiche et registre P."
+        },
+        {
+          "risk_id": "R09",
+          "role": "Facteur/condition ou besoin ; voir fiche et registre P."
+        },
+        {
+          "risk_id": "R11",
+          "role": "Facteur/condition ou besoin ; voir fiche et registre P."
+        },
+        {
+          "risk_id": "R12",
+          "role": "Facteur/condition ou besoin ; voir fiche et registre P."
+        }
+      ],
+      "accounted_for": true
+    },
+    {
+      "id": "P14",
+      "source_slide": 7,
+      "risk_links": [
+        {
+          "risk_id": "R02",
+          "role": "Facteur/condition ou besoin ; voir fiche et registre P."
+        },
+        {
+          "risk_id": "R04",
+          "role": "Facteur/condition ou besoin ; voir fiche et registre P."
+        },
+        {
+          "risk_id": "R09",
+          "role": "Facteur/condition ou besoin ; voir fiche et registre P."
+        },
+        {
+          "risk_id": "R11",
+          "role": "Facteur/condition ou besoin ; voir fiche et registre P."
+        },
+        {
+          "risk_id": "R12",
+          "role": "Facteur/condition ou besoin ; voir fiche et registre P."
+        }
+      ],
+      "accounted_for": true
+    },
+    {
+      "id": "P15",
+      "source_slide": 7,
+      "risk_links": [
+        {
+          "risk_id": "R02",
+          "role": "Facteur/condition ou besoin ; voir fiche et registre P."
+        },
+        {
+          "risk_id": "R07",
+          "role": "Facteur/condition ou besoin ; voir fiche et registre P."
+        },
+        {
+          "risk_id": "R08",
+          "role": "Facteur/condition ou besoin ; voir fiche et registre P."
+        },
+        {
+          "risk_id": "R09",
+          "role": "Facteur/condition ou besoin ; voir fiche et registre P."
+        },
+        {
+          "risk_id": "R11",
+          "role": "Facteur/condition ou besoin ; voir fiche et registre P."
+        },
+        {
+          "risk_id": "R12",
+          "role": "Facteur/condition ou besoin ; voir fiche et registre P."
+        }
+      ],
+      "accounted_for": true
+    }
+  ],
+  "incidents": [
+    {
+      "id": "I01",
+      "source_slide": 8,
+      "risk_links": [
+        {
+          "risk_id": "R02",
+          "role": "Analogie limitée : rançongiciel chez un agent, agence trois jours ; portail non atteint, aucune panne centrale ni fréquence centrale démontrée."
+        }
+      ],
+      "accounted_for": true
+    },
+    {
+      "id": "I02",
+      "source_slide": 8,
+      "risk_links": [
+        {
+          "risk_id": "R05",
+          "role": "Direct : 14 détournements confirmés, total net520 kMAD ; six centre, cinq mobile, trois inconnus. Une seule population."
+        }
+      ],
+      "accounted_for": true
+    },
+    {
+      "id": "I03",
+      "source_slide": 8,
+      "risk_links": [
+        {
+          "risk_id": "R09",
+          "role": "Direct : saturation malveillante mobile3 h,45 kMAD observés. Ni panne fournisseur ni preuve de perte30 kMAD/h réalisée."
+        }
+      ],
+      "accounted_for": true
+    },
+    {
+      "id": "I04",
+      "source_slide": 8,
+      "risk_links": [
+        {
+          "risk_id": "R07",
+          "role": "Direct : même événement que P04, 8 200 documents, environ2 500 assurés,19 jours ; consultation non établie."
+        }
+      ],
+      "accounted_for": true
+    },
+    {
+      "id": "I05",
+      "source_slide": 8,
+      "risk_links": [
+        {
+          "risk_id": "R01",
+          "role": "Direct : un compte confirmé compromis, 300 contrats consultés ; quatre signalements ne sont pas quatre compromissions."
+        }
+      ],
+      "accounted_for": true
+    }
+  ],
+  "coverage": {
+    "Identité et intermédiaires": [
+      "R01"
+    ],
+    "Rançongiciel": [
+      "R02"
+    ],
+    "Privilèges et fournisseurs": [
+      "R03"
+    ],
+    "Correctifs critiques": [
+      "R04"
+    ],
+    "Fraude RIB et paiement": [
+      "R05"
+    ],
+    "Autorisation API bancaire": [
+      "R06"
+    ],
+    "Exposition cloud": [
+      "R07"
+    ],
+    "Prestataire étranger": [
+      "R08"
+    ],
+    "Disponibilité digitale": [
+      "R09",
+      "R11"
+    ],
+    "Images manipulées": [
+      "R10"
+    ],
+    "Lacunes de détection": [
+      "R01",
+      "R02",
+      "R03",
+      "R04",
+      "R06",
+      "R07",
+      "R09",
+      "R11",
+      "R12"
+    ],
+    "Reprise compromise et dépendances": [
+      "R12",
+      "R02",
+      "R04",
+      "R11"
+    ]
+  },
+  "overlap_rules": [
+    {
+      "risks": [
+        "R02",
+        "R04",
+        "R11",
+        "R12"
+      ],
+      "rule": "Un seul épisode de panne, une chronologie et un coût cœur ; R12 branche de récupération, non ALE autonome."
+    },
+    {
+      "risks": [
+        "R05",
+        "R10"
+      ],
+      "rule": "Un versement unique ne donne qu’une perte nette ; distinguer sinistre légitime/RIB et sinistre fictif, marquer multi-technique si nécessaire."
+    },
+    {
+      "risks": [
+        "R01",
+        "R06",
+        "R07",
+        "R08"
+      ],
+      "rule": "Un épisode de divulgation multi-vecteurs : personnes et frais de réponse dédupliqués ; documents, contrats et personnes ne sont pas interchangeables."
+    },
+    {
+      "risks": [
+        "R09",
+        "R11",
+        "R02",
+        "R04"
+      ],
+      "rule": "F01 canal et F02 cœur ne se cumulent pas pour les mêmes transactions/durée ; défaut fournisseur et DDoS sont causes distinctes."
+    },
+    {
+      "risks": [
+        "R03",
+        "R02",
+        "R04"
+      ],
+      "rule": "Classer selon conséquence finale ; privilège ou correctif peuvent être vecteurs du rançongiciel sans seconde perte."
+    }
+  ],
+  "detection_rule": "P09 est facteur transverse de détection/qualification, pas scénario de perte autonome en double. Moyenne4 h ≠ containment, restauration, maximum ni durée supplémentaire à ajouter systématiquement."
+}
